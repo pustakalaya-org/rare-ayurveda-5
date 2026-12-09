@@ -1,0 +1,871 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2677771-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ভিষক্-দৰ্পণ। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#-_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ভিষক্-দৰ্পণ।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভিষক - দর্পণ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+চতুর্দনা খণ্ড ভিষক্-দর্পণের স্থচী পত্র।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ভিষক্-দৰ্পণ।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ভিষক্-দৰ্পণ।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক্-দৰ্পণ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. মধূমেহ কুষ্ঠ ও চর্মরোগে হিড্নোকার্পস তৈলের ( তুবরক তৈলের ) ব্যবহার।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. শিবঃপীড়ার চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ক্ষয়কাসের শেষাবস্থান কাসীন চিকিৎসা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. বিবিধ তন্ত !
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. রোগীর বিষরণ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. গরমীরোগের সহিত বসন্তরোগের ভ্রম।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক্-দৰ্পণ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="-">ভিষক্-দৰ্পণ।<a class="headerlink" href="#-" title="Permanent link">&para;</a></h1>
+<h2 id="-_1">ভিষক্-দৰ্পণ।<a class="headerlink" href="#-_1" title="Permanent link">&para;</a></h2>
+<p>ভিষক্-দৰ্পণ।</p>
+<p>বঙ্গীয় গবর্ণমেন্টের অনুমোদিত এবৎ</p>
+<p>আহুকূল্যে প্রকাশিত।</p>
+<p>বাৰ্ষিক মূল্য ৬ টাকা।</p>
+<p>অগ্রিম মূল্য ভিন্ন বাহাকেও গ্রাংক শ্রেণীভুক্ত করা হয় না !</p>
+<p>গ্রাহক মহাশয়দিপের প্রতি বিশেষ অন্যুরোধ — আমি চৌন্দ বৎসব কাল ভিষক দর্পণের সম্পাদকীয় কার্য্যে লিপ্ত থাকায় এই মভিন্ততা লাভ করিয়াছি যে, গ্রাহক মহাশয়গণ নিয়মিত সময়ে মূল্য প্রদান কবেন না, সেট রন্ত প'ত্রকা মথোপযুক্ত ভাবে পরিচালিত হটতে পাবে না। পত্রিকার যে গ্রাহক সংখ্যা আছে, তাঁহাবা সকলে নিয়মিতকলে মুল্য প্রদান কবিলে এই পত্রিক, আব০ উৎক্প্টভাবে পবিচালিত হইতে পাবে। কিন্তু হুংখের বিষয এই ষে, অধিকাংশ গ্রাহকেব নিকট অনেক টাকা বাকী পড়িয়া বহিয়াছে। পুন: পুনঃ ভাগাদ। করা সত্ত্বেও তাঁহাবা মৃণ্য দিওেছেন না। গ্রাহক প্রদন্ত মূল্যের উপর পত্রিকার উন্নতি অবনতি এবং জীবণ মৱণ নিৰ্ভণ কৰে। ইহাই বিবেচনা করিয়া গ্রাচক মহাশন্নগণ ম্ব ম দেয় মূল্য সম্বরে প্রেরণ কবেন, ইহাই বিশেষ প্রার্থনা।</p>
+<p>লেখক :---- ভিষক্-দর্পণে যে কোন চিকিৎসক প্রবন্ধ লিখিতে গারেন। প্রবন্ধে বিশেষত্ব থাকা আবস্তাক ৷</p>
+<p>সংখাদ 1----- छारकांत्र मध्सीय रूथ इःथ, मन्नान विभन, य कांन मःवान मानदा गृहोक এবং প্রকাশিত হয়। স্থানীয় হাস্থা, জল বায়ুন পবিবর্ত্তন এবং বিশেষ পীড়ার প্রাত্তাব ইভ্যাদি সংবাদ সকলেই লিখিতে পারেন।</p>
+<p>আফিস।--- ভिषक् मर्भन गरझिष्ठे रव रकान गरवान, अवन्न, भजिका, भूखक, मना-- লোচনা আদি সমগুই কেবল মাত্র আমাৰ নাগে নিমলিখিত ঠিকানায় প্রেরণ কৃষিতে হইবে।</p>
+<p>ভিষক্-দর্পণ আফিস, শ্রীগিরীশচন্দ্র বাগছী১১৮ নং আমহাষ্ট দ্বীটভিষক্-দর্পণের সম্পাদক এবং শ্বতাধিকারী।</p>
+<p>কলিকাতা।</p>
+<p>ভিষক্ দৰ্পণ।</p>
+<p>চিকিৎসা-তত্ত্ব-বিষয়ক মাসিক পত্রিকা।</p>
+<p>মুক্তিযুক্তমৃপাদেয়ং বচনং বালকাদপি।</p>
+<p>মন্ত তুণবৎ আজাং যদি ব্ৰহ্মা স্বযং বদেৎ ॥</p>
+<p>জানুযারি, ১৯০৪। &gt;8×1 2131</p>
+<p>)म मुश्या ।</p>
+<p>নব্য-অস্ত্রচিকিৎসা-প্রণালী।</p>
+<p>( পূৰ্ব্ব প্ৰকাশিতেৰ পৰ )</p>
+<p>লেখক ইাযুক্ত ডাক্তাব মৃগেন্দলাল মিত্র, এল, এম্, এন্,</p>
+<p>কবিবে। বসনেচ্ছা না থাকিলে বোগীকে</p>
+<p>TREATMENT--- Catcal</p>
+<p>প্রথম- বস্থায় বোগীকে পৰিশ্ৰমসাধা ব্যায়াম কৰান</p>
+<p>অধিক পবিমাণে উষ্ণজল পান কবিতে দিবে। উচিত। ইদাব পবও যদি কলিক হয়, তাহা</p>
+<p>এবং বেদনা আবাম হটলে পারগেটিভ দিবে। হটলে কলিক থাকা পৰ্যান্ত ব্যাযাম বন্ধ</p>
+<p>কোন প্রকাব ইনক্লামেশান হটতেছে, কি না. করিযা পরে পুনরায় ব্যাযাম কবান উচেত।</p>
+<p>জানিবাৰ জন্ত লিভাৰ পৰীক্ষা কৰিবে। কোন অর্থাৎ এই রোগের পক্ষে ব্যায়ামট প্রধান</p>
+<p>কোন হলে operation আবশ্যক হয়। ঔষধ। প্রতাহ প্রতে ঠাণ্ডা জলে সান</p>
+<p>Mayo Robson নিয় লিখিত অৰস্থা সমূহে</p>
+<p>গুন্ত প্রযোগের ব্যবস্থা করিয়াছেন। এবং কোষ্ঠ পবিষ্ণারেব উপায় কবা উচ্চিত।</p>
+<p>গলব্রাডার বর্দ্ধিত না হইলেও অথব৷ জনডিদ্ রোগী নিজেব পথোব উপব বিশেষ দৃষ্টি</p>
+<p>বৰ্ত্তমান না থাকিলেও ষদি পুন: পুন: কলিক রাহিবে। সর্ববপ্রকার গুরুপাক দ্রুবা এবং</p>
+<p>হয, (২) গলব্লাডাব বন্ধিতায়তন হচলে স্থরা যা কোন প্রকাব মাদক সেবন প্রিবে</p>
+<p>জনডিস্ অথবা বেদনা থাকুক বা না থাকুক, না। Alkalis টহাতে বিশেষ উপকাবী। কলিক উহিলে এনিমা দিবে, লিভারেব উপব</p>
+<p>(৩) কলিক্ হটয়া জনডিদ্ আরম্ভ হটলে এবং</p>
+<p>গেই জনডিস্ থাকিয়া গেলে জবের কোন টারপেনটাইন ষ্টুপ এবং মরফিন্ ও এট্রোপি-</p>
+<p>প্রকার লক্ষণ বিদ্যমান না থাকিলেও, (৪) নের হাইপোভারমিক্ ইনজেক্শান্ প্রয়োগ</p>
+<p>জিমুয়ারি, ১৯০৪</p>
+<p>ভিষক-দপণ।</p>
+<p>অবস্থা বুঝিডে প্লাব্রিলেগিলিয়টমি করা আবস্থাক।</p>
+<p>অক্সপ্লোরেটারি লের:ভারের অমপাইমা, গলরাডারের নিকট পেরিটোনাইটিস আবস্ত হইলে, লিভারের</p>
+<p>ABSCESS OF THE SPLEEN- মধ্যে অপৰা লিভার, গলব্রাডাব বা বাইল</p>
+<p>ইহা কচিৎ দৃষ্ট হয়। এবং প্রায়ই অক্সত ড্যাক্টের নিকট এবদেন হইলে, (c) কোন</p>
+<p>এব সেন্ হইবাব পর লক্ষিত হয় ( metas- কোন স্থলে ষ্টোন বাহিব হইয়া গেলেও এটি- tatic ) ইহাতে স্পি,ন বর্দ্ধিত ও বেদনা যুক্ত শান থাকিয়া যায় এবং তাহাতে বেদনা অন্তুভুত &gt;য়, এই অবস্থায় ফিশ্চুলা উৎপন্ন হইলে;</p>
+<p>হয়। এবং তাহাব সহিত পায়িমিয়াব লক্ষণ (৬) কমন ডাক্ট বন্ধ হইয়া বহুদিন জনডিস</p>
+<p>সকল দেখা যায়। ইনসিশান ও ডেনেজ থাকিলে, কলিসিসটাইটিস থাকিলে অথবা</p>
+<p>কবিয়া ইহার চিকিৎসা করিতে হয়। সাগুরেটিভ কোলনজাইটিস থাকিলে অপা-</p>
+<p>OPERATION UPON রেশান করিতে হইবে।</p>
+<p>গণবাডাৰ উন্মুক্ত করিয়া ষ্টোন ৰাহিব</p>
+<p>THE ABDOMEN করিয়া একটি যিশ্চ লা বাখিয়া দিলে তাহাকে</p>
+<p>ABDOMINAL SECTION .-- কলিসিন্টটমি (cholecystotomy) বলে।</p>
+<p>(Coliotomy, LaparotoMy)) ( u)</p>
+<p>অপারেশান করিবার পুর্ব্বে রোগীকে বিশেষ- ইনসিশান দ্বাবা গলব্রডাব ২ইতে ষ্টোন ৰাহির কবিয়া পুনরাষ সেলাই কবাব নাম</p>
+<p>রপে অন্তপ্রধার্গের উপযুক্ত করিতে হইবে। কলিসিসট্যানডিসিস্ ( cholecystendysis)</p>
+<p>সময় থাকিলে পরগেটিভ প্রয়োগ মারা</p>
+<p>বোগীর ইন্টেন্টাইন সকল পবিষ্ণার করিবে৷ এবং ড্যাক্ট উন্মুক্ত কৰিয়া ষ্টোন বাহিব কৰিয়া দেলাই করাব নাম কলিডোকটমী ( chole-</p>
+<p>এবং অপারেশানের পুর্ব্ব রাত্তিতে এক্তোমেন</p>
+<p>ও পিউবিদ্ উত্তমরূপে ক্ষৌর করিয়া গরম dochotomy)। গল্বাডাৰ একেবাবে বাহির</p>
+<p>তাহাকে কলিসিস্টেক্টমি ৰুরিয়া দিলে</p>
+<p>জল ও সাবান দ্বারা পরিষ্কার করিয়া ধুইবে। ( cholecystectomy ) 引引)</p>
+<p>আম্বেলাইকাসের মধ্যে যাহাতে</p>
+<p>কোন</p>
+<p>WOUNDS AND RUPTURE</p>
+<p>প্রকার ময়লানা থাকে তৎপ্রতি বিশেষ OF THE SPLEEN-frog cong conta</p>
+<p>দৃষ্টি বাথিবে। তাহার পর এলকোহল্ ও</p>
+<p>কোরোসিভ সাবলিমেট লোশন ( 1:1000 )</p>
+<p>ন্ত হ</p>
+<p>হইলে ভয়ানক প্রকার</p>
+<p>রক্তহাব</p>
+<p>ষারা পুনরায় ধৌত করিয়া সাবলিমেট</p>
+<p>হাহাতে</p>
+<p>মৃত্যুর ও</p>
+<p>150</p>
+<p>আশঙ্গ থাকে। ইহার চিকিৎসা</p>
+<p>করিতে হইলে</p>
+<p>লোশনে গজ ভিঞ্জাইয়া অপারেশানের স্থানটি</p>
+<p>স্পিনেক্টমী কবিতে সিলিয়3মি করিয়া</p>
+<p>আবৃত করিবে ও ব্যাওেজ বাধিয়া রাখিয়া</p>
+<p>দিবে। এপেনডিগাইটিস্ হইলে খুব সতর্ক- হটবে। স্পিনের বাপ্চারে এন্ডোমেনেব भाषा त्रक खादगत हाकन</p>
+<p>তার সহিত রোগীকে নাড়াচাড়া করা উচিত,</p>
+<p>সকল বিদাযান</p>
+<p>কারণ ইহাতে এবদেন ফাটিরা যাইবার সঙ্গ- থাকিবে। এ রক জমাট বাঁধিয়া এব্রো- (मानद बाम मार्थ थाकिश यात्र। अहे क्षेकाद</p>
+<p>বনা আছে ৷ এই অপারেশানে সাধারণতঃ</p>
+<p>নব্য-অস্তুচিকিৎসা প্রণালী। জাইয়ারি, ১৯০৪</p>
+<p>পাবে। প্রথমবারেট ছুরি বসাহয়। এপোনিউ- নিম্বিখিত অন্তর্গুলির প্রয়োম্বন। ক্যালপেল,</p>
+<p>বোসিন পর্যান্ত যাইতে চটবে, উত্তর পার্শ্বের निकातन, aab wit छित्रकेंगि, इठे कांडा</p>
+<p>কর্ত্তিত ভেনেলগুলি ক্লাম্প কবিবে এবং চুইটা ডিসে ক্রিং ফরদেপ ১২,১৪ জোড়া হিমস্-</p>
+<p>বেক্টন্মাসেলের মধ্য দিয়া ছুবির ছাওেল টেটিক্ ফরসেপ, পেডিকেল ফবসেপ, হাজে-</p>
+<p>চালিত করিয়া ট্রানস্ভারসালিন্ ফাসিয়ায় ভরন নিভিলস, ইন্টেস্টাইন্তাল নিডিলস, একটা নিডিল হোলডার, ডেনেজ টিউব, গজ</p>
+<p>উপনীত হইবে। ঐ ফাসিয়াবতান করিলে প্যাভন, গজম্পন্ল, দিৱ, ক্যাটগাট, সিক-</p>
+<p>পেবিটোনিয়াম বাহিব হটবে,ডখন ইনসিশানেব ওয়াবমগাট, দেলাইন নিডিল ও কতকটা</p>
+<p>উভয়পার্শ্ব ফরসেপন দ্বাবাধরিয়াপেরিটেনিয়া-</p>
+<p>মেৰ মধাভাগ কাটিযা একটা ছিন্দ কৰিবে এবং সেলাইন সলিউশান। এতদ্বাতীত অপাবে-</p>
+<p>কাঁচিব ছাবা দেই ছিদ্র ৰন্ধিত কবিবে । এই শান অন্থগারে অপবাপর দ্রবোরও প্রয়োজন হইতে পাবে। অপাবেশানের পুর্বে সমুদয</p>
+<p>ছিন্দ্র মধ্য দিয়া এব্রোমেনের ভিতর পরীক্ষা অস্ত, স্পনজেস এবং প্যাডগুলি গণনা কবিষা</p>
+<p>কবিবে এবং ব্যাধিস্থান নির্ণয় করিয়া তাহা</p>
+<p>দুবীকবণের চেষ্টা করিবে : সময়ে সময়ে এই লিখিয়া রাখা এবং অপাবেশানেব পবে মিলা</p>
+<p>ইনসিশান বদ্ধিত করার প্রয়োজন হয়। ইয়ালওয়া উচিত।</p>
+<p>শুষ্ণ স্পন্ত অথবা প্যাড ব্যবহাৰ করা উচিত নহে, কাবণ</p>
+<p>ইনসিশানের পবই ডগলাসেব পাউচে একটা তাহার দ্বাবা পেরিটোনিযামে আঘাত লাগিতে</p>
+<p>বড়প্যান্ড বাথিয়া দিবে। সামাজ সামাজ পারে। পাড় এবং স্পন্জ গুলি ব্যবহাবেব</p>
+<p>এচিশান সকল অঙ্গুলি ছাবা ছিঁড়িয়া দিবে পূর্ব্বে সল্ট সলিউশানে ভিজ্ঞাইয়া নিঙডাইয়া</p>
+<p>এবং বড় বড় এটিশান গুলিতে ছইটি কবিয়া লওয়া উচিত।</p>
+<p>লিগেচাব বাঁধিয়া কাটিবে।</p>
+<p>অপারেশান OPERATION-এনেস্থিটিক প্রয়োগ</p>
+<p>শেষ হইয়া গেলে পেরিটোনিয়াম পরিষ্কৃত করিয়া বোগীকে চিৎ কবিয়া সোম্রাভাবে</p>
+<p>(toilet of the Peritonium) afara অথবা টেন্ডেলেন্বার্গ পরিশানে ( Tre</p>
+<p>হটবে। ক্যাভিটির মধ্যে অধিক রক্ষ সঞ্চিত andelenburg position ) টেবিলের উপব</p>
+<p>না হইলে বিশেষ কিছু করিবার প্রযোজন হয় শায়িত করিবে। রোগীর হস্ত পদাদি ও বুক</p>
+<p>না অধিক পরিমাণে রক্ত অথবা কোন প্রকার কম্বল হারা আবৃত করিয়া এবং অপারেশানেব</p>
+<p>সেপটিক পদার্থ পেরিটোনিয়ামে প্রবিষ্ট স্থানটীর চারিদিক ষ্টেরেলাইকড্ চাদর দিয়া</p>
+<p>হইলে প্রথমে ডগলাসের পাউচ স্থিত গরু</p>
+<p>স্পন্ত বাহির করিয়া নশ্মাল সল্ট সালিউশান</p>
+<p>অপারেশানের স্থানটি চাকিয়া রাখিবে। জার একবার উত্তমকপে ধৌর্ড করিয়া মধ্য-</p>
+<p>ক্যাভিটা</p>
+<p>ইরিগেট করিবে</p>
+<p>শারা</p>
+<p>সমগ্র রেখায় ছই ইঞ্চ লখা একটি ইন্সিশান করিবে,</p>
+<p>এবং অবশেষে সেলাইন সুইডের &gt; পাইন্ট এই ইন্সিশান কখন কখন সেমিলুনার লাইনে,</p>
+<p>আন্দাজ এন্ডোমেনের মধ্যে রাখিয়া লিবে।</p>
+<p>পেরিটোনিয়াম স্থিত সুইড অভি শীভ এব- क्रमन कथन अभिगाडीक दिखारन, कथन वा</p>
+<p>ছর্ভ হইরা যার।, রোগীর শব্যার পাদদেশ শন্ধান ছানে আবন্ধক মন্ত করা বাইতে</p>
+<p>ভিষক-দর্পণ।</p>
+<p>্রজানুয়ারি, ১৯০৪ উত্থিত কবিয়া বাথিলে ফুইড ডাযাফ্রাগমেটিক</p>
+<p>পেরিটোনিযামটি</p>
+<p>একটি</p>
+<p>কণ্টিনিউয়াস</p>
+<p>ক্যাটগাট স্থচাবেৰ দ্বাবা পৃথকভাবে সেলাই ৰিজ্ঞানে সঞ্চিত হয এবং সেই স্থানেব এবজ্ঞরশান শক্তি আধান বলিয়া অভি অৱ</p>
+<p>কবা হয় এবং অবশিষ্ট টিস্বগুলি অর্থাৎ সময়েব মধো সমুদয় গ্ৰুইড এবলর্ভূ হইযা</p>
+<p>মাদেশ, ফাসিয়া এবং স্কিন ইন্টারাপটেড</p>
+<p>এই কাবণে মপারেশানের পর</p>
+<p>গিল্প ওয়াবমগাট স্থচার ধারা সংযোক্ষিত কবা ষায় ৷</p>
+<p>১য়। কেহ কেহ পেবিটোনিয়াম ও অন্তান্য পেবিটোনিয়ামের মধ্যে কিয়ৎ প্রিমাণে দেশাইন শ্রুইড রাখিয়া দিলে শকের প্রকোপ</p>
+<p>সমুদয় টিস্থ একত্রে ইন্টাবাপ্টেড্সিক অনেক পবিমাণে কাময়। যাথ। পেথিটো-</p>
+<p>ওয়ারমগাট হচারেব দ্বাবা সংযোজিত কবেন। নিয়ামের বিস্তুত ইনফেকৃশান ঘটলে সেলাইন</p>
+<p>হুচাৰ প্রাৰম্ভ কৰাইবাৰ সময় ইন্টেস্টাইন সলিউশান ছাবা গজ ভিজাইয়া প্ৰত্যেক</p>
+<p>অথবা ওমেনটাম যাহাতে বিক্না হয় তৎ- ভিগিবা উত্তমরূপে মুছাইবে, পবে সমুদয়</p>
+<p>প্রতি দৃষ্টি বাথিবে। এবং সেই জন্য উত্তের ইনটেন্টাইন বাহিব করিয়া এক একটা তাংশ</p>
+<p>নাচে একখণ্ড গজ প্যান্ড রাথিয়া দেওয়া</p>
+<p>কতব্য। স্থচারগুলি বন্ধন করিবার পুর্বে এ উত্তমরূবে মুছাইয়া পুন:প্রবিষ্ট করাইবে</p>
+<p>পাড বাহিব কাবিয়া লইতে হটবে। তাহার লিভার ও ডায়াফ্রামের মধ্যস্ত ফসিগুলিব মধ্যে সেপটিক পদার্থ অদিক পরিমাণে সঞ্চিত</p>
+<p>পৰ ৬ গেপ্টিক গজ উড উল অথবা তালি থাকে, সেই কারণে ঐ স্থানটা অতি সতর্কতাব</p>
+<p>দিলিক্ উল মারা ডে স করিবে এবং একটা</p>
+<p>গ্যানেলবাইণ্ডিং দিয়া ব্যাণ্ডেজ করিবে। সহিত মুছাইবে। তৎপবে পুনরায় হুই তিন পাইণ্ট সেলাইন গলিউশান ঘাৰা মমগ্ৰ</p>
+<p>OPERATION FOR ACUTE ৰ্যাভিটী ইরিগেট করিবে</p>
+<p>APPENDICITIS-অপারেশান করি-</p>
+<p>এবং লম্বাবে একটা ইনসিশান করিয়া ডে্নেজ বসাইবে।</p>
+<p>বাব পুর্ব্বে এপেণ্ডিক্সের স্থিতিস্থান এবং দক্ষিণ কিডনীর নিকটণ্ডিত ফদাব মধ্য দিয়া</p>
+<p>ইনফেকটেড এরিয়াব</p>
+<p>সহিত</p>
+<p>এসেভিং ভেন করাই স্থবিধা জনক। কথন কখন</p>
+<p>কোলনের লিবেশান</p>
+<p>নিরপিত করিবে। লম্বার রিজ্ঞানে কখন বা পিউবিসের উপরে</p>
+<p>পীডিতস্থানেব উপরেই ইনসিশান করিতে মধ্যরেখায় কথন বা ভিজাইনার মধ্য দিয়া</p>
+<p>হইবে; কণন</p>
+<p>কখন মধ্য রেখায় এবং 🕒 ন করা হুয়া থাকে। সেপটিক অবস্থায়</p>
+<p>বা বামপাৰ্শে ইন্সিশান করিতে</p>
+<p>কথন কয়েকথগু আয়োডোফরম গজ দিয়া ডেন</p>
+<p>সাধারণত: এন্টিরিয়ার স্থপিরিয়ার</p>
+<p>হয় ৷ করাই স্থবিধা, তবে সময়ে সময়ে রবার টিউব</p>
+<p>ইলিয়াক ম্পাইন</p>
+<p>হইতে আম্বেলাইকাস ব্যবদ্ধত হইয়া থাকে। এন্ডোমেনের উগু</p>
+<p>পর্যান্ত একটা লাইন চানিরা, ম্পাইনের ছই বন্ধ করিবার পুর্ব্বে হেমারেজ সম্পূর্ণরূপে বন্ধ</p>
+<p>ইঞ্চ অন্তান্তরে উক্ত লাইনের সহিত সমকোণে করিবে, যন্ত্র ও ম্পানজ সকল গুনিয়া লইবে</p>
+<p>তিন ইঞ্চ লখা ইনসিশান দেওয়া হইয়া খাকে। এবং দেশটক অবহা ব্যতীত কোনরপ</p>
+<p>এই ইন্সিশানের এক ভৃষ্ঠীরাংশ ওষ্কেলে:- (छ रनम नाःशांत कत्रित नां। नांधात्र काः</p>
+<p>স্পাইমান লাইনের উপরে ধার্কিবে। 🗶 শির্মি জান্মারি, ১৯০৪ ]</p>
+<p>নব্য-অন্ত্রচিকিৎসা-প্রণালা। টোনিয়ামের ইনসিশান চুই অথবা তিন ইঞ্চ</p>
+<p>বাছির করিবাব প্রযোজন হয়।</p>
+<p>এচিশান হইবে কিন্তু অধিক এচিশান থাকিলে ইন-</p>
+<p>থাকিলে ধীরে ধীবে তাহা ছিঁডিয়া এপেনডিক্স</p>
+<p>উঠাইবে এবং এপেণ্ডিক্সেব নেক এবং সিশান বাডাইতে হইবে।</p>
+<p>McBuiney∢</p>
+<p>মিদো-এণেণ্ডিক্দে হুইটা সিন্ধ লিগেচার প্রথামত ওবলিক ইনসিশান কবিলে অধিক</p>
+<p>স্থাপন কথিয়া উভয় লিগেচাবেৰ মধ্যবতী স্থান নাৰ্ভ ফাইবাৰ কটিত হয় না এবং ভবিষ্যতে</p>
+<p>চেদন কবিয়া এপেণ্ডিকৃস বাহির করিয়া মাসল সকলেব এটে াফি হইয়া হাবনিযা</p>
+<p>এপেণ্ডিক্সের ষ্টাম্প কার্বনিক হটধার সম্ভাবনা থাকে না ৷</p>
+<p>ইতাতে অপর</p>
+<p>লইবে ৷</p>
+<p>এসিড দাবা পোডাইখা দিবে, এবং কতিত স্থবিধা এই যে, এই ইনসিশান ধারা এপিন-</p>
+<p>প্রান্ত বোলনের মধ্যে উল্টাইয়া লেম্বার্টস্রচারের ডিক্সের সর্বস্থানে উপনীত হয়তে পারা যায়।</p>
+<p>দ্বাবা সেলাই কবিবে। এপেণ্ডিকন কাটিবার এবং ইনসিশান মাসল গাটবাবের সহিত</p>
+<p>পূর্ব্বে তাহার উপবিস্থ পেবিটোনিয়ামের উপর রুজুভাবে থাকায় উণ্ডেব মুথ অধিক ক্ষাক इटेंग्र (gapiug) श्रारक ना। (शरिरहोनि-</p>
+<p>একটা সাকু লার ইনসিশান দিয়া গোডাব</p>
+<p>উন্টাইয়া এপেঙ্কিকসের গোড়া য়াম উনুক্ত কবিয়া এপেণ্ডিক্সেব স্থিতিস্থান</p>
+<p>অংশটা সাবধানে নির্দ্ধেশ কবিবে এবং কোন প্রকাব</p>
+<p>থেসিয়া সিন্ধ শিগেচাব দ্বারা বন্ধন করিবে। us वक्तानव भव धार्मा खक्म का हिया शृत्वा क এচিশান আছে কিনা, ডাহা পৰীক্ষা কৰিবে ।</p>
+<p>পেবিটোনিয়ামেব উল্টান অংশটা স্বস্থানে অন্নদিনজাত পাঁওায় সন্তবত: অধিক এচিশান থাকে না। ইনফেকৃটেড এবিয়ার চারিদিকে</p>
+<p>আনিয়া থালয়াব স্ভায় মুখটা সেলাই কবিতে আয়োডোফবম গজ পুরিয়া দিবে এবং উণ্ডেব</p>
+<p>हेहार्ड (Barkers method)।</p>
+<p>হইবে ।</p>
+<p>এক্স্ট্রাভেনেটেড্ ফিপিস্ না থাকিলে কিখা হুইধার রিট্যাক্ট করিয়া এনেত্বিকৃসের নিম</p>
+<p>পেবিটোনিয়াম অধিক আক্রান্ত না হইলে দিয়া গন্ধ চালিত করিবে।</p>
+<p>এপেণ্ডিকস</p>
+<p>কিমা এপেণ্ডিকন পাফে বিটেড অথবা গাাং- খুন্ধিতে হটলে পেবাইট্যাল পেবিটোনিয়ামের</p>
+<p>গ্রিণাস না হটলে উভয়েব মধান্থিত গলগুলি উপর দিরা অঙ্গুলি চালিত কবা উচিত। First</p>
+<p>বাহিব করিয়া ঈষহক সল্ট সলিউশান বারা outward, next backwarb and finally inward) এই নিয়মে অস্থলি চালিত</p>
+<p>ক্যাভিটি ইরিগেট করিবে এবং উপ্ত সেলাই</p>
+<p>করিয়া দিবে। প্রত অধবা উপরোক্ত অব- করিলে প্রথমে যেন্থান অনুভূত হটবে— ত: হাই কোলান। উহার উপরিস্থিত লংজি-</p>
+<p>স্থার কোনটা বর্ত্তমান থাকিলে উণ্ডের মধ্য- চিইডিজাল ব্যাও দেখিতে পাইলে তাহা</p>
+<p>স্থিত গল বাহির করিবে না৷ উণ্ডের উভয়-</p>
+<p>করিয়া মধ্যজংশ খুলিয়া কোলান বলিয়া স্থির সিদ্ধান্ত হটবে। কোণ-</p>
+<p>প্রাস্ত সেলাই লের উপর দিয়া অঞ্লি চালিত করিয়া শেষ-</p>
+<p>রাখিবে, এবং ড্রেনেজের বন্দোবস্ত করিবে। আহত উপনাভ হইলে উহার পশ্চাতে এবং</p>
+<p>এই রোগ ধারা এপেণ্ডিক্সু মধ্যে</p>
+<p>4243 ঈবৰ অভাস্তরদিকে এলেভিক্স পাঁওয়া</p>
+<p>অক্ৰিষ্ট হইয়া থাকে, তজ্জ একবাৰ সামির ন সমরে সমরে সোলনের প্রায়ভাগ</p>
+<p>আক্রান্ত হুইরা স্পারাম হইবার পর এবং পুল.</p>
+<p>[ জান্মারি, ১৯০৪</p>
+<p>ভিষক-দর্পণ। রার মাক্রান্ত হইবার মধ্যবতী অবস্থায় অপা-</p>
+<p>বাছির করিতে হয়, তবে স্থলবিশেষ রাথিয়।</p>
+<p>দেওয়াও উচিত। যদি এপেনভিক্স, এব্সেস রেশান করা উচিত। প্রথম রোগ আক্রম</p>
+<p>ক্যাভিটিৰ মধ্যে আলগা হইয়া ঝুলিতে থাকে ণের তিন সপ্তাহ পবে অপারেশান কবা</p>
+<p>বা তাহা শ্লাফ্ হইয়া যায় বা এব্সেদ্ উচিত। কাবণ দেই সময় পঁজ থাকে না</p>
+<p>কাভিটির সন্ডিত সামান্য মাত্র লাগিয়া থাকে, এবং অপারেশানে কোন প্রকাব ভয় থাকে</p>
+<p>তাহা ১ইলে এপেনডিক্স বাহির কবিয়া না। এই অবস্থায় McBurney সিধির উপৰ এক্সটার্নাল ওব্লিকের ফাইবাবের সহিত</p>
+<p>ফেলিতে হটবে ৷ কিন্তু যদি তাহা এব সেস সমরেখায ইন্সিশান করিয়া এক্সটার্নাল</p>
+<p>ব্যালের সহিত দুচ্তাবে সম্বন্ধ থাকে এবং ওব্লিক, ইন্টারস্তাল ওব্লিক ও টান্সভাবনালিস</p>
+<p>ভাহাকে প্রদাহজাত পদার্থ মধ্য হইতে ট্রিডিয়া মাসেলের ফাটবারগুলি পৃথক কবিয়া (না</p>
+<p>আনিতে হয় : তাহা হটলে এপেনডিক্স বাহির কাটিয়া) ট গন্সভাবসালিদ্ ফাসিয়া ও পেরিটো-</p>
+<p>কবিতে চেষ্টা করা অন্থচিত ৷ কাৰণ তদ্বাবা</p>
+<p>এবদেন প্রাচীব ছিন্ন হইয়া পুরু সমুদয় পেবি- নিয়াম</p>
+<p>ইহাতে মাদেল</p>
+<p>ছেদন কবেন।</p>
+<p>টোনিয়াল ক্যাভিটিব মধ্যে চডাইয়া পড়িতে ফাইবার সকল কন্তিত হয় না এবং তজ্জন্য হার্ণিয়া</p>
+<p>তইবার</p>
+<p>সভাবনা</p>
+<p>থাকে না !</p>
+<p>পারে I Deaver, Murphy এবং ততাত McBurney নিম উপায়ে উগু বন্ধ কবেন-</p>
+<p>কতকগুলি সার্জ্জন সকল স্থলেই এপেণ্ডিকৃস পেবিটোনিযামে একটা কণ্টিনিয়ান ক্যাট-</p>
+<p>কাটিয়া ফেলিতে বলেন। এই নিয়ম নিবাপদ</p>
+<p>ট্রিস্ভাবসালিস্ ফেসিয়ায</p>
+<p>বলিয়া বোধ হয় না, কাংণ এপেণ্ডিকৃষ্ গাট স্থচাৰ, কেঙ্গারু টেন্ডন এবং স্থিনে সিন্ধ ওয়ারম</p>
+<p>কাটিয়া ফেলিতে গেলে বোগী মরিতে পাবে।</p>
+<p>সবকিউটিকিউলাব ষ্টিচ্ প্ৰয়োগ</p>
+<p>না কাটিয়া---রাথিয়া দিলে সচাবচব তাহাতে গাটের</p>
+<p>এবসেন হইয়াছে বলিয়া বোধ</p>
+<p>আব হইয়া তাহা পচিযা যায। সত্য বটে, করেন। হইলে পারকাশন কবিয়া যেস্থানে dullness</p>
+<p>ইহাতে একটা ফিক্যাল ফিল্চ,লা হইতে পাওয়া ষাইবে সেইস্থানে পুপাৰ্টস্ লিগা-</p>
+<p>পারে কিন্তু প্রায়ই ভাহা আপনা হইতে মেন্টের সহিত সমাস্তরাল ভাবে ইন্সিশান</p>
+<p>সাবিয়া যায়। আবে ফিক্যাল ফিশ্চুলা হইয়া</p>
+<p>এব্সেস্ এণ্টিরিয়ার</p>
+<p>ষদি আরোগা না হয় তথাপি এপেণ্ডিক্স করিতে হইবে। এন্ডোমিনাল ওয়ালের সহিত সংযুক্ত থাকিলে</p>
+<p>কাটিয়। ফেলা উচিত নহে; কারণ অপর ইন্সিশান পেরিটোনিয়্যাল ক্যাভিটী পর্যস্ত</p>
+<p>প্রকার অপারেশানে ফিক্যাল ফিল্চ,লার যাইবে না ৷</p>
+<p>প্রতিকার করা যাইতে পারে।</p>
+<p>TIDS. যদি এন্ডোমেন উন্মুক্ত করিবার পর এব সেন্</p>
+<p>দেকে ভাবী এবদেস্ উৎপন্ন হয়,</p>
+<p>এবং লক্ষিত হয় এবং তাহা এন্ডোমিনাল্ ওয়ালের</p>
+<p>অপারেশানের পর এপেঞ্জিক্স</p>
+<p>রাখিয়া সহিত সংযুক্ত না থাকে, তাহা হইলে এব্-</p>
+<p>দিলেও রোগীকে কষ্ট পাইতে হইয়াছে, সেসের চারিদিক গল্যারা পূর্ণ করিয়া এব সেদ</p>
+<p>এরপ দৃষ্টাস্থ অধিক দেখা যার না।</p>
+<p>ডাক্তার উন্নুক্ত করিবে। অধিকাংশস্থলেই এশেনডিক্স ডিভার এরেশ এপেণ্ডিকৃস্ দুর</p>
+<p>করিন্তে</p>
+<p>সর্বপ । জান্মুয়ারি, ১৯০৪]</p>
+<p>অকর্ত্তব্য। মনস্থ করিলে এব,ডোমেনের মিডিয়ান লাইনে</p>
+<p>ইরিগেশান্</p>
+<p>পুঁয</p>
+<p>এবদেশে</p>
+<p>নিঃদারিত হইলে এপেণ্ডিক্স নিষ্ণাশিত হউক তিনি একটা ইন্সিশান্ করেন, এবসেসের পরিধি প্রান্ত গজ দিয়া আপুবিত কবেন,</p>
+<p>বা না হউক প্যাদ্রগুলি বাহির করিয়া লইবে অপব একটি ইনসিশান দ্বাবা এবসেস উন্মুক্ত</p>
+<p>কিন্তু আয়োডোফবম গলেব লম্বা লম্বা স্তুত্তেলি</p>
+<p>যথাস্থানে বাথিয়া দিবে (Von Hook) এবং কবেন, তাহার পর disinfect ক্রিয়া ডেনেজ টিউব বসাইয়া দেন, তাহাব পর</p>
+<p>এবসেদেদেবে গছরর মধ্যে আয়োডোফরম গল্ পবিবেটন গল খুলিয়া লইয়া মিডিয়ান ইন্সি-</p>
+<p>প্রবেশি ৬ থাকিবে। শান বন্ধ করিয়া থাকেন। এপেণ্ডিক্সের</p>
+<p>সর্যপ।</p>
+<p>লেখক শ্ৰীযুক্ত ডাক্তাব বেবতীবঞ্চন বায়।</p>
+<p>( পুৰ্ব প্ৰকাশিতেব পর , ) সাধাবণো এরপ বিখাস আছে যে, সর্ধপ</p>
+<p>চিকিৎশায় Iodoform এবং Carbolica</p>
+<p>আসন অতি উচ্চ। তথাপি অনেক স্থলে তৈল ঘায়ে ব্যবহার কবিলে ঘা পাকে এবং উহা শীঘ্ৰ শুকায় না।</p>
+<p>এই বিশ্বাদেব</p>
+<p>ইহাদেব দ্বারা উপকার পাওয়া যায় না। সর্ষপ বশবন্ত্রী হইয়া আমার অনেক বোগী, আমি</p>
+<p>তৈল সম্বন্ধেও অনেক স্থলে এরপ ঘটিয়াছে। সর্ধপ তৈল ব্যাবস্থা কৰিলে, ইহা ব্যাবহাৰ</p>
+<p>একপ অবস্থায় বোগেব মৃলীভূত কারণের করিতে আপত্তি করিত এবং মায়েব একটু</p>
+<p>দিকে লক্ষ্য কবিয়া কাৰ্য্য কবিতে হয়। রোগের ভাল ঔষধ দিলাম না বলিয়া মনে মনে</p>
+<p>কাবণ দূব করাই চিকিৎসা Iodoform এবং হু:খিত হইত। কিন্তু ইহাতে ফল পাইয়া,</p>
+<p>Carbolic অপেক্ষা সৰ্বপ তৈলেৰ ক্ৰিয়া আবার ভাহাদেব অনেককে ঘায়ের রোগী</p>
+<p>151</p>
+<p>কিস্ত</p>
+<p>ইহাব সম্বন্ধে অনেকণ্ডলি</p>
+<p>হুবিধাও আছে। দেখিলে সর্যপ তৈজ ব্যবহার করিবার জন্ত উপদেশ দিতে শুনিযাছি৷ আমি আজ ৪.৫</p>
+<p>()) ইহা কোন প্রকার বিযাক্ত পদার্থ বৎসর যাবৎ নানাপ্রকার ক্ষত রোগ চিকিৎ-</p>
+<p>নয় ! পারদ সংক্রাস্ত ঔষধ, কার্বলিক এসিড.</p>
+<p>আয়ডোফবম্ প্রান্থতি ফলপ্রাদ ঔষধের স্কায় সায় সর্যপ ভৈল ব্যবহার করিয়া সন্তোষ জনক কল লাভ করিতেছি ৷ চিকিৎসা কার্য্যে</p>
+<p>ক্ষত ছারা শরীরে প্রাবেশ করিয়া কোন প্রবৃত্ত হইয়া কোন একটা ঔষধ বা প্রক্রিয়ার</p>
+<p>প্রকাব বিষ ক্রিয়া উৎপাদন করে না। উপর সকল সময় সম্পুর্ণরপে নির্ভর করা যায়</p>
+<p>(২) ইহার গদ্ধ অভৃত্তিকব</p>
+<p>নৰে ৷</p>
+<p>আয়ডোফরম্, কার্বলিক এসিড নৃতন মায়ে না; উপায়স্তর অবলমন করিতে হয়। যেমন কুইনাইন আরের মহৌষধ, কণ্ড রোগ</p>
+<p>প্রয়োগ করিলে জলন অর্ধাৎ উপদাহক ক্রিয়া</p>
+<p>ভিষক-দর্পণ।</p>
+<p>জিন্যু য়ারি, ১৯•৪</p>
+<p>ব্যবহাবেই অনেক স্থলে ক্ষত আরোগ্য হইয়া প্রকাশ করে। এবং অধিক মাত্রায় ব্যবহার করিলে ক্ষত আরোগ্য করিতে সমর্থ হয় না।</p>
+<p>থাকে। Liniment Ammonia প্রস্তু ইহার উপদাহক' ক্রিয়া নাই। যথেচ্ছা ব্যবহার</p>
+<p>কবিতে olive oilৰ স্থলেও অনেকে নাৰিকেল করিলেও উপকার বই অপকারেব সন্তাবনা</p>
+<p>তৈল ব্যাবহাৰ কৰিয়া থাকেন। আমি সৰ্ধপ</p>
+<p>তৈল ব্যবহার করিয়া থাকি। নাই ৷</p>
+<p>কারণ ইহা</p>
+<p>(0) हेहा यहि सूलक खरः म्वल</p>
+<p>‘‘ৰফ বাত্ম”</p>
+<p>ইহাতে olive oil</p>
+<p>অতি ধারাপ</p>
+<p>সহজে প্রাপা।</p>
+<p>অপেক্ষা ভাল</p>
+<p>ফল হইয়া থাকে। বাস্ত 3(9)5 বকমেব হৰ্গন্ধ ইহা ব্যবহাব কবিলে দুবীভূত</p>
+<p>প্রযোগে অলিভ অয়েল স্নিন্ধ কারক, আবরক হয়। ফলত: ইহাব চুর্গন্ধ নাশক শক্তি অতি</p>
+<p>ও আন্তর্কারক। এমোনিয়া লিনিমেণ্ট প্রস্তুত</p>
+<p>কবিতে এরপ ওগেবিশিষ্ট জিনিষ ব্যাবহারের প্রবল ।</p>
+<p>আবন্থকতা বোধ হয় এমোনিয়াৰ উগ্ৰতা</p>
+<p>সর্বপ তৈলেব ডে সিং সম্বন্ধে বিশেষ</p>
+<p>হ্রাদ করা। অলিভ অয়েল দ্বাবা যে পরিমাণ কিছ বলিবাব আবশ্রক নাই। সাধাবণ পবিষ্ণার পুরাতন বস্ত্র কিম্বা লিণ্ট তৈলে</p>
+<p>উল্লান্থাস হয় তাগ সৰ্ষপ তৈল মারাও</p>
+<p>পবস্তু ইহাব আর এক স্থবিধা</p>
+<p>হইতে পাবে নিমজ্জিত করিয়া ক্ষতোপরি প্রয়োগ করিবে।</p>
+<p>এই যে, কোন কোন ব্যক্তি বিশেষতঃ বালক- তৈল এরপ পবিমাণ দিবে যেন ক্ষত স্থান সকলো আন্ত থাকে। বাঘীর গহবব কিম্বা</p>
+<p>দিগেব পক্ষে অসহনায় এমোনিয়ার উগ্রগন্ধ নালী তৈল পূর্ণ কবিয়া তৈলাক্ত লিণ্ট বা</p>
+<p>সর্ধপ তৈলে অনেকটা চাপিয়া রাথে। বস্তু ছারা পবিপুরিত করিয়া দিবে । আবশ্রকা-</p>
+<p>ন্দ্রত্রবৎ ক্রিমি একটা সামান্স রোগ।</p>
+<p>গ্রথমত: ইহার চিবিৎদার প্রতি কেহ বড নুষায়ী ডে সিং ২।৩ বার পবিবর্ত্তন কবিবে।</p>
+<p>একটা লক্ষা করেন না। পরিণামে ইহা</p>
+<p>आधुर्याम (यमन "मध्य जाद अफ़्श् मन्)ा ."</p>
+<p>২ইডে নানাপ্রকাব ভযাবহ রোগোৎপত্তিব ব্যবস্থা আছে ডাক্তারী চিকিৎসাতেও একটী মুল্যবান ঔষধের পরিবর্ত্তে কথঞিৎ তদ্গুণ</p>
+<p>সম্ভাবনা। ভুক্তভোগী মাত্রই জ্ঞাত আছেন---</p>
+<p>ইহাকি প্রকার শণীরের অস্বচ্ছলতা দায়ক। বিশিষ্ট স্থলভ দ্রব্য ব্যবদ্ধত হইয়া থাকে।</p>
+<p>এক কিন্থা অন্ধ আউন্স পরিমাণ সর্বপ তৈল কাৰ্ব্বলিক অয়েল প্ৰস্তুত কবিতে হইলে</p>
+<p>ইষ্ট্রফ করিয়া পিচকা ীর শ্বারা Rectuma অলিভ অয়েল আবশ্রক। কিন্তু অনেকেই</p>
+<p>ভিতৰ দিয়া ১০া১ঃ মিনিট রাখিলে ক্রিমি অলিভ অন্তেবে স্থলে নারিকেল তৈল কিম্বা</p>
+<p>নষ্ট হয়। এই প্রক্রিয়ামল ত্যাগ করিবার তিল তৈল ব্যাবহার করিয়া থাকেন। লেখক</p>
+<p>পুর্ব্বে আবশ্রকারুযায়ী ২াঃ দিন অস্তর করিতে কাৰ্ব্বলিক আয়েল প্ৰস্তুত করিতে সৰ্যপ তৈল</p>
+<p>হয়। এতদ্বির প্রতাহ সানের পূর্ব্বে তৈন ব্যবহার করিয়া থাকেন ৷ ইহাতে স্থবিধা এই</p>
+<p>মাথিবার সময় একটা অস্থলি তৈলে নিমজ্জিত বে. কাকলিক এসিড যে পরিমাণ প্রযোজন তমপ্রেক্ষা কম দিলেও চলিতে পারে; যেহেতু</p>
+<p>করিয়া গুরুষারে ২.৩ বার প্রবেশিন্ত করা</p>
+<p>আবশ্রক। অর্শ: রোগ চিকিৎগার আরুষ্টিক সর্ষণ তৈল পচন নিবারক এবং স্লুধু ইহা জান্থুয়ারি, ১৯০৪ ]</p>
+<p>সম্বপ। সর্ধপ তৈল উক্ত প্রকারে ব্যবহার কর।</p>
+<p>গীড়ার পক্ষেও উপকাবী। পূর্ব্ব বঙ্গে এইরপ</p>
+<p>চক্ষে তৈল দেওয়া সময়ে একটা স্থম্য প্রবাদ বিশেষ ফলপ্রাদ। কোন কোন ব্যক্তির এরপ প্রকারের কোষ্ঠ কাঠিত আছে যে মলত্যাগ</p>
+<p>চলিত আছে:--- কালে অসন্থ যন্ত্রণা, এমন কি সময় সময়</p>
+<p>‘‘কাণে কচু চোকে তেল্। বক্তহ্রাব ও হইয়া থাকে। এমতাবস্থায় কিছ</p>
+<p>তাঁব বাজী না বৈদ্য গেল্॥" দিন ১া২ আউন্স পরিমান সর্যপ তৈল ইষ্দ্রঞ্চ</p>
+<p>প্রকৃত পক্ষে খাঁহারা স্বাস্থ্য বক্ষা সম্বন্ধীয় এই করত: পিচকাৰী দ্বারা প্রতাহ মলত্যাগেব</p>
+<p>প্রকাব সামান্ত সামান্ত নিয়মগুলি যন্ত্র প্রবক পুর্ব্বে Rectumর ভিতর দিলে বক্তস্রাব না</p>
+<p>পালন কবিয়া থাকেন, তাঁহাবা বড় একটা হইয়া অনায়াসে মল বাহির ১ইয়া আইদে।</p>
+<p>বৈদ্যের ধার ধারেন না। देशारण Sphincter Animuscles Spasm</p>
+<p>আমি করেকটী তরুণ এবং পুথাতন</p>
+<p>গনোরিয়া বোগীর আব বন্ধ করিবার জন্ত কমিয়া ক্রমে ক্রমে স্থাভাবিক শিথিলতা স্থায়ীরপে সম্পাদিত হয়। আমি এই বোগেব</p>
+<p>সর্বপ তৈলেব পিচকারী প্রয়োগ কবিতে একজন ভুক্তভোগী ছিলাম। কিছুদিন কেবল</p>
+<p>দিয়া স্বন্দর ফল হইতে দেখিয়াছি। শীত- মাত্র এই প্রক্রিয়া অবলম্বনে, অন্ত কোন</p>
+<p>কালে অনেকের জিহ্বায় যা হইযা থাকে।</p>
+<p>দিবসে ২াত বাব সর্যপ তৈলের কুলকুচি কবা- ঔষধেব আভ্যস্তরিক ব্যাবহার ব্যতীত স্থন্যব রপে আরোগ্য লাভ করিয়াছি।</p>
+<p>ইয়া কয়েক জনের এই প্রকাব জিহ্বার মা</p>
+<p>আরাম করিয়াছিলাম। অতি অর সংখ্যক</p>
+<p>কোন প্রকাব মঞ্চন দ্বাবা দন্ত পরিষ্কাব কবা অপেক্ষা কষায় আম্বাদযুক্ত সরস বৃক্ষ-</p>
+<p>রোগীতে কোন ঔষধের উপকারীতা উপলদ্ধি শাধা দ্বাবা দাতন করা নানা কারণে উপকাব</p>
+<p>কবিয়া কোনরূপ সিদ্ধান্তে উপনীত হওয়া</p>
+<p>যায় না৷ এই বিষযের বিস্তর পরীক্ষা হওয়া জনক। দন্ত পরিষ্ঠার কবা হইলে পব, দন্ত- কাষ্ট তৈলে নিমজ্জিত কবিয়া কয়েকবার</p>
+<p>আৰ্ব্যক ।</p>
+<p>কলিকাভায় যথন প্রথম বিউবনিক প্লেগ উত্তমরূপে দস্তধাবন করিলে মাডির ক্ষত ও</p>
+<p>দেখা দেয তথন "সর্বপ তৈল প্লেপের প্রতি- স্থলা স্থন্দররূপে আরোগ্য হইয়া থাকে এবং মুখের হুর্গন্ধ নষ্ট হটরা থাকে। এই নিয়মে</p>
+<p>শোধক ম্বরপ' এই বলিয়া সহর ময় বিষম</p>
+<p>এক হুজুগ উঠিয়াছিল ; এবং অনেক লোকে দন্তধাৰন করিলে অনেক প্রকাব দন্তরোগ</p>
+<p>ন্নানের পূর্ব্বে ধুব করিয়া সর্যপ তৈল মাখিত। হইতে নিষ্ণৃতি পাওয়া যায় এবং বুদ্ধবয়স পৰ্যাৰ দৰগুলি অবিকৃত এবং কাৰ্য্যক্ষম</p>
+<p>বান্তবিক ইহা প্লেগের প্রতিবেধক কিনা</p>
+<p>লেখক সে বিষয়ে অহুসন্ধান করিতে পারেন etca 1 ন্দেক প্রাচীন লোকে লানের পূর্ব্বে</p>
+<p>নাই ।</p>
+<p>এই স্বোগে কয়েকৰন কবিয়াৰ মুচ্ছিত ১০,২০ দিবস অস্তার চক্ষে তৈল দিয়া</p>
+<p>সর্বপ তৈল গেগের প্রতিষেধক ঔষধ বলিয়া থাকেন। ইহাতে বৃষ্টি শক্তি প্রসর থাকে।</p>
+<p>পেটেন্ট বাহির করিয়াছিলেন। এই স্ক্রীযোগ কোন কোন একার পিরঃ-</p>
+<p>ভিষক-দর্পণ।</p>
+<p>জাকুয়ারি, :৯০৪</p>
+<p>গা চড় চড় করিতে থাকে। তাহাতে এক</p>
+<p>সর্ষপ তৈলের এমন কতকণ্ডলি চমৎকার</p>
+<p>প্রকাব যন্ত্রণ। উপস্থিত হয়। গুণ আছে যে, তদ্বিষয় অনেকে সহজে বিশ্বাস</p>
+<p>অনেকের</p>
+<p>গায়ের চামড়া ফাটিতেও আরম্ভ করে। করিতে চাহেন না। এবং কাহারো কাহারো</p>
+<p>তৈলেব ব্যাবহারে এ সকল কষ্ট দুর হয়। নিকট এই বিষয় বলিতে যাইয়া আমি</p>
+<p>বঙ্গ দেশের তায় গরম ও সেঁতসেতে বিশেষরূপে উপহাস্তাম্পদ হইয়াছি এবং এসব</p>
+<p>জায়গায় তৈল মৰ্দন প্ৰথাব আৰু একটা কথা নিতাস্তই গুলিখোরি—এইরপ উত্তবেও</p>
+<p>উপযোগিতা আছে। এই প্ৰথাৰ গুণে আপায়িত হইয়াছি। কিন্তু ইহা আমাদেব</p>
+<p>লোকে শীত, গ্রীষ, রৌস্ত, রৃষ্টি সহজে সহ স্বাস্থ্যরক্ষা সম্বন্ধে এত আবশ্রকীয় যে, বঙ্গবাসী কলেজেব প্রিন্সিপাল শ্রদ্ধেয় শ্রীযুত</p>
+<p>করিতে পাবে; অনেক ব্যাধিব হস্ত হইতেও</p>
+<p>সহজেই রক্ষা পাইয়া থাকে।</p>
+<p>कौर्ग भौर्ग ७ গিরিশচন্দ্র বস্থ এম, এ, মহাশয় নীতি</p>
+<p>হর্বল লোকদিগকে, বিশেষতঃ যাহাদের পক্ষ</p>
+<p>উপযুক্ত</p>
+<p>বালকদিগের শিক্ষার</p>
+<p>কোমল হৃদয়ে বিধয়টী বন্ধমূল কবিবার জন্ত নিয়</p>
+<p>ক্ষ্মকাসেব সন্তাবনা আছে তাহাদিগকে</p>
+<p>অনেক বিজ্ঞ চিকিৎসকই ভাল করিয়া তৈল শ্রেণীর কোন স্কুল পাঠ্য পুস্তকে অতি স্থন্দর রূপে বর্ণনা করিয়াছেন। তাহাব সার</p>
+<p>মাথিবার ব্যবস্থা দেন। চাষা ভূষা ও মুটে এম্বলে উদ্ধৃত হইতেছে। যদিও শাস্ত্রে</p>
+<p>মজুর লোকে বাত্তে শয়নের পূর্ব্বে তৈল মাথে,</p>
+<p>ইহাতে যে কেবল মশার উপদ্রব কমে এবং আছে "যুক্তিযুক্তমুপাদেয়ং বচনং বালকাদপি" তথাপি উপদেশ গর্ভ বচন বুদ্ধের মুখে ওনিলে</p>
+<p>গাঢ় নিদ্রা হয়, এমন নহে; ইহাতে ম্যালে- গোকে তৎপ্রতি যেমন অফুরক্ত হয় বালকের</p>
+<p>রিয়া জ্ঞরের ভয় ও কমিযা থাকে।</p>
+<p>100 A M</p>
+<p>তৈল মর্দ্দনের ব্যবস্থা থাকিলে সেঁতা বায় মৃথে তনিয়া তত্রপ হয় না। বিশেষতঃ বুদ্ধেবাই</p>
+<p>ও সেঁতা ভূমিব দোষও বড় কিছু করিয়া প্রক্নতপক্ষে উপদেশ দ্বিবার অধিকাবী।</p>
+<p>উঠিতে পাবে না। এই কারণ নিজের পাণ্ডিত্য প্রকাশে যন্ত্রপব</p>
+<p>সমস্ত শরীরে অর অর করিরা এক না হটয়া উক্ত মহাম্মাকে উপদেশকের</p>
+<p>কি দেড় ঘণ্টা কাল এমত ভাবে খৰিয়া তৈল আসনে উপবিষ্ট করাইলাম।</p>
+<p>মালিশ করা উচিত যেন উহা দেহ মধ্যে</p>
+<p>আমাদের দেশের মত গবম দেশে লানের পূর্ব্বে গায়ে তৈল মাধা নানা কারণে উপকার</p>
+<p>কিছু দিন মালিশ ক্রিলে</p>
+<p>প্রবিষ্ট হয়। জনক। উত্তমরপে ঘষিয়া, রগড়াইয়া তৈল</p>
+<p>শরীর ক্রমশ: অধিক তৈল শোষণ করিতে মাথিলে শোণিতের গাঁও বৃদ্ধি হয়; ম্বক,</p>
+<p>সমর্থ হয়। গ্রীমকাল অশেক্ষা শীত লালেই কোষল, মন্থণ ও উজ্জল থাকে। গাঁচড়চড়</p>
+<p>স্বভাবতঃ শরীরে তৈল অধিক পরিমাণে সহজে করেনা; চন্দ্র রোগের প্রাহ্রতাৰ হয় না;</p>
+<p>গ্রবিষ্ট করান যায়। তৈল বন্ত অধিক শরীর সিম্ব 6 হুত্ব থাকে। গা থোলা রাখা</p>
+<p>প্রবেশ করান যায় ওছই ভাল। জানের</p>
+<p>পূর্ব্বেই ভৈল মাখিবার আগস্ত সময় ৷ আলগ আমাদের অভ্যাস ৷ এ অবস্থার ভাল করিয়া তৈল না মাথিলেই গা তম ও বন্ধলে হইয়া</p>
+<p>ভাবে তৈল মৰ্দন করিয়া আমি সংবস্থা জান্মুয়ারি, ১৯০৪ ]</p>
+<p>স্বপ । কৃশকায় লোককে স্বল এবং হালপুষ্ট হটতে</p>
+<p>প্রযুক্ত হইতে পারে। শান্ত্রেও আছে ‘বল্পিন দেখিয়াছি। তৈল মৰ্দনে সমস্ত পেশী এবং</p>
+<p>দেশে যদাচার:। ভির জাতির আচার সায়ুৰ সঞ্চালন হইয়া থাকে ! ইহা একটী</p>
+<p>অহুকরণ করা কোন ক্রমেই হিতকর নয়। ব্যায়াম বিশেষ। তর্বল ব্যক্তিদিগের পক্ষে</p>
+<p>হিন্দুব</p>
+<p>সাত্ত্বি ক</p>
+<p>আহার ত্যাগ করিয়া এই তৈল মন্দন ব্যায়াম বিশেষ উপযোগী</p>
+<p>যঁহোয়া ইংবাজীধবণের আহাবে শরীরকে Massage অর্থাৎ অঙ্গ মর্দন অনেক চিকিৎ-</p>
+<p>উন্নত কবিতে চান, তাঁহাদের শোচনীয় পরি- সায় উপকারী। এ সম্বন্ধে একটা স্থন্দর</p>
+<p>ণাম ফলই এবিষয়ের উৎকুষ্ট দৃষ্টা হ হল। প্রবন্ধ কম্বেক থণ্ড ভিষক-দর্পণে প্রকাশিত</p>
+<p>এক পোয়া দ্বত পান করিলে শবীবের যে হট য়াছিল। এ প্রবন্ধে যে সব পীড়ার কথা</p>
+<p>পরিমাণ উন্নতি সাধিত হয়। এক চটাক সর্ধপ উল্লেখিত হইয়াছে তাহাব অনেক গুলিতে</p>
+<p>তৈল লোমকৃপ-পথে শরীরে প্রবিষ্ট করাই-</p>
+<p>লেও তাহা হইয়া থাকে। যাঁহারা তৈল আমি তৈলের সহিত Massage ব্যবহাব</p>
+<p>মাথার পক্ষপাতী, উগিদের মধ্যে অনেক করিয়া দেখিয়াছি ইহা শুধু Massage অপেক্ষা অনেক উপকারী। যদি কেহ এক</p>
+<p>বিজ্ঞলোকের মুখেও এইরপ কথা শুনিয়াছি।</p>
+<p>এই কথা আমি সম্পূর্ণ বিশ্বাস কার। বিভিন্ন কি ছই মাস কাল উক্ত নিয়মে তৈলমৰ্দন করেন তাহা হইলে তিনি উপলব্ধি কবিতে</p>
+<p>প্রকার ব্যবহার প্রণালীভে যে একই জিনিষে পারিবেন যে তাঁহার শরীর অনেকটা সবল</p>
+<p>বিভিন্ন প্রকার ফল চইয়া থাকে চিকিৎসা</p>
+<p>প্ৰত্যহ তৈল মাথিয়া বাঁশেব হইয়াছে ৷</p>
+<p>শাস্ত্রে এ দৃষ্টাস্তেব অভাব নাই। কিস্ত যাঁহারা লাঠি পাকাইলে যেমন উহা সহজে ভালে না</p>
+<p>এবিষয়ে বিশ্বাস স্থাপন করিতে চাহেন না এবং উহাতে ঘুণ ধরিতে পারে না, সেইরপ</p>
+<p>আমি তাঁহাদিগকে কিছুদিনের জন্ত সর্বপ আমাদের দেহ যষ্টিও তৈল হার৷ পাকাইলে</p>
+<p>তৈলের গুণ নিজ নিজ শরীরে পবীক্ষা করিতে ইহা অভ্যস্ত মন্ত্রুৎ হয় এবং অনেক প্রকাব</p>
+<p>অন্নরোধ করি। আমাব অন্যরোধ রক্ষা কবার রোগ ইহার কাছে ঘেঁষিতে পাবেনা।</p>
+<p>প্রবৃত্তি কিংবা অথকাশ অনেকের নাও হইতে পাশ্চাত্তা শিক্ষাভিমানী অনেকে তৈল মাথা</p>
+<p>পারে। কিন্তু বেদের ভায় প্রামাণিক পঞ্চম</p>
+<p>বেদ নামে অভিহিত “আয়ুর্ব্বেদ” শাস্ত্রের কথায় চাষার কার্য্য মনে করেন এবং বলেন পাবান</p>
+<p>কাহারো অবিশ্বাস করিবার বোধ হয় কোন মাখিলেই যখন সাহেবদের তৈল মাথার কাজ হয় তথন আমাদের না হইবে কেন ? ইহাদের</p>
+<p>কারণ নাই। তৈল-মর্দন আমাদের শবীরের</p>
+<p>পক্ষে কিরপ উপকারী "আয়ুর্বেদ" হইতে লৰ অপনয়ন অন্ত এই মাত্ৰ বলিলেই যথেষ্ট</p>
+<p>উদ্ধৃত নিম্নলিখিত লোকই ভাহার উৎকুষ্ট ৰত্মিন দেশত বো জন্মী তক্ষং তত্তীবধম হিত্তম্" অর্থাৎ বে দেশে বাহার জন্ম তাহার</p>
+<p>প্রমান :---</p>
+<p>अज्ञामहेखनर लिर्हर निर्हामहेखनर लग्नः । অভ বসই দেশজাত উষধই হিতকর। একথা</p>
+<p>भग्रामहेखनर मांगर मारगामहेखनर मुटर # ক্ষেম্য উষ্ধ সমকে থাটে না; আমাদের</p>
+<p>ম্বতাদপ্টগুণং তৈলং মৰ্দনাপ্ত ভক্ষণাৎ। मामाक बारहात बामा थाउना जमय जयरकर</p>
+<p>ভিষক-দর্পণ।</p>
+<p>্ জান্যুয়ারি, ১৯০৪</p>
+<p>তৈলেব খুব বেশী ঝাঁঝ খাকিলে এবং ই হা অর্থাৎ অন্ন হইতে আটা, আটা হইতে</p>
+<p>কাহারও পক্ষে কণ্টদায়ক বোধ হইলে, তৈল হয়, হয় হইতে মাংস হইতে ঘুত এবং ঘুত হুইতে তৈল আটগুণ পৃষ্টিকর ৷</p>
+<p>কিন্ধ তৈল</p>
+<p>সামান্সরপে উত্তপ্ত করিরা লওয়া উচিত।</p>
+<p>প্রসিদ্ধ ‘‘অমৃত-বাজার’’ পত্রিকা কোন যে দ্বত হইতে পৃষ্টিকব তাহা ভক্ষণে নয়, মৰ্দনে।</p>
+<p>এক চিকিৎসাগ্রন্থ সমালোচনা প্রসঙ্গে</p>
+<p>বলিয়াছিলেন-"Over ninety percent ম্বত আমাদের আহাগ্য সমুদয়েব মধ্যে যে সর্বাপেক্ষা উৎক্বষ্ট এবং উচা যে আমাদের of the diseases which a practitioner শরীবের পক্ষে অতি আবস্তাকীয় তদ্বিষয়ে সন্দেহ has to treat in the muffassil of নাই। এইজন্স বোধ হয় ‘‘আয়র্বেদে’’ দ্বত</p>
+<p>Bengal are represented by phases সম্বন্ধে এইরূপ বর্ণনা দেখিতে পাওয়া যায় :-- of Malarious fevers." তথাৎ বঙ্গদেশের</p>
+<p>মফঃস্বলে চিকিৎসক যে সমস্ত বোগ চিকিৎসা ‘‘ঋণং কৃত্বা দ্বতং পিবেৎ” অৰ্থাৎ ঋণ কবি</p>
+<p>করেন তাহাদের মধ্যে নক্ষইটীর শধিকই য়াও ঘৃত পান করাউচিত। “বিষালক্ষী পাপাপহং” অর্থাৎ ইহা বিষ নাশ করে.</p>
+<p>মালেবিয়া জব হটতে উৎপন্ন। এই কথা</p>
+<p>অতি রঞ্চিত বর্ণনা নহে, হর্তাগ্য ভারত পাপ নাশ করে এবং অলম্মী দুর করে।</p>
+<p>বাসীবপক্ষে ইহা প্রাত্তাহিক প্রত্যক্ষ ঘটনা। কিন্তু আমাদেব অবস্থা এত শোচনীয় হইয়া দাড়াইয়াছে, আমাদের বাহুলা থবচ</p>
+<p>মালেবিয়া আমাদের কিরুপ ভয়ানক শত্রু বাড়িয়াছে এবং ম্বতও এত মহার্ঘ্য হইয়াছে</p>
+<p>তাহার বর্ণনা কবা নিম্প্রোজন। লোকে</p>
+<p>রোগে, শোকে এবং বিপদে পতিত হুইলেই যে, আমরা আব মৃত পান করিতে পাবি না। এমত অবস্থায় এমন স্থলত, এমন</p>
+<p>গ্রহের দোষ দিয়া থাকে। যে সর্ধপ তৈল সহজ প্রাণ্য দর্ষণ তৈল দ্বতের প্রতিনিধি</p>
+<p>বাবহারে এবস্থাকার ভয়ানক শক্র ‘‘ম্যালে- শ্বরূপ ব্যবহার না কবি কেন গ আমি সকল</p>
+<p>রিয়া জরেব ভয় ও কমিয়াথাকে” তাহা থে প্রকার কঠিন রোগমুক্ত বোগীদিগকে</p>
+<p>ত্রিকালজ্ঞ আয়ুর্ব্বেদাচার্ব্য «ষিগণ “মালে ক্রমাগত ৪ ৫ দিবদ অর পথ্য করিলে পব,</p>
+<p>রিমা" নাম স্থষ্ট হইবার বহুপুর্ব্বে "গ্রহদোষ- স্র্বপতৈল ঈষ্চুষ্ণ কবিয়া সমস্ত শরীরে</p>
+<p>নাশক" বলিয়া বর্ণনা করিয়াছেন ভাহা বড আন্তে আন্তে মৰ্দ্দন করিতে উপদেশ দিয়া</p>
+<p>বিষর নহে। এ হেন অসীম</p>
+<p>জ্যাশ্চর্য্যের থাকি। ইহাতে রোগী শীঘ্র শীদ্র বললাভ</p>
+<p>কল্যাণকর সর্যপের বিষয়ে দক্ষতার সহিত করিতে থাকে। কোন ক্ষত ডে সিং এবং</p>
+<p>প্রবন্ধ লিখিয়া ধন্তবাদাই হই এরপ শক্তি অন্ত্র করার পূর্ব্বে আমি অস্ত্র এবং হন্তে স্থন্দর</p>
+<p>আমার নাই ৷ তবে যথকিঞ্চিৎ বাহা লিখি- রূপে তৈল মাথিয়া লইয়া থাকি। সকলপ্রকার</p>
+<p>লাম তাহাতে পাঠকগণের নিষ্ট উপহান্তা- ৰ্যবহারের জন্তুই সর্যষ তৈল বিশুদ্ধ এবং</p>
+<p>ম্পদ না হইলেই এ কুদ্র লেখক পুরস্কুত টাট্ৰা হওয়া আবখ্ৰক। ভেলাল তৈলে</p>
+<p>এবং ভবিষ্যতে লিখিতে উৎসাহিত হইবেন। সভোষজনক কল লাভ করা যায় না।</p>
+<p>((주학생일))</p>
+<p><em>Scan pages 6–18 of the <a href="https://www.indianculture.gov.in/rare-books/title=ভিষক_-_দর্পণ,_খন্ড_১৪,_সংখ্যা_১_-_২/nid=2677771">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: চতুর্দনা খণ্ড ভিষক্-দর্পণের স্থচী পত্র।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+চতুর্দনা খণ্ড ভিষক্-দর্পণের স্থচী পত্র।
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. মধূমেহ কুষ্ঠ ও চর্মরোগে হিড্নোকার্পস তৈলের ( তুবরক তৈলের ) ব্যবহার।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. মধূমেহ কুষ্ঠ ও চর্মরোগে হিড্নোকার্পস তৈলের ( তুবরক তৈলের ) ব্যবহার।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,550 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2683085-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. শিশু-ওলাউঠার প্রধান ঔষধ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. শিশু-ওলাউঠার প্রধান ঔষধ
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ওলাউঠা (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+বিজ্ঞাপন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+চল্লিশ বৎসরের অভিজ্ঞতা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ওলাউঠার প্রকার ভেদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. আক্ষেপিক ওলাউঠার প্রধান ঔষধ ও চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ওলাউঠার বদ্ধিতাবস্থার চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. শিশু-ওলাউঠার প্রধান ঔষধ
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. শিশু-ওলাউঠার প্রধান ঔষধ
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 শিশু-ওলাউঠার প্রধান ঔষধ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. পথ্য ও পানীয়
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 শিশু-ওলাউঠার প্রধান ঔষধ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-">Chapter 4: শিশু-ওলাউঠার প্রধান ঔষধ<a class="headerlink" href="#chapter-4-" title="Permanent link">&para;</a></h1>
+<h2 id="41-">4.1 শিশু-ওলাউঠার প্রধান ঔষধ<a class="headerlink" href="#41-" title="Permanent link">&para;</a></h2>
+<p>(Infantile-cholera-Remedies)</p>
+<p>Aconite. একোনাইট ইপুরা-সিমাপিয়ম্</p>
+<p>Æthusa-Cynap.</p>
+<p>Antim-Crud. এণ্টিয-জন্ড আর্জেণ্টম নাইটাস …</p>
+<p>Argentum-Nitzas</p>
+<p>Apis-Melifica. এপিন্-মেলিফিকা<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">1</a></sup> ওলাউঠার চিকিৎসায় 300</p>
+<p>Elatetium. C টলাটিরিয়স্ ইপিকাকুয়ানা</p>
+<p>Ipecacuanha.</p>
+<p>49.4</p>
+<p>Ferrum-Phos. ফেরম-ফস</p>
+<p>Kali-Phos. ক্যান্সি-ফস odot</p>
+<p>Kali-Bromide. ক্যালি ব্রোমাইড</p>
+<p>Opium. ওপিয়ম্</p>
+<p>Podophyllum. পডোফাইলম্</p>
+<p>Psorinum. সোবিনম্</p>
+<p>Ricinus. রিদিনস্<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">2</a></sup></p>
+<p>চল্লিশ বৎসরের অভিজ্ঞতা।</p>
+<p>১৩১ ৰা পঢ় দ্ববোথিত গ্যাস বা ডে নের গ্যাসোৎপাদিত বিষে ( Sewer gas) রোগ উৎপন্ন হইতে পাবে অথবা কলেরা-এপিডেমিকের সমন কোন বার্টীতে বা পল্লীতে রোগের গ্রাহ্র্ভাব বশতঃ কোন গতিকে ক্ষীণ ু এবং হুর্বান অথবা স্ক্রোফিউলস * ধাতুর শিশুগণকে এই রোগ আক্রমণ করিতেও পারে কন্তু অধিকাংশ-স্থলে দন্ত-নির্গম (dentition) কারণ হটয়া কিম্বা কেবল অভিদার (gastric catarrh) আরস্ত হইয়া জনশঃ নীতিমত কলেরায় পরিণত হয়। বলিতে কি, প্যাথলজি (Pathology) অনুসারে ইহার নাগ (Enteritis, Collitis বা Gastro-Enteric-catarrh হওয়াই উচিত। এইজন্থ দেখ। অভিদার এবং ঔদরাময়িক-কলেরার আক্রমণাবস্থার ঔষধ সকলই---- এই রোগের নিরপিত ঔষধ। এখন কারণ বুঝিলে-- ঔষধের তালিকা এড দীর্ঘ কেন ?<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">3</a></sup></p>
+<p>ওলাউঠার চিকিৎসায়</p>
+<p>এক্ষণে লক্ষণ সমূহের প্রতেদ দেখাইয়া কিরপে কোন্ললক্ষণের উপযোগী কোন্ ঔষধ নিব্বাচন করিতে হইবে তাহা বলিব। শিশু-কলেরা রোগও বড়ই আশন্ধা-জনক; ইহাকে সাসাগ্র জ্ঞান করিয়া তাচ্ছিল্য করিবেনা। শিশুরা তাহাদের পীড়ার পক্ষণ সকল বলিতে পারে না---এবং বলিবার ক্ষমতা তথনও পথান্ত জন্মায নাই। চিকিৎসককে লঞ্চণ স্কৃত আপনি বুঝিয়া লইতে হইবে---- এই জন্ত বাহে ও বনির উপর অধিক লক্ষা বাথা চাই ও সেই সঙ্গে বাহ্যিক লক্ষণ সকল ও পুজান্তপুজারপে পরিজ্ঞাত হইতে হইবে। শিশুমাতৃন্তন পান কৰিলে মাতার আহারের বিষয়ে বিশেষ লক্ষ্য রাথিয়া চিকিৎসা কবিতে হইবে। তথন যত ‘‘কোটু-কেনা’’ মাতাকেই সহিতে হইবে ও গ্রয়োজন ২ইলে তাঁহাকেও ঔষধ সেবন কবিতে হইবে। মাতাৰ তলেৰ ত্ব ৰাডিয়া সত্তানের উদরাসয় হইয়া ক্রমে উহা শিশু-কলেরায় পবিণত হইলে মাতাকে কয়েক মাত্রা ক্যলিকেরিয়া-</p>
+<p>দিলে যত উপকাৰ হয় কেবল খোগীকে উষ্ধ দিলে তভ উপ- কার হয় না। বহু দিনের চিকিৎদায় এই অভিজ্ঞতা প্রত্যক্ষ করিয়া তবে সাহস কাররা বলিতে সমর্থ হহতেছি। তোমরাও নিজ-নিজ চিকিৎসায় এই মতে চলিয়। নিশ্চয়ই অভূতপূব্য ফল পাচবে ভ তথন এই কথা স্মৰণ কৰিবে।</p>
+<p>একোনাইট—(Aconite) শিত হঠাৎ পীড়িত</p>
+<p>হহলে (একোনাইটেয় পাঁড়া হঠৎে আগে তাহা অনেকবান বনা ২ই নিছে) গ্রীষ্মকালে দিনে যখন থুব গরম ও রাত্রে ঠাওা এইরাপ খাতুতে পাঁড়া হইলে, কিশ্বা ভিজিয়া বা ঠাণ্ডা লাগিয়া অথবা ঘান হঠাৎ বন্ধ হইয়া</p>
+<p>চলিশ বৎসরেব অভিজ্ঞতা।</p>
+<p>200 পীঙ়া হয়ক, আর প্রদাহের (inflamation) প্রথম লক্ষণ সকল দেখা দিলে এবং একোনাইটের বিশেষ-লক্ষণ সকল (characterestic symptoms ) যথা—ছট্ফটানি, ঘেন্যেনানি, অত্যস্ত পিপাসা, গা খুব গরম, গায়ের চামড়া থস্থসে; আব নাড়ী জত মোটা ও স্থুল (full hard and quick) ও বাহে --জলবৎ, সর্জ, পিত্তজ, আম-মিপ্রিত, রক্তন, মিখিত; এবং পেটে ভয়ানক বেদনা ও যন্ত্রণা — কোন রকমে সন্তিপায় না, তাই এ পাশ্ ও পাশ্ করে আব কাঁদে; এবং যাহা পানকরিয়াছে তাহা বমি ও সেই সঙ্গে ঘর্ষা থাঁকিলে ইহা অব্যর্থ। Æthusa Antim-Crud Calcarea-Carb Ipecac ইথুজা, এণ্টিম-ক্রড, ক্যাল্কেরিয়া কার্ব্ব, ইপিকাক</p>
+<p>এই চারিটি ঔষধের লক্ষণ এত সমতুল্য যে, উহাদের লক্ষণের শ্রভেদ বিশেষ রূপে না জানিলে ঔষধ-নির্ব্বাচনে ভূল হইবার সন্তাবনা।</p>
+<p>দেশ ! ইথুজা, ক্যাল্কেরিয়া,এণ্টিমূ-ক্রুড ্ও ইপিকাক্ এই চারিটি ঔষধেই থুব বমি আছে অথচ বমির প্রভেদ কত দেশ। ইথুজায় বমি ও গা-বমি-বমি, থ্বই বেশী; ইপিকাকে বমি আপেক্ষা গা-বন্মি-বন্মি বেশী; ইথুজায় গা-বন্মি-বন্মি ইপিকাকের মত; কিন্তু এণ্টিম-ক্লডে গা-বনি-বনি নাই তাহা নহে--তবে ইথুজা- ও ইপিকাকের ভুলনায় কম---আর এণ্টিম্-ক্রেড়ে গা-বমি-বমি চলিয়া গেলেও বমি খুব থাকে। উথু জায় বমি-- এই ছধ ধাইল তথুনি বমি করিল--- ঝিন্ত বন্যি দধির মত জমা-জমা--- এত বড় বড় জমা থেন উঠিবার'</p>
+<p>ওলাউঠার চিকিৎসায় 508 সময় গলনলী বন্ধ হইয়া যায় আর এই জনা-জনা হব কথন কথন শান বাহরিদ্রাও সবুজ রঙের ও হয়। এণিট মৃ-ক্রেডে কিছু থাইলেই বা জলপান করিবামাত্র ভুক্তদ্রবা বা জলবৎ বমি কিশ্বা নিডান্ত শিশু হইবে জমা-জমা বমি কিন্তু ইথুজার মত অত জমা-জমা নহে। এ িটিম্-জেত যেমন বনি অধিক তেমান অন্তলাও কাট্ৰমিও আধক। ইপিকাকে বন্ধি অধিক, গা-বন্দি-বন্দি আরও অধিক উথুজোয়ে বনির পর ছেলে একেবারে যেন ‘’স্তাতা-ক্যাতা’’ (exhausted) হয়ে পড়ে, আর সঙ্গে সঙ্গে যুমিয়ে পড়ে, কিন্তু যুম ডেন্ডে উঠ, গেই 'ক্ষা। এ পিটম-জেড ইথুজার ন্তায় জোরে ( with rush ) বমি উঠে না। ইথুজা---কঠিন রোগে (severe cases) থেখানে আছারের দোষে বা গ্রীদ্বাকালের উদরাময়-হেতু অথবা দন্তনির্গন জন্ত শিশু পীড়িত হইয়া নিতান্ত ত্রবল ररेश शज़िशाएं। (that have been prostrated by a long course of bad diet, by summer complaint or irritation of teething.) ইপিকাকের বমন, আহার মাত্র বা কাদিবার পর বটে, কিন্তু ইপিকাকে জিহ্বা প্রায়ই পরিক্ষার---কদাচ সামান্স অপরিষ্ঠার-; আর এলিটম্নলেডে জিহবা ভয়ানক শাদা; এইটা ইহার বিশেষ লক্ষণ ( characterestic symptom ) বলিয়া জানিবে। জিহ্বার আগা ংইতে গোড়া ( over the whole dorsum of the tongue ) পুর শাদা শেপ বা কোটিং ( coating ) টংরাজীতে ইহাজে ( white-wash ) পলিয়া পাকে – সময়ে সময়ে এই শাদা কোটিং ফিকে হায়িলা রক্ষের</p>
+<p>চল্লিশ বৎসরের অভিজ্ঞতা।</p>
+<p>200 (slightly yellowish tinge) হয়; কিন্তু তাহা গ্রায় জিন্ত্রার পশ্চাৎভাগে (on the back part of the tongue) গাবে i এণ্টিমৃ-ক্রেডে-বমন, পেটভার ও অজীর্ণ, পাকস্থলীর গোলগালে হয়। আগে বলা হইয়াছে উথুজায় বমির পর ঘুম ভাজিয়াই ক্র্ধা, শিও সেই মন্ত মাতৃস্তন ধাইতে চায়। এণ্টিম-ক্রেডেও বমির পরই কুধা, কিয় মাতৃস্তন পান করিবার পরই বসি করিলে আর স্তন পান করিতে চায় না অন্ত গ্ৰ থাইতে চায়। মনে থাকে ইথুজায়</p>
+<p>ব্যির জ্যা-হ্য (curdled milk) শাদা, হলদে ও সবুজ রঙের কিন্তু এেণ্টিম্-ক্রেডে কেবল শাদা রণ্ডের।</p>
+<p>ইথুদ্ধায় বাহে –তরল, ফিকে-হলদে; (yellowish) এবং ফিকে- গৰুজ ; ( greenish ) জলৰৎ, আমযুক্ত, সৰুজ-আমযুক্ত, এবং বাহেৰ সময়ে ও আগে পেটে খুৰ ব্যাথা ও বেগ থাকে। আগে বলা হইয়াছে ইথুজার রোগ কঠিন ও হাতের বুড়ো আঙ্গুল মুটো কোরে থাকে এবং চক্ষু যেন উল্টে পড়ে বা একদৃষ্টে রোগী চেয়ে থাকে; (হাইড্রোসিয়া- নিক-এসিড দেখ) সময় সময় চোয়াল ধরে যায়, নাড়ী খুব জত পুষ্টি ও ग्रोग, (quick but small and hard) आछन जात ও निजाय চন্কাইয়া উঠে। অভিপতার ফলে একটি বিষয় যাহা বুঝিয়াছি তাহা জানাইতেছি--ইণুজাতে কঠিন রোগ আরোগা হয় যটে কিন্তু শেষে অন্ত अवत्यत आरबाजन ध्य। यथा Psorinum त्नात्रितम् (Sulphur) সলফর ইত্যাদি।<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">4</a></sup></p>
+<p>ওলাউঠার চিকিৎসায় 204 (generally profuse); বাছের সঙ্গে ছোট ছোট মলের কুদ্ধিবা জমা-জমা হলদে এর্গন্ধযুক্ত হথের কুচি থাকে।</p>
+<p>এ ণ্টিমৃ-ক্রেডের-রোগীর ধাত্টা চিকিৎসকের মনে রাথা উচিত। ছেলে ভয়ানক খুঁৎ-খুঁতে---তার দিকে কেহ চাহিলে তার সহ হয় না, তাই কাঁদে—কিছুতেই তার আর ভাল লাগে না, কেবল খ্যান্-ঘানানি ও কারা; নাকের ডগা, মুখের কোন্, জিহ্বার ধার গুলি ফাটা-ফাটা (Nostrils and corners of mouth sore and cracked; At other times you will find the borders of the tongue sore and red)</p>
+<p>ইপিকাকে বাহো—খুব সর্জ, থাসের মত সর্জ, (green as grass) অল সৰ্জ, জলবৎ নেবুর রসের রণ্ডের ভামি; পুথুর যুজ-বুজের ন্যায়; (fermented) নিদ্রাকালে যদি অল্প আল হাত পা ও পেশী নডে আর রোগীর অন্ত আজরভাব থাকে তাহা হইলে ইপিকাকে ন্দারোগ্য হয়। ক্যাল্কেরিয়া-কার্ব্ব “ক্যালকেরিমার ধাতের ছেলে (Calcareachildren) দেখলেই চেনা যায় ও বেগ বোঝা যায় কিন্তা ডেমন সহজে বোঝান যায় না---ক্যাল্কেরিয়ার ধাতের ছেলেগুলির পেটুটা গেঁড-গেঁড়ে হাত পা গুলো রোগা-রোগা, চেহারা টে পা-টে গা, গোল-গাল, নাক দিয়ে সিগ্নী গড়ায়, আজ কান পাক্চে-কাল দাঁত গুলিতে পোঁকা ধরে বাখোর কাদছে-একটা না একটা লেপেই আছে; সাথায় ঘাম হচেই, আর গার সাথায় যেমো গন্ধ ধোঁওয়াইলেও যায় না। হানিমানের এই উপদেশ ষেন স্বরণ থাকে যে রোগীর ধাঁতৃ (constitution)वृत्तिमा 'अष्य आध्यांग कत्राई यथाथ' हिकिएमा। काल्टकप्रिमाम वारय</p>
+<p>চল্লিশ বৎসরের অভিজ্ঞতা।</p>
+<p>309 শুবুজ, (green) শাদা খড়ির মত (chalc-like), জলবৎ, (watery) ফিকে-শাদা (whitish) ফেকাশে (whitish gray) এবং অধিক পরিমাণে জলবৎ হল্দে বাংহ্য-এড তরল যে বিছানার চাদরে কেৰল অল্ল ফিকে ছোপ ধরে। (Large, watery, yellow,--- merely staining the diaper yellow) আর বাহে তুর্গন্ধ ও থর-গন্ধযুক্ত (Fetid and pungent) এগন কি পচা-ডিমের গন্ধের ঞ্চাম ( smelling like rotten eggs )। ক্যাল্কেরিয়ায় বাহের এই বিশেষজ্ঞটী যেন মনে থাকে---বাহ্যের গন্ধ থুব টক্ও বাহ্যের সঙ্গে জমা-জমা ছথ জীর্ণ না হইয়া নির্গমন ( undigested containing curdled milk)। ইথুজায় বমির সহিত আছে বাহ্যের সহিত কিন্তু জমা-জমা ছধ ( curdled milk ) নাই আবার ক্যাল কেরিয়ায় উহা যত অধিক এণ্টিম-ক্রডে তত নহে---তবে অল্প সল্প আছে। ক্যাল কেরিয়ায় বাহ্যের সহিত শাদা ছোট ছোটকুমী (ascarides) নির্গত হয়। এশ্টিমন- জ্রডে ছেলের মুথের দিকে তাকাইলে পর্য্যন্ত রাগ করে, কাঁদে, ঘান্- খান্ করে--- ক্যাল কেরিয়ায় তত না হৌক--- ছেলে খুব এগ ্ওঁ যে, বেৰণ কাঁপে, ( obstinate and self-willed and criese persistenity) ছেলেকে কোলে তুল্লে যেন ফ্যাল, ফ্যাল, করে 'চেয়ে থাকে ও বাত্যে ব্যায় দক্ষণ ভ্রহ্মতেলো বদে যায় (cranial sutures widely open and fontanelles open and sunken) ৷ আগে থে ক্ষোফিউলস-ধাতৃর ( scrofulous diathesis ) কথা বলিয়া গিরাছি— ক্যাল্বে দ্বিয়াতে সেই জোফিউলদ্-ধাতুর ( scrofulous diathesis ) ভবি (picture of similarity) দেখিতে পাইবে অর্থাৎ ছেলেঁস পেটটা ডাগর যেন টেপার্টি---কিন্তু মুধধানি সেটুকান ও গায়ের চাঁমড়া.</p>
+<p>- ওলাউঠার চিকিৎসায় 304 যেন কোঁচকান (wrinkled skin)। মনে থাকে থেন থে, কুয়ালুক কেরিয়ার বাহ্যেও টক্--বমিও টক্। থুব জানিবে যে, ক্যাল্কেরিয়াতে হেলের দুধ সহা হয় না---যেমন থাইল অসনি উহা জমা-জমা বা খুব জমাট দধির মন্ত ব্যা করিল অথবা ত্ররপ জ্রমা-জমা (lumps) ইইয়া বাংস্ হইয়া গেল। ক্যালকেরিয়ায় ক্ষুধা ও পিপাসা খুব বেশী; ছেলে ক্ষায় সদাই হাঁই হাঁই করে। বাহ্যে রঙ্আগে বলিয়াছি হল্দে, সবুৰ ও জলবৎ---উহাতে কিন্তু টকৃ-গন্ধ আছেই। দন্ত-নির্গাদে বিলম্ব ( tardy dentition) ক্যালকেরিয়ার নির্দ্দিষ্ট লক্ষণ। (দন্ত-নির্গমে বিলম্ব এবং তজ্জন্য ভেদ ও বসিতে ক্যামোমিলাও নিদিষ্ট বটে কিন্তু ক্যামোমিলার মানসিক-লক্ষণ সকল না থাকিলে উহার প্রয়োগে ফল হয় না।) ক্যালকেরিয়ায় পাকস্থলীর নিয়দেশে যেন কি উঁচু হয়ে থাকে ( Pit of the stomach swollen like an inverted saucer ) ও প্ৰধাৰ প্রায়ই পরিষ্ঠার কিন্তু অতিশয় থর-গন্ধ ও তুর্গন্ধময়।</p>
+<p>এই বারে ক্যালকেবিয়ার ধান্তের আদত কথাটি বলিয়া শেষ করিব। শা সর্বনাই ঠাওা (feet constantly cold and damp) আর ঘুমাইলে আতরিক্ত ঘশ্র মাথাব পশ্চাৎ ভাগে হয় এমন কি বালিস্ তিজিয়া যায় ( profuse sweat on the head when sleeping specially on the back of the head wetting the pillow, )</p>
+<p>ক্যাল কেরিয়া-ফন ( Calcarea-Phos) প্রায়ই</p>
+<p>স্কৃপ লক্ষণ ক্যালফেরিয়া-ফার্কের মন্ড তবে ইহার বাহে প্রায়ই সবুতা, অজীৰ্ণ, গরম, বাঞ্জের সময় খুব ফটু-ফটু করিয়া আওয়াজ হয়, ( with much spluttering) [এই লকণ কার্জেন্টন্ নাইট্রানে ও আছে]</p>
+<p>চল্লিশ বৎসরের অভিজ্ঞতা।</p>
+<p>১৩৯ জ পুৰ জোনে নিগত হয় (green watery stools forcibly expelled) এবং বাহের সঙ্গে খুব বায়ু স’রে। নাক, কান, দাড়ী, খুব ঠাওা ও অনবরত বমি অথচ শিশু মা’র গাই ছাড়িতে চাহে না। ছেলে যেন শুকিরে দড়ি হয়ে যায় আর তাহার গায়ের চামড়া, নল হয়ে যেন ঝুলে</p>
+<p>ক্যালকেরিয়া-ফসের রোগীর ধাত্ত---ক্যালকেরিয়া-কার্ব্বের পড়ে ৷ রোগীর ধাতের মত। আর্জেন্টম্ আদে নিক এপিন,-মেলিফিকাArgentum-Nitras Arsenic Apis-Melifica</p>
+<p>আর্জেন্টম্----রোগী ভয়ানক মিছিরি চিনি বা বাতাসা ধার, এবং দিতে একটু বিলম্ব ২ইলে কাঁদে, বায়না করে। আর্জেণ্টমের রোগী বড়ই শীর্ণ যেন শুকিয়ে কাটী হয়ে গেছে, (Who are thin, driedup, looking almost like mummies) হাত পা গুলি কেবল ' হাড়ের উপর চামড়া চাকা ( The boys are apparently nothing but skin and bones )। বাহ্যে খুব বাযু-নিঃসরণের সহিত হয়, উহা সবুঞ্জ, নাপ-হড়-হড়ে ( slimy ) আর মনে থাকে অর্জ্জেন্টমে থাইলেই বাহ্যে হয়—অার এত শীঘ্র হয় যে মুথে থাবার দেওয়া আর যেন বাহ্যে হুইয়া বেরিয়ে আদে। ইহাতেও চটফটানি আছে তবে সে কেবল ছৰ্মলতার হুন্ত। পূর্ব্বে বলা আছে আর্জ্রেণ্টমে খাস-কষ্ট আছে আর বুব জোরে টেনে ফোঁাস ফোঁাস করে নিশাস ফেলে (difficulty of breathing with long sighs ) (</p>
+<p>আদে নিক---- (Arsenic) আদে নিবের লক্ষণ সকল ওলা- উঠা-ভাগে খুব বিষদরগেই বর্গন। করা হইয়াছে। বাংহা ও বসি</p>
+<p>ওলাউঠার চিকিৎসায় 380 ছইই আহার বা পানের অনতি-বিলম্বেই বুদ্ধি হয়। আনেকখার জেপ ও বমি, ভেদ চাল-ধোয়ানি জলের মত অথবা ফিকে হলদে রঙ্কে অঞ্চীর্ণ ভেদ-পরিমাণে খুব বেশী নয় কিন্তু অত্যন্ত শীঘ্র শীঘ্র হয় ও ভেদে ভায়ানক গচা-গন্ধ। প্রবল পিপাগাও ছটফটানি ও সেই সঙ্গে কুন্ত শিশুর যেন কি ভয়ানক কণ্ট হইতেছে -- এইমণ ডাব দেথিলেই আগে- নিক অগ্রেই দিবে কারণ এই পিপাসা ও চটফটানী শিশুদিগের পীড়ার আধিক্যে হয় বুঝিতে হইবে। আসে নিকের বমির রঙ জলবৎ, সবুজ, হলদে ও পিত্তজ আর রোগীর গায়ে হাত দিয়ে দেখ বরফের ন্তায় ঠাওা কিন্তু অন্তরে (internally) যেন জলে যাচ্চে---সেই জন্যই অত ছটফটানি ও পিপাসা। ( সলফারের পিপাসা ও ছটফটানি খুব, তবে খুব ঠাও৷ চায় ও নাড়ী বেগবতী, আসে নিকে ঠাওা চায় না, নাড়ী যেন নাই বা বড় ক্ষীণ )।</p>
+<p>এপিস্----( Apis mel ) ছেলেদের উদরাময়ে ও শিশু-কলেরায় এপিস একটি অমূল্য ঔষধ। বাহ্যে প্রোয়ই হলদে, রঙ-শূক্ত জলেব মত, কাল্চে জলের মতা; সময়ে সময়ে ফিকে সবুজ, চট-চটে (slimy) হলদে ও ভালবৎ-‘‘দুর্গন্ধ-ভেদ অথবা বেদনা শুন্তু’’ অসাজে বাহ্যে, মলম্বার খুলিয়া থাকায় প্রতি বাহ্যেই অসাড়ে হয় আর শিশু ভাহাজানিতেও পারে না। পিপাসা এককালে নাই-- বমন জলবৎ ও টক-গদ্ম-যুক্ত, ৰায়ুতে পেট-পরিপূর্ণ ও ফোলা, পেট ডাব্ধা, পেটে হাত দিলেই টাটান-বাথা বোধ করে-এমন কি হাঁচিতে কাশীতে বেদনামুন্ডব করে, প্রস্রাব এককালে বন্ধ বা যদি হয় তাহা যৎসামীনা, ও বিনা কোঁথে নির্গত হয় না-- খুব অধিক পরিমাণে এবং সীয় সীয় 'প্রধাষও অনেক সময়ে হয়। জবে, পা গঙ্গম, বিকার, পাদ্চরতা, আর</p>
+<p>চল্লিশ বৎসবেব অভিজ্ঞতা।</p>
+<p>285 লেই আজ্ঞা ও অজ্ঞানভাবের সহিত মধ্যে মধ্যে চিক্কীড দিয়ে চেঁচিয়ে উঠা-সাথা গরম বিশেষতঃ সাথার পশ্চাৎ দিক অধিকতর গরম---আব দেই সঙ্গে মাথা ঢালা অথবা কেবল মাথা নেড়ে বালিস ঢু মেরে কেলে দেয়-(boring of the head back into the pillow)। হাত খুব ঠাণ্ডা আৰ জনিক সেই ঠাণ্ডা নীচে হইজে উপব্নে উঠে।</p>
+<p>বেলাডোনা---(Belladonna) শিশুদিগের গ্রীমকালের শীডা ( summer complaints ) যাহাকে শিশু-ওলাউঠা ( Infantile Cholera) বলিয়াই নির্দ্ধেশ করা হয় এবং বস্তুতঃ যাহা রোগ নির্ণর শ্বলৈ এন্টেরো-কোলাইটিস বা গ্যাসটো-এনটেবিক-ক্যাটার নাসে 'পাতিহিত হয় pathologically Entero-collitis or Gastro-enteric- 'catarrh); বেলাডোনার প্রদাহ নিবাবণের ক্ষমতা থাকায় ইহা বিশেষ উপকারী--চিকিৎসকদিগের ইহা মত। নিয়লিখিত লক্ষণে বস্তুত: বেলাডোনা, উপকাধী। পুনরায় বলিতেছি আমরা রুটিন-চিকিৎসা (routine practice) অনুযোদন করি না--সেইজন্য বলিতেছি যে বেলাডোনার এদাহ নিবারণে ক্ষমতা আছে জানিয়া পুজারুপুর রপে লক্ষণ নির্দ্ধাচন না করিয়া এই রোগে বেলাডোনা প্রযোগ করিতে আমনা পরামর্শ দেই না।</p>
+<p>বেণাডোনার অনেক লক্ষণের ভিতর অন্তের প্রদাহও আমরা একটি লক্ষণ মনে করি ও এই নপ যান্ত্রিক-পরি তল (Pathological- Condition) রোগের একমাত্র লক্ষণ নহে--- ঔষধ-নির্ব্বাচন কালে এই প্যাথনজিকাল গামলিমন ( Pathological similimum ) লক্ষণ- গত দিমিলিমমের অন্তভূ তি-ইংহাই আমরা জানি।</p>
+<p>ওলাউঠার চিকিৎসায়</p>
+<p>"যথন কোন নিদ্ধিষ্ট কারণ বিনা শিশু ভয়ঙ্কর রোগন করে. যণ্টশর পর ঘণ্টা চিৎকার করিয়া বাঁদিতেছে---বিশ্রাম নাই”; ‘’অজীর্ণের সহিত পেটে যন্ত্রণাদায়ক বেদনা যাহা ২ঠাৎ আসে ও হঠাৎ যায়; ( suddenly coming and suddenly going) win ( সই বেদনান যমণায় শিশু পশ্চাৎ দিকে ঝুঁকিতে থাকে; সাম্নে ঝোঁফা---( Colocynth ) শময় সময় ট্রানস্ভাগ-কোলন (transverse colon protrudes like a pad in the Umbilical region) একটি প্যাডের মতন হইয়া নীচে ঠেলিয়া বাহির হয়; ভেদ সবুজ বা অল হরিদ্রাভাযুক্ত 'yellowish) জলবৎ —তবে শক্ত-মলের ন্যায় যাহা মিশ্রিত থাকে তাহা হয়ের কেসিন (caseine) নামক পদার্থ। ফলত: বেলাডোনার বাহ্যেটা যেন বেশী আমাশয় যুক্ত ও সেই সঙ্গে বেগ (tenesmus) ও বোঁথানি (straining) খুব থাকে। বাহোর পর গা শিউরে উঠা, (shuddering) ধুৰ জন্ন--জন্নে আচ্ছনভাব ও খুমে চম্কে-উঠা বেলাডোনার বিশেষ- ባጥባ</p>
+<p>চায়না----( China ) দেহের তরল-পদার্ধের নাশ-হেতু ৰ্ব্বলডা ( debility from loss of fluids)---স্তরাং ভগানক রক্ষের শত ওলাউঠায় যথন শিশু অঘোর ও আচ্চম, চক্ষু-গোলক খুব বড়, নশ্বাদ খন-খন আর যেন ভিতর হইতে পড়িতেছে না----( superficial ) খন ভেদ নয় অগাড়ে চলিতেছে নয় একেবারে বন্ধ ও সেই সঙ্গে পেট গঁপ—গাখুৰ ঠাণ্ডা বিশেষত: উচ্চ স্থান গুলি অৰ্থাৎ, কান নাক াড়ী খব ঠাওা অথবা যাদ রোগীর তথনও পর্যাস্ত কিছুমাত্র জীঝনি- ক্লি (vitality) থাকে তবে নিশ্চয়ই চামনায় সে রোগী ফিরিবে। উদরাময়ের লক্ষণ ওলাউঠার আক্রমণাবৃষ্থার চিকিৎসায় দেশে।।</p>
+<p>চল্লিশ বৎসৱের অভিজ্ঞতা।</p>
+<p>280 • কোটন্-টিগ পডোফাইলম্ ইলাটিরিয়ম্Croton-Tig Podophyllum Elaterium</p>
+<p>এই তিনটা ঔষধের লক্ষণ সকল ওলাউঠার আক্রমণাবস্থার চিলিৎ- সায় বর্ণিত হইয়াছে। তবে যে প্রভেদ টুকুর উপব নির্ভর করিয়া এই তিনটীর লক্ষণের পার্থক্য ঠিক করিতে পারা যায় তাহাই বলিতেছি---</p>
+<p>ইলিটিরিম----(Elaterium)---জলবৎ ভেগ, রঙ ঈষৎ সর্ব (olive green) কিন্তু যেন তোড়ে নির্গত হইতেছে। (ওলাউঠার আক্রমণাবস্থার চিকিৎসায় লক্ষণসমূহের বিস্তৃত-বিবরণ দেখ)।</p>
+<p>জোটন---(Croton-Tig)--অধিক পরিমাণে হলুণ রঙ্গে জলবৎ বাহ্যে তোড়ে নিৰ্গত হয় এবং রোগী কিছু থাইলে ৰা জলপান ক রিলে বাহ্যে ও বমির বুদ্ধি হইতে থাকে। ( ওলাউঠার আক্রমণাবশ্বার চিকিৎসায় বিস্তৃত-বিবরণ দেখ )।</p>
+<p>পডোফাইলম—(Podophyllum) জনবৎ বাথে, রঙ হল্দে আবার সবুজও হয়---কিন্তু সকালের দিকে পরিমাণে ও বারে . অধিক।—( ওলাউঠার আক্রমণাবস্থার চিকিৎসায় বিশেষ বিবরণ দেখ।) শিশু ওলাউঠার ইহা একটি অতিশয় ফলদায়ক ঔষধ; ওলা- উঠার প্রথমাবস্থায়, শিশু-ওলাউঠা ও শিশুদিগের প্রেৰল অতিসারে অধিকাংশ রোগী পডোফাইলমে আরোগ্য হয়।</p>
+<p>ক্যামোল্লিলা----( Chamomilla ) হোমিওপ্যাথিক মতের শক্ষিয়া বলিয়া কেহ কেহ ইহাকে নির্দ্দেশ করেন। বাস্তবিক ঠিক শক্ষণ-মন্ত ইথা দিতে পারিলে এত চটুফটানি, কায়া, অন্থিয়তা---সব থেন ৰল হইয়া যায়। স্নোগী বদ-মেজাজ, থিটু থিটে, জন্সনশীল কিছুতেই</p>
+<p>ওলাউঠার চিকিৎসায় 588 মেৰাজ পাওয়া যায় না--- যাহা চাহিতেছে দিশেও ছুঁড়িয়া ফোলিলা দেয়, উ উ তো লেগেই আছে—পেই দঙ্গে অতান্ত ছট্-ফটানি, ঘূমিয়ে ও ‘‘উঁ উ’’ করা---কোলে লইয়া বেডাইলে একটু থামে, মচেৎ কেবল কাঁদে, পেট-কামড়ানিতে অন্থিরতা, গরম এন্ডান, কণালে চট্-চটে ঘগ্ন, হাত পা ছোঁড়াও মুখ বেঁকান। ক্যামোগিলার এই সকল মান্সিক-লক্ষণ (mental symptoms থাকা চাই; ঐ গুলি নাথাকিলে কেবল বাহ্যে ব্যির উপর নির্ভর করিয়া প্রযোগ করিলে ইহাতে কোন উপকাব হয় না। তবে এই সঙ্গে বাহ্যের লক্ষণ গুলি মিলিলে সোনায় সোহাগা! বাহে সবুজ, চট্ চটে, ছেকড়া- ছেক্তা, এবং সবুজ ও শাদা আম মেশান; ঘন ও জলবৎ ডেদ, সবুঝ- জলবৎ, ফিকে হল্দে জলবৎ, থানিকটে ছাক্ডা-ছাব্ডা মল আৰ থানিক জল আলাদা গড়িয়ে যায়। যেথানে সবুজ-জলবৎ বাফে দেখাৰে পেটে বড় বেদনা নাই কিন্তু যেথানে সবুজ চট্চটে ফিন্তু আপেক্ষাক্লাৰ খন বাহে সেথানে পেটে খুব বেদনা। বাহে গরম, খুব শীঘ্র শীঘ্র হেইলেও পরিমাণে খুন বেশী নয়; ভেদে টক গদ্ধ বা পচা ডিমের গদ্ধ। ৰমি, কাটবনি ও দন্ত নিৰ্গমে বিলম্ব কারণেও দন্ত নির্গমকালে ( dentition) যে ভেগ-বন্দি ও উদরাময় হয় তাহাতে ইহা যিশেষ উপকারী।</p>
+<p>ফেরম-ফস----(Ferum Phos) আমরা যদিও ৪।৫ বৎসম মাজ ইহা ব্যবহার করিতে আরম্ভ করিয়াছি—কিন্তু যতই ব্যবহার করিডেছি 'ওতই ইহার গুলের পক্ষপাতী হইতেছি। হোমিওপ্যাথিক-উষধাবলীর খধ্যে যে গুলির জ্রন্ডিং (proving) হইয়াছে আগয়া সেইগুলিকেই জাঁমা- দের প্রক্নাত-ঔষধ মনে করি। ফেরস ফদের প্রাভিং হই বার পূর্ব্বেই চিকিৎসা- रता ( clinically ) देशन अगवडा मकरणई श्रीकांत करवन । आमजा अ</p>
+<p>চল্লিশ বৎসবেব অভিজ্ঞতা।</p>
+<p>280 অুগ্রে ইহার প্রুভিং দেখিও নাই, পডিও নাই। স্থস্লারেব টিস্থ-রেমিডিস ( Schussler's Tissue Remedics) গ্রন্থ পঠি করিয়া আমরা ইহার ব্যবহাৰ আৱন্ত কৰি এবং তদৰ্ধ বিশেষ ফলও পাইয়া থাকি। সেই পধ্যন্ত ইহার লক্ষণ সকলের প্রভেদ বুঝিতে চেষ্টা করিয়া নিয়ুলিথিত লক্ষণে ইহার উপকাবিতা বুঝিয়াছি। শিশু-কলেবায় যথন ভেদ-বমি অনর্গল হইতেছে—২৪ ঘণ্টাব মধ্যেই শিশু যেন পাত্ হইয়া গিয়াছে এবং এই অল সময়েৰ ভিতৰই বিকার ও অচ্ছিনভাব, (stupor) আৰ দেই দঙ্গে মুথ লাল, চক্ষু-তাবকা প্রদারিত ; ( dilated pupils ) মাথা নাড়িতেছে অর্থাং (দিনাব মত) এপাশ ওপাশ ফিরাইতেছে। অনেকটা বেলাডোনা বা সল্ফারের মত্ত রোগ মনে হইবে কিন্তু ঐ চুই ঔষধে কিছুই হইবে না। আমাদের তো এই ঔষধের গুণ খুবই জানা আছে--- ডাঃ ফ্যারিংটন বলিয়া গিয়াছেন তিনিও এই ঔষধ দ্বারা ঐরপ লক্ষণে অনেক শিশুকে আবোগ্য করিয়াছেন। লক্ষণগুলি উক্ত ডাঃ ফেরিং- টतन्त्र (Dr Farrington author of clinical Materia-Medica) ক্লিনিক্যাল মেটিবিয়া-মেডিকা হইতে উদ্ধৃত হইল।</p>
+<p>It is called in Choleia-Infantum when the discharges from the bowels are frequent; within 24 hours the child is greatly reduced and falls into a stupor with red face, dilated pupils, rolling of the head and soft, full, flowing pulse. This is a remedy which I wish to give you here but with some caution, became it is what has been termed "breech-presentation", that is it was used clinically before provings of it were made. In one of my cases with the above symptoms Belladonna and Sulphus were</p>
+<p>ওলাউঠার চিকিৎসায় 285 each given in turn, but failed-I then gave Ferri-Phas and in twelve hours the child returned to consciousness and is alive today.</p>
+<p>ক্যালি-ফস ..... (Kali-Phos) যদিও এলেনেৰ এন্যাইকোপি- ডিয়ায়, ( Alle'ns Encyclopedaea of Materia Medica ) ইথার গুভিং পাঠ করিয়াছি কিন্তু ইহার ব্যবহারও আমরা স্থস্লারের পুত্তক পাঠে শিথিয়াছি—যত ব্যবহার করিতেচ্চি ততই উহার গুণেও মোহিত হইতেছি। যথন বাহ্যে, চাল-ধোয়ানি গুলের মন্ত জলবৎ, হুড় হুড় করিয়া হইতেছে, কিছুতেই থামিতেছে না,—ক্রমশা নাড়ীর অবস্থা থারাপ হইয়া পতনাবস্থার লক্ষণ সকল আসিবার উপক্রম হইতেছে, মুথ চোথ নীল হইয়া আসিতেছে তথন ইহাতে অতি শীঘ্রই উপকার হয়। আগরা এই ঔষধে অনেক রোগ আরোগ্য করিয়াছি। পাঁচ বৎসরের কথা----কলিকাডার চিকিৎসকগণ সেইবারকার কলেরা- এপিডেমিকে---জানত-কলেরা-ঔষধের (True cholera-remedies) দ্বারা তত ফল পান নাই বলিয়া সংবাদপত্রে ও মাসিক-চিকিৎসা- পত্রিকায় অনেক লেখালেথী করিয়াছিলেন। আমি ক্যালি-ফসে বিশেষ ফল পাইয়াছিলাম এবং অনেকগুলি রোগীর চিকিৎসা-ডল অর্থাৎ ক্যালি-ফসের দ্বারা আরোগ্য-হওয়া রোগীর বিবরণ বিখ্যাত</p>
+<p>VIS * * * এম, বি, মহাশয়কে জ্ঞানাইয়াছিলাম। (ইনিও সংবাদ-পত্ৰে নিথিয়াছিলেন যে, সে'বার তিনিও আদত-কলেরা ঔষধে (True cholera-remedies) বিশেষ ফল পান নাই।) স্থস্লার ফেরি-ফসু ও<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">5</a></sup></p>
+<p>চল্লিশ বৎসৱের অভিজ্ঞতা।</p>
+<p>289 বলিতে কি উহাতে আশাতিরিক্ত ফল পাইয়াছি—সেই জন্ম নুক্ত-কণ্ঠে উহাদের পর্যায়ক্রমের ব্যবহার প্রকাশ করিতে কুন্ঠিত হইতেছি না।</p>
+<p>ক্যালি-ব্ৰোমেটম্—(Kali-Bromatum) ইহা এলোপ্যাথিক ডাক্তারদের সেই ব্রোমাইড-অব-পটাসিয়ম্--- এলোপ্যাথিক ভায়ারা এই ঔষধের ব্যবহারকে গোল-আলুর ব্যবহারের সদৃশ করিয়া তুলিয়া- ছেন। ভা'তে, ঝো'লে, ঝা'লে, অম্বলে, ডা'লে সবেতেই---অর্থাৎ সব রোগেতেই প্রায় দিয়া ব'দেন। কিছু দিন হইল ডাঃ কে'রো ( Dr. Caro of New York, U. S. A.) ইহা দ্বারা দেড় শত শিশু ওলাউঠা আরাম করিয়াছেন বলিয়া প্রচার করেন। ইহা গুনিয়া সকলেই ইহার ব্যবহার স্বরু করিলেন—কিন্তু স্থুফল বড়ফলিল না। তা’র কারণ কে’রোর (Dr. Caro's) চিকিৎসিত রোগগুলি বোধ হয় বিকার- ভাবাপর--সেই জন্ত উপকার হইয়াছিল। আমরা কিন্তু এই ঔষধ সম্বন্ধে বিশেষ করিয়া কিছু বলিতে পারিলাম না—কারণ একটিবার মাত্র ব্যবহার করিয়া ফল পাইয়াছি সত্য--কিন্তু একটীর উপর নির্ভর করিয়া কিছু বলা আমরা তত সহজ মনে করি না।</p>
+<p>দিকেলী-----( Secale-corn ) ওলাউঠার ইহা তো একটি প্রধান ঔষধ। সিকেলীর বাহে পরিমাণে খুব অধিক--জলবৎ চালধোয়। জলের মত---আবার কিন্তু শিশু-কলেরায় অজীর্ণ-পদার্থ-মিশ্রিত। আসে - নিকে দেহাভান্তরে খুব জালা যেন আগুণ জলিপেছে কিন্তু খুব ঠাণ্ডা চা য়না বরং গরমে তৃপ্তি---আদে নিকের ছট্ফটানি পিপাসা বড় বেশী •কিন্তু দেকলীতে 'একটা ঝিনুঝিনী-ভাব (tingling) আছে যাহা আগে নিকে নাই। সিকেলীর বাহে তোড়ের সহিত জোরে নির্গত হর। (বিস্থৃত লক্ষণ ওলাউঠা-অধ্যায়ে দেখ)।----</p>
+<p>``ওলাউঠার চিকিৎসায় ៍ &#36;8৮</p>
+<p>সিনা----(Cina) ক্লমী-জনিত পীড়ায় ইহা উত্তম; কিন্তু লক্ষণ-গুলি বুঝিয়া প্রথমাবস্থায় ও বিশেষতঃ যথন বিকারে আচ্চন ১ইয়া শিশু মাথা নাডে ও চট্ ফট্ করে তখন অধিকতর উপকারী।</p>
+<p>ক্বমি-সন্দেহে চিকিৎসক-মাত্রেই দেখিতে পাই---লক্ষণের পার্থকা না করিয়া সিনা ব্যবহার করেন; ফলতঃ রুমিজনিত-রোগে সিনা হেমন উপকারী সল্ফর, মার্কসল প্রভৃতি ঔষধও তদ্রুপ উপকারী। কিন্তু সিনার লক্ষণগুলি বুঝিয়া প্রয়োগ করিতে পারিলে - ক্রমি কারণ হইক আর নাই হউক---বাঞ্ছে-বমি হইতে বিকাব-লক্ষণ পর্য্যস্ত - ওবায় আরোগ্য হয়। আবার সময়ে সময়ে ক্রমী নির্গত হইয়া রোগের উপ- শমও হয়। সিনা ২ বৎপর হাইয়ত ১০ বৎসর বয়স্কের শিশুর রোগে সমধিক উপঝারী*।</p>
+<p>অসাড়ে জলবৎ বাহ্যে, ঘন-ঘন অৱ পরিমাণে বাহ্যে কিম্বা অৱ পিতজ বা শাদা চক্চকে আমের মত পদার্থের ত্যায় বাহে, (White mucus, like little pieces of popped corn )-- শিশু খুৰ কাঁদে,<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">6</a></sup><sup id="fnref:p152-2"><a class="footnote-ref" href="#fn:p152-2">7</a></sup></p>
+<p>চল্লিশ বৎসরের হাডিজ্রতা। ইলে থড়ির দা'গ প'ড়ে। নিদ্রায় চট্ফটানি ও অনবরত ঘুম্ ভেঙে কেবল কেঁদে উঠা, এপাস ওপাস করা, আর না দোলাইলে বা কোলে না নাচাইলে, ছেলে কিছুতেই ঘুমায় না—ক্বমীজনিত আক্ষেপ (convulsion) হইয়া শিশু শক্ত কাটু হইয়া যায় ও মাথাটী একবার এপাস ওপাদ করিয়া নাড়িতে থাকে ; এবং জাগ্রতাবস্থায় কেবল মুথ সিঁটুকাইয়া কাঁদে ও ঘুমাইতে ঘুমাইতে চিৎকার করিয়া উঠে। সিনা য় বমির পর ক্ষুধা, কিন্তু জিহ্বা পরিঙ্কার। (ইপিকাকে জিহ্বা পরিষ্কার বটে, কিন্তু গা ৰমি-বমি থাকে; এণ্টিমক্রডে জিহ্বা অপরিষ্কার। সিনায় ভেরেটুমের তায় তুর্বগতা যদিও নাই, কপালে ঠাওা ঘাম ভেরেট্রমের তায় আছে।</p>
+<p>এসিড -কার্ব্বলিক্---- ( Acid Carbolic ) শিশু-ওলাউঠায় ইহা একটি অমুলা ঔষধ; ডাঃ লিষ্টার কার্বলিক-এসিড আবিষ্ঠার করিয়া লর্ড উপাধিতে ভূষিত হইয়াছেন। ইহা এলোপাথিক-মন্ডে অদামান্ত কীৰ্টাণুনামক (Antiseptic) ঔষধ। কীটাণুবিদগণের এই মত যদি ঠিক হয় যে ইহাম্বারা কীটাণু বিনষ্ট হইবে ও ইহার আভান্তরিক প্রয়োগে কীটাণু জন্মিতে পারিবে না তাহা হইলে ব্যাসিলাই-মতাবলম্বী- গণ ওলাউঠা আরোগাকরণে আর হতাশ হইবেন না !! কিন্তু কাজে তো কিছুই দেখি না। ফলতঃ স্থন্থশরীরে কার্দ্ধলিক-এসিডের প্রয়োগে নিম্লিথিত লক্ষণ-সকল প্রেকাশিত হয়, সেই জন্ম রোগের সেই সকল গন্ধণে আমন্না কার্ব্বলিক-এসিড প্রয়োগ করি।</p>
+<p>বাহে---চাল-ধোয়ানি-জলের মত, অতিশয় ছুর্গন্ধময়---পচা উদ্বের গন্ধের মত---পিত্তজ ও জলবৎ আর দেই সঙ্গে মাংস ধোয়ানির মত পদার্থ মিশ্রিত। পতনাবস্থায় কাল রঙের জলবৎ বাহে। যেথানে \:ভুনেজের গাাসে পীডার উৎপত্তি সন্দেহ হইবে অগ্রে এই ঔষধ দিবে।</p>
+<p>ওলাউঠার চিকিৎসায 360 শিশু-ওলাউঠার বিকারাবস্থায় যেথানে রোগী কেবল উঁ উঁ---গো গোঁ করে, সর্বদাই কেঁথায় আর মাঝে মাঝে চীৎকার করিয়া উঠে; নিড়ায চম্কিয়া উঠে---থুব জর, খুব পিপাসা, আব জিহ্বায় ঘন হরিদ্রা-বর্ণের লেপ থাকে। প্রস্রাব কাল বা অল সবুজ রঙের; ছট্ফটানিব সহিত কাল বডেব বমন ও ছুৰ্গন্ধসম বাহে ৷ ( সোবিনমেৰ সহিত এই ঔষধের অনেক দাদুগ্য আছে, তবে অস্থিরতায় কার্ক্সলিক-এসিড (Carbolic-acid) আর যেথানে অস্থিবতা নাই সোগিনম ( Psormum )।</p>
+<p>ওপিয়ন্ম—( Opium ) শিশু-কলেরার বিকারাবস্থায ইহা মণি- কাঞ্চন তুল্য মহৌষধ। যথন দেখিবে বোগীর মুণ থানি লাল কিশ্বা ফ্যাকাদে ( Pale ) আর সেই সঙ্গে ক্রমাগত সেই নিদানের বাডাবাড়ি মোহ (fatally advancing Stupoi) আৰু বোগী থোৰ আক্ষা হইয়া পড়িতেছে, চক্ষু-তারকাব উপর আলোকেব ক্রীয়া বন্ধ হইয়া গিয়াছে অর্থাৎ চক্ষের সাম্নে আলো ধরিলে চোথ নাডেও না, পাতা ফেলেও না; আর গোড়া হইতেই যেন পীডা মন্তিম আজমণ করিয়াই আরম্ভ হইয়াছে। বাহ্যে বনি বন্ধ হইয়া গিয়াছে — এবং কথন সে জন্স পেট-ফোলা (tympanites) আছে কথন কিছু নাই, আবাদ্ব কথন বা অল্প অল্প বাহ্যে বা প্ৰস্ৰাব অসাড়ে হইতে থাকে তথনও ইহা ধিশেষ ফলপ্রদ। তবে ২।১ মাত্রা দিয়া উপকাব না পাইলেই ওপিয়ম বন্ধ করিয়া অন্ত ঔষধ দিয়া বসিও না। এরাপ দেথিয়াছি প্রথম দিনে উহার প্রযোগে উপকার হয় নাই দ্বিতীয় দিবস হইতে উপশস হচতে ' দেখা গিয়াছে। যেথানে বাহ্যে বন্ধ থাকে, বাহ্যে আরম্ভ হইলে আয়ই রোগ আরোগ্যে দিকে যায়।</p>
+<p>চল্লিশ বৎসরের অভিজ্ঞতা।</p>
+<p>363</p>
+<p>জুপিয়মেৰ বিকার ভাব, ওলাউঠা-চিকিৎসায় বিরুত হইয়াছে। মনে থাকে যেন খুব অজ্ঞান ভাব, সটান পড়ে আছে, কথাও কয় না, নড়েও না, চডেও না, মুথে মাচী ভ্যান্ ভ্যান্ কচ্চে তোতেও সাড়া নাই এইকপ বিকারে অধিক উপকাবী।</p>
+<p>বিদম্থ (Bismuth)--ওলাউঠাব চিকিৎসাভাগে বলাই হইয়াছে শিশু-দিগের-বোগে—ইহা অধিক উপকাধী। বিসমথে বাহ্যে বেদনা-বিহীন, জলবৎ ও অত্যন্ত হুর্গন্ধ-ময়। বাহ্যের আগে পেট-ডাকা জাছে আব ডেদের পব অত্যন্ত অবসাদ। পিপাসা খুব, অধিক মাত্রায় জল পান করিলে তৎক্ষণাৎ বমন। জিহবা শ্বেত-বর্ণের লেপ-বিশিষ্ট---- চন্দু বসিয়া যাওয়া----অত্যস্ত কাট-বমি, পেট্টি পূর্ণ হইলেই বমি হয--- কিন্তুকের্বল জল উঠে—ভুক্ত-দ্রব্য উঠে না। পেট-ফোলা; অত্যস্থ হুক্ষলত। কিন্তু গা বেন্দ্ গবন (ভেরেটুনে বা এণ্টিম-টার্টে গা ঠান্ডা) শিশুদিগের পীডায় অধিকতব উপযোগী, কিন্তু ইহার বহুল-ব্যবহারেব পরিবন্তে অন্ত ঔষধ সকল ব্যবহৃত হয় বিশেষতঃ আর্সেনিকের অপ- ব্যবহাব খুব অধিকই হইয়া থাকে।</p>
+<p>সল্ফর---- (Sulphur) বাহ্যে জলবৎ, জলবৎ ও মল মিপ্রিত, সবুজ, বিছানার চাদরে বাহ্যে কবিলে কেবল সঁবুজ ছোপ লাগে, সবুজ আগমিশ্রিত, শাদা, চট্চটে, হলদে, বক্তের ছিট্ গেশান, অজীর্ণ-ভেদ, পিতজ, পূঁজেন মাগ্ম, এবং পরিবর্ত্তন শীল অর্থাৎ এই এক রকম আবার অন্থ রকম---ফলতঃ সল্ফরের বাহ্যে সকল বকমেবট তলে (changable পাঁরবন্তনশীন এইটি স্বরণ রাথিবে। এতদ্বাতাত বুজবুলে, তুর্গন্ধময়, পচা গন্ধের ন্তায়, আব যথন নির্গত ২য়, পুব গরম ( একোনাইটেব বাহ্যেও নির্গমন কালে মনে হয় যেন গরম জল বাহির হইতেছে )। গাঁত্র-ত্বকে</p>
+<p>ওলাউঠাৰ চিকিৎসায় কোন উদ্ভেদ বা চর্মবোগ হঠাৎ মিলাইয়া যাইবার বা আরোগ্য হুইবার পর রোগ দেখা দিলে সল্ফর দিয়া অন্ত ঔষধ লক্ষণ-মত দিলে অধিকতর উপকার হয়। পূর্ব্বে একথার উপর বড় আস্থা ছিল লা---এক্ষণে বুঝিডেছি একথা বড় ঠিক। শিশু প্রায় আচ্চর (stupor) হইয়া পড়িয়া আছে; মুথ ফেকাশে ( Pale ) এবং ঠান্তা ও বিশেষতঃ খণাল ঠাণ্ডা-থামে সিক্ত, (দেখিও ভেরেটুমের সহিত গোল করিয়া ফেলিও না) চোক্ আদ্বোজা বা শিবনেত্র, আলোয় চন্দের তারা বড় থোলে না, প্ৰস্ৰাব বন্ধ। (শিশু-ওলাউঠায় প্ৰস্ৰাব বন্ধ বড় ভাল লক্ষণ নহে) -- হাত পা হঠাৎ কাঁপাইয়া উঠে কিম্বা শিশু প্রায়ই বৃগ हहेरा काँकिश हम्किश উठि; (start up from sleep with a cry) পিঠে বা কোমরে হাত দিলে রোগী যেন চম্কে কোঁদে উঠে, সেই সঞ্চে পা ঠাণ্ডা। সল্ফরের আদিত লক্ষণ গুলি যেন মনে থাকে---রাত ১২টার পর পীড়ার আরন্ত ও শেষ-রাত্রি হইতে পীড়ার বৃদ্ধি; প্রাতে উঠিতে তদ-সম না—একেবারে বাহ্যের বেগ ধারণে অক্ষম হইয়া অসাড়ে বাহ্যে করে। জ্ব, গাত্র-দাহ, ছট্ফটানি, হাত পা জালার দরণ হাত পা বিছানা হইতে বাহির করিয়া মাটীতে রাথে। সল্ফারে হেজে যাওয়া ভাব (excoriation) মলদারে ও প্রস্রারের দারের চারি দিকে---এবং নাক, চক্ষু ঠোট ও মলদার লাল অথাৎ (imperfect distribution of blood in all the orifices ) একটি সল্ফর-বেরাগীর</p>
+<p>বোগ ও চিকিৎসা-বিবরণ দিয়া শেষ করিব। 🗰</p>
+<p>🔹 দে মহাশয়ের শিশু:পুত্রটীর ওলাউঠা হয়। বাটীতে ২া৩টী এই রোগে মৃত্যুগ্রাসে পতিত হইবার পরে এই শিশু ওলাউঠা-রোগে আক্রান্ত হয়। আমরা</p>
+<p>ুচল্লিশ বৎসরের অভিজ্ঞতা।</p>
+<p>200 প্রথমটার পীড়ার সময় আহত হইয়াছিলাম কিন্তু মফঃস্থলে যাইতেছিলাম সেই জন্ম সে রোগীর চিকিৎসা-ভার লইতে পারি নাই। আমি দেখিতে ধাইবার অগ্রে এই রোগীরও অন্থ চিকিৎসা হইয়াছিল--- গিয়া দেখি সকলেই এ ছেলেটীর জীবনের আশাও ত্যাগ করিয়াছেন—জ্বর ১০৫ ডিগ্রী -- অনববত অগাড়ে বাহ্যে; রঙ কথন জলবৎ কথন হল্দে জলের মত---কিন্তু কি ছটুকটানি কিছুতেই রাথা যাইতেছে না---যেথানে ঠাণ্ডা পাইতেছে অর্থাৎ জলে বা ঘরের মেজেয় শুইতে চায়—এমন গাঁত্রদাহ যে তাহার পিতার গাঁৱে অনর্গল ঘর্ষা হইতেছে সেই ঘর্ষাক্তদেহ জড়াইয়া থাকিতে চাহে—জল জল করিতেছে কিছুতেই পিপাসার তৃপ্তি নাই— চাৰী বা চাম্চে দাঁত দিয়া চেপে ধরে---বিকার বা অন্ত কোন কারণে তাহা কারনা---চাপিয়া ঠাণ্ডা পাইবে বলিয়া ঐরূপ করিতে থাকে---এই সকল লক্ষণ গুলির উপর যথন দেখিলাম কান, নাক,ঠোঁট, আর মলম্বার লাল ( imperfect distribution of bood ) তথন আৰু বুঝিতে বাকী রচিল না----&gt; মাত্রা সল্ফর ২০০ ডাইলুশনে যেন আগুণে জল ঢালিল। সকলে দেথিয়া অবাক---এত ছট্ফটানি---ধরিয়া রাথা যাইতে ছিল না--- সব বন্ধ, ছেলে খুমাইয়া পড়িল। আর জর যেন প্রতি আদ্ ঘণ্টায় এক ডিগ্রী করিয়া কমিতে লাগিল। এই রোগীর চিকিৎসায় ছই মাত্রার অধিক ঔষধ দিতে হয় নাই। সলফর ৩০ ডাইলুসনের নিচে এ রোগে বাবহার করি না এবং এক সাত্রাই যথেষ্ট, তবে বিশেষ প্রয়োজন হুইলে আর এক মাত্রা নিতে পার। এই ঔষদের আমরা ২০০ ডাইলু সনের অধিক পক্ষপাতী- বলিতে কি একমাত্রা ২০০ ডাইলুসনে যে সকল আশ্চর্যা আবোগ্য আমাদের দ্বারা সাধিত হইয়াছে তাহা তোম- ু হাও করিতে পার, তবে ১ মাত্রার অধিক কখন দিবে না--দিলে বরং</p>
+<p>ওলাউঠার চিকিৎসায় 305 অধিক—মনে রাথিও সাইলিসিয়া দিবার আগে ও পরে মার্কিউরিয়স্ দেওয়া বিধি নহে।)</p>
+<p>তেরেট্রম্--- (Veratrum) ইহার লক্ষণ-সকল ওলাউঠা-অধ্যায়ে খুব ভাল করিয়াই বিরুত হইয়াছে। মনে থাকে বাহে পরিমাণে জা বারে অধিক ও অনেক। আর রঙ গবুজের আভাযুক্ত বা কুমড়া-পচানির মত শাদা থোপা-থোপা পদার্থ মিশ্রিত---সময় সময় রক্তও আছে। পেটে বেদনা, আর কপালে যাগ, বাহ্যে পর যেন নিজীব ভাব।-- ( অতাত লক্ষণ ওলাউঠার চিকিৎসা-অধ্যায়ে দেখ)।</p>
+<p>ব্রোমাইড-অব-ক্যাম্ফর- (Bromide of Camphor) রোমাইড-অব-ক্যাম্ফরের লক্ষণ সকল ক্যাম্ফরের মত। তবে শিগুদিগের পীড়ায় ক্যান্ফর অপেন্দা ব্রোমাইড-অব ক্যান্ফর বেশী উপকারী।</p>
+<p>কুপ্রমৃ-আদে ( Cuprum Ars ) কুপ্রম্-আর্সের লক্ষণ ওলাউঠা চিকিৎসা-অধ্যায়ে দেখ)।</p>
+<p>[ এতগ্যতীত নক্স-ভমিকা,পলসাটীলা,ফস্ফরাস, আসিড্- ফন, আইরিস-ভার্স, কলচিকম্, কলোসিন্থ, মার্ক-কর, মার্ক-সল ও মার্ক-ডলসিস্ শিশু-ওলাউঠায় বিশেষ উপকারী--- তাহাদের লক্ষণ সকল ওলাউঠার চিকিৎসা অধ্যায়ে নির্ত হইয়াছে ]।</p>
+<p>কোরাল্-হাইদেট---( Chloral-Hydrate ) অধিক পরি- গাণে বাহে বনির পর মন্তিক্ষের রক্ত-স্বল্পতা ( anæmia of the brain) সেই হেতু সায়বিক-ছটুফটানি, (nervous-crithism) আর যেন দঙ্কা ( Convulsions ) হয় হয়-এই কপ সময়ে ইহার &gt; × ভাইলুশনে বিশেষ উপকার হয়। কেহকেহ বলেন বাত্যে বমি ছাড়া ইহাতে কলেরার সব লক্ষণই দেখা যায় স্থতরাং যেথানে বাহ্যে বমি না হেইয়া কলেরার</p>
+<p>চল্লিশ বৎসরের অভিজ্ঞতা।</p>
+<p>369 অন্ত পক্ষণ হঠাৎ প্রকাশ পান (যেমন ক্যাক্ষর, হাইড্রোসিয়ানিক) সেখানে ইহার প্রয়োগে নিশেষ উপকার হয়। এই ওঁষণে আমাদের বিশেষ অভিজ্ঞতা নাই সেই জন্ম চিকিৎসকগণ ইহার উপকারিতা চিকিৎসা করিয়া (after clinical experience) যেন প্রতিপাদন (verify) করেন। ফেল সাহেব (Dr. Hale) এই ঔষধের বড়ই পক্ষপাতী।</p>
+<p>'ক্রিয়ালোটম্—(Kreosotum) বাহে সবুজ বা সবুজ আভাযুক্ত, জলবৎ, শাদা ও কাল কিন্তু বড় তুর্গন্ধ। ( সোরিনমের মত অত কা’ল ও অত জুর্গন্ধ নহে ) যেমন ক্যামোমিলা ও ক্যাল্কেরিয়া দন্ত নির্গমনের বিলম্বের কারণে রোগ ছইলে অস্লা ঔষধ--ইহাও তাহাদের অপেন্ধা কোন অংশে নান নহে। ভয়ঙ্কর ছট্ফটানি আছে, কিছুতেই ন্থির হয় না, তবে কিনে প্রভেদ বুঝিবে ৃ ইহার বমি বড় বেশী---কটি বমিও কম নহে---দিনে যে থাবার থাইয়াছে রাত্রে তাহা উঠিয়া: যায়--- লার থাইবামাত্র বমিও আর একটি বিশেষ লক্ষণ এই যে, যাহাদের দাঁত উঠিয়াছে, তাহাদের দাঁত পোকা থাওয়া, দাঁত উঠিতে না উঠিতে পোকা ধরিয়া বিনষ্ট বা পোকা থাইয়া ভাঙ্গিয়া যায় আর দাঁতের মাড়ী যেন দোলা-ফোলা, গরম 'ও শক্ত যেন--কি কাল জলীয় পদার্থ তাহা হুইন্তে গড়াইতেছে। গাত্রে কোন কাপড় সহিতে পারে না, মনে করে যেন গাত্রে ফাপড় দিলে পেটের বেননা বাড়িতেছে। দাঁতের লক্ষণ- গুলি---বিশেষ-লক্ষণ ( Characterestic Symptoms ) ইহা যেন লাবণ থাকে + আর যে সকল শিশু কৌলিক-উপদংশ (heriditary syphilis) বিষে আক্রান্ত-তাহাদের পক্ষে ইহা বড়ই উপকারী ! আর অধিক কি বলিব। শিশু-ওলাউঠার চিকিৎসায় আদত ওলাউঠার</p>
+<p>ওলাউঠার চিকিৎসায় 360 গর্কাগ্রে সেই ঔষধই দিবে-তবে যদি তাহাতে উপকার না হয়, তপন জিনস্-এপিডেমিকসের ঔষধ ব্যবস্থা করিতে পার। আমরা এই মতেট চিকিৎসাকরিয়া থাকি---লক্ষণের সহিত রোগের মিল নাই, তবু যে জিনস্-এপিডেমিক্সের ঔষধ দিতেই ২ইবে, আমরা তাহা স্বীকার কার না। এক এক এপিডেমিকে কতকগুলি বিশেষ-জন্গণ লইয়া রোগ দেখা দেয় এবং সেই সেই বিশেষ লক্ষণের হোমিওপ্যাথিক সিমিলিমস যে ঔষধে থাকে, সেইটাই সেই এপিডেমিকের জিনস-এপিডেমিকস্ ঔষধ। স্তরাং লক্ষণনা মিলিলে শোনা বথায় একটা যাতা জিনস্ঞাপ- ডেমিক্সের ঔষধ বলিয়া তাহা দিয়া বদিও না।</p>
+<p>ম্পিরিট ক্যান্ফর আমাদের দেশে অধিক প্রচলিত; যথন ঐ ক্যাম্ফর্ দিবে জলে না দিয়া চিনির (Sugar of milk) সহিত সিলা- ইয়া পুরিয়া করিয়া দিবে। আমরা শাদা বাতাসায় মিশাইয়া ক্যাক্ষর প্রায়ই দিয়া থাকি। যেথানে ক্যাম্ফরের ডাইলুসনের ব্যবহার প্রয়ো- জন সেথানে জলে মিলাইয়া দিতে পার।</p>
+<p>যেথানে ক্যাক্ষর ( Spt: or trituration of Camphor ) ব্যবস্থা কবিবে; কথন চারি মাত্রার অধিক দিও না, তবে পতনাবস্থার খাসকষ্টে যথন ৫ মিনিট অন্তর ঔষধ দেওয়া প্রযোজন সেথানে ৭৮ যাতা পথাও দিয়া দেখিতে পার। প্রথমাবস্থায় ক্যাম্ফর দিয়া সব্ধ-শনীর গরম ধন্তের দ্বারা আরত রাথিতে কহিবে এবং পদম্বয় ঠাণ্ডা হইতেছে বুঝিলে চুই থানি ইষ্টক গরম করিয়া পায়ে মাঝে মাঝে দিতে বলিবে। ভাহাতে রক্তব্রোত তথায় প্রবাহিত হইয়া শীগ্র পদন্বয় গরম হইবে। গৃহ-মুধ্যে অধিক লোকের জনতা কোন প্রকারে হওয়া উচিত নহে। মাহুযের নিশ্বাসের সহিত যে কার্বনিক এসিড থাকে তাহাতে বায়ু দুদিত ২ই য়া</p>
+<p>চল্লিশ বৎসরের অভিজ্ঞতা।</p>
+<p>১৬১ খাস-যন্ত্রের ক্রিয়ার ব্যাঘাত করিতে পারে। এইজন্য শুশ্রুষাকারী ব্যতীত অন্ত কাহারও রোগীর ঘরে থাকিবার প্রয়োজন নাই। চারি র্গাঁচ বার ক্যাম্ফর দিবার পর ঘর্ম হইলে এবং রোগীর মুথ আরক্তিম হটুয়া উঠিলে, ঔষধ আর দিবার প্রয়োজন নাই-কারণ প্রায়ই ঘন্ম নিঃসরণের সহিত রোগ আরোগ্য হইয়া যায়। ·রোগী নিদ্রিত হইলে ক্যাপি তাহাকে জাগরিত করিবে না। নিদ্রায় অর্দ্ধেক রোগ আরোগ্য হয়। একজন আমেরিকান চিকিৎ- সক লিথিয়াছেন, "Sleep is the best restorative in cholera; it cures more efficiently than the whole storehouse of therapeutics---it is Nature's drug-potentia and none is wiser than Nature." জামরা বুঝি একটু ঘুন হইলে রোগী ন্সনেক স্থস্থ বোধ করে। এই প্রকারে ভেদ ও বমি বন্ধ হইবার পর ১০৷১২ ঘণ্টা পর্য্যস্ত রোগীকে ঠাণ্ডা হাওয়া লাগাইতে দেওয়া বিধেয় নহে; ভেদও বমি বন্ধ হইলেই পীড়া আরোগ্য হইয়াছে<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">8</a></sup></p>
+<p>ওলাউঠার চিকিৎসায় 265 তবে উহার উত্রগন্ধে অনেক সময়ে গা-গমি-বন্দি করে। সেই জঞ্ আমরা খুব অলমাত্রায় ফিনাইল দিতে বলি। বাড়ীর স্থানে স্থানে ধুনা গুগুল ও গন্ধক পোড়ানও ভাল।</p>
+<p>রোগীর সন্মুথে কেহ যেন হতাখাস-স্চক ভাব প্রকাশ না করেন; ভাহাতে রোগীর নাড়ী দমিয়া যাইতে পারে। হাত পায় থিশ ধরিলে, হাত দিয়া সেই স্থান অনবৰত ঘসিবে বা ফ্লানেল আদত ন্থরায় (Alcohol) ভিজাইয়া সেই স্থানে ঘর্ষণ করিবে। সময়ে সময়ে বোতল মধ্যে উফজল পুবিয়া তাহাদ্বারা সেক দিলে থিল ধরার অনেক উপশম হয়। আবার দেখা গিয়াছে যে, অতাল পরিমাণ জলে লবণ মিশ্রিত করিয়া, ডাহা গরম করিয়া ডাহাডে কিয়ৎপরিমাণে সোরা মিশ্রিত করিয়া, সেই জলে ফ্র্যানেল ভিজাইয়া, নিঙ ড়াইয়া, থিল-ধরা স্থানের উপর সেক দিলে আশাতিরিক্ত ফল পাওয়া যায়। অধিক পিপাসায় শীতল জল বা বরফের টুক্রা দিবে। কথন জল বন্ধ করিবে না।</p>
+<p><em>Scan pages 133–162 of the <a href="https://www.indianculture.gov.in/rare-books/title=ওলাউঠা-_চিকিৎসা/nid=2683085">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p133-1">
+<p>আগে নিক</p>
+<p>Arsenic.</p>
+<p>এসিড-কার্ব্বলিক ...</p>
+<p>Acid-Carbolic.</p>
+<p>Belladonna.</p>
+<p>বেলাডোনা</p>
+<p>Mono-Bromide of</p>
+<p>মনোবোমাইড অব ক্যান্দ্র</p>
+<p>Camphor.</p>
+<p>ক্যালুকেব্রিয়া-কার্ব্ব</p>
+<p>Calcarea-Carb.</p>
+<p>ক্যাল কেরিয়া-ফস</p>
+<p>Calcarea-Phos.</p>
+<p>China.</p>
+<p>চায়না</p>
+<p>ক্যামোগিলা</p>
+<p>Chamomilla</p>
+<p>জ্যোটন-টিগলিয়ম্</p>
+<p>Croton-Tiglium.</p>
+<p>e ne</p>
+<p>লিনা</p>
+<p>Cina.</p>
+<p>কু প্রম-আগ</p>
+<p>Cuprum-Ars.</p>
+<p>ু কেরোগ-হাইডে ট</p>
+<p>Chloral-Hydrate</p>
+<p>62-1</p>
+<p>1.154 Secale. সিকে লি মিলিমিয়া Silicia. Sulphur. গল্ফর ভেরেট্র ম্ Veratrum. 43.4 শিশু-ওলাউঠার চিকিৎসা। এই স্থবৃহৎ ঔষধ-তালিকা দৃষ্টি করিয়া পাঠক মনে করিবেন যে এ কি ভয়ঙ্কর কথা। ভীষণ ওলাউঠান চিকিৎসায় যাহা প্রশ্বোজন হয় নাই---- সামাত শিশু-কলেরায় যে তাহাপেক্ষা দ্বিগুণ ব্যবস্থা। সেই পুরাতন গ্রাম্য কথা—“ধার হাত কাঁকুড়ের তের হাত ধীচি’’ থেন এই পর্ব্বে ঠিক भारते । रेगाभ&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>আদিত কলেরা বা ওলাউঠাব জারণ পার্কেট বলা হইয়াছে; আন এই “শিশু-ওলাউঠার কারণ নিদ্দিষ্ট হইয়াছে যে, কোন স্থনে সম্পা,&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>আগরা জ্যেফিউলস ধাতুর (scrofulous diathesis) গান্সালা অন্থ্যান ইজ্ঞা করিয়া দিলাগ না। আমবা মনে করি এক কথায় উহাব কোন সম্পূর্ণভাব-জাপক শ্রতিশন্দ হইতে পারে না। বাঙ্গালা চিকিৎসা-পৃত্তকে ‘গতসাজা-ধাতু’’, ‘’সদ্দি প্রবণ- ধাতু” বা “গোস-পাচড়ার ধাত” ইত্যাদি প্রতিশন্ধ যদিও লিখিত হইয়াছে কিস্তু সেই সকল লেখকই বলুন দেখি ইহার একটিও কি একটি একটি লক্ষণ জাপক বাড়ীত সমাক্রপে জ্যোফিউলস ধাতুর অর্থ-ফ্রাপক হইয়াছে ? এ পর্যান্ত ইংবাজী না কোন ন্ডামায় এক কথায় উহার কোন অর্থ ( definition ) দেখি নাই। স্থবিগাত জন্মান শার্ষারতত্বনিদ ও চিকিৎসক ভন্ নিমায়ার (Von Nemeyer) ইহার যে definition দিয়াছেন ডাছার ইংরাজী অনুবাদ নিয়ে দিঙেছি--পাঠক বুঝিডে পারিবেন ইজার ৰাঙ্গান্থা অন্যুনাদ কেমন অসন্তৰ। যথা---(Scrofula is that invulnerable constitutional tendency which prevents nature from doing her work in partain constitutions ).&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>এ জিমু-লেডে বাহে জলবৎ এবং প্রায়ই পরিমাণে অধিক&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>ক্যালি-ফদ পর্য্যায়ক্রমে ব্যবহার করিতে বলিয়াছেন---আমরা যদিও বার বার বলিয়াছি যে এরপ ছইটী ঔষধের ব্যবহার অন্থমোদন করি না কিন্তু&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>রাগী ও থিটুথিটে হয়, যা চায় দিলে ছুঁ ড়িয়া ফেলিয়া দেয়, মুথ-চোক বসে যায়, কেবল নাক ও আঙ্গুল খোঁটে, ঘুমাইবার সময় দাঁত কড়মড় কনে, পেটে ব্যথা ও কামড়ানি থাকে। প্রস্রাব শাদ্যা জন্যা-জন্মা ---প্রস্রাব ওকা-&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-2">
+<p>বরাহনগরের বিথাতে ডাঃ শ্যাসাচরণ লাহিড়ী সহাশয় আসাকে বলিয়াছিলেন যে ওলাউঠা রোগীর মুথ দিয়া কুমি নিগত ১ইলে ওত ফলকণ নহে ইহা তাঁহার দীর্ঘ- কালব্যাপী চিকিৎসার অভিজ্ঞতায় তিনি বুঝিয়াছেন। মুখ দিয়া কুমি নির্গত হইগেট যে কুলক্ষণ আর গুহুধার দিয়। কুমি নির্গত হইলে যে স্থলক্ষণ তাহা আমরা বলি না। তবে কুমি মুথ বা ওহান্বার দিয়া নির্গত হইলে অধিকাংশ-স্থলে রোগের হ্রাস হইকে দেখিয়াছি। তাই বলিষা এমনও বলি না যে কৃমি নির্গত ২ইলেই রোগের আশক। দুৰ হইল; কৃমি দিৰ্গত হইয়াও রোগের কিছুমাত্র হ্রাম না হইয়া যোগীয় মৃভ্যু হইয়াছে তাহা দেথিয়াছি।&#160;<a class="footnote-backref" href="#fnref:p152-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>মনে করিয়া, আহার দেওয়া উচিত নহে। রোগীর অবস্থা বুঝিয়া ন্থাহারের ব্যবস্থা করিবে।</p>
+<p>ওলাউঠগ্রেন্ত রোগীর বস্ত্রাদি ভন্মসাৎ করা ও ভেদ বমি মাটার নীচে পুতিয়া ফেলাই ভাল। ওলাউঠক্রোন্ত হইয়া রোগী পাইথানায় মলত্যাগ করিলে (disinfectant) কীটাগুনাশক দ্রব্য ( যথা কার্র্র- লিক-এসিড্ হিরাকষ্ ক্লেরোইড্-অব-লাইম মহাদ্রাবক প্রভৃতি) তথীয় ছড়ান উচিত। আজ কাল ( Phenyle ) ফিনাইল, কণ্ডিস্-সলিউসন অথবা পার্ক্লোইড-মব-মার্করির সোলিউসন দিয়া অনেকে ড্রেন ধৌত করিতে ব্যবস্থা দেন। ফিনাইল মন্দ নুহে----&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. ওলাউঠার বদ্ধিতাবস্থার চিকিৎসা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. ওলাউঠার বদ্ধিতাবস্থার চিকিৎসা
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. পথ্য ও পানীয়">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. পথ্য ও পানীয়
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

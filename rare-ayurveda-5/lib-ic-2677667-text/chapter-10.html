@@ -1,0 +1,688 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2677667-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. সংবাদ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. সংবাদ
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভিষক - দর্পণ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক-দর্পণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ত্রয়োদশ খণ্ড ভিষকৃ-দর্পণের স্থূচীপত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. আমাশ্য পীড়ার চিকিৎসা প্রণালী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. এদেশের স্বাভাবিক দৈহিক উত্তাপ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. আত্মহত্যার অভিপ্রায়ে গলা কাটা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. নব্য-অন্ত্র-চিকিৎসা প্রণালী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. কৃমি বিকার কি কলেরা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. আর্ত্তবস্রাব পীড়া পটাশ পারম্যাঙ্গেনেট
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বিবিধ তত্ত্ব
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. সংবাদ
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. সংবাদ
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 সংবাদ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. পথ্য-বিবাদ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 সংবাদ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8">Chapter 8: সংবাদ<a class="headerlink" href="#chapter-8" title="Permanent link">&para;</a></h1>
+<h2 id="81">8.1 সংবাদ<a class="headerlink" href="#81" title="Permanent link">&para;</a></h2>
+<p>জানুয়ারি, ১৯০৩.]</p>
+<p>সংবাদ 1 কুষ্ঠ পীড়াগ্রস্তা স্থতরাং ভাবতবর্ষের অন্তান্য</p>
+<p>তদ্রপ ; উপদংশাদি বিশেষ পীড়াব বিশেষ</p>
+<p>কোন রূপ প্রাহতাব নাই, অধিক দ্বিদ্রগু দেশ অপেক্ষা বঙ্গদেশে যে কুষ্ঠব্যাধিব প্রাত্ন- ৰ্ভাৰ অধিক, তাহা সহজেট প্ৰতিপন্ন হট-</p>
+<p>নাই, অধিক অস্বান্তাকবও নতে। শুষ্ক এবং তেছে। আসাম প্রদেশে এবং উত্তব পশ্চিম</p>
+<p>আৰ্দ্ৰতাৰ সহিত</p>
+<p>(কান</p>
+<p>সম্বর</p>
+<p>নাই । প্রদেশের ষে অংশ বিহাব প্রদেশের স'রকট-</p>
+<p>পুৰুবন্ধ অপেক্ষাকুত আর্চ্ব, তন্দেশে কুষ্ঠ- বন্ত্রী, তদপেক্ষ। বিহাবে এহ পীড়াব প্রাহর্ভাব</p>
+<p>ব্যাধিব সংখ্যা অন্যান্ত স্থান অপেক্ষা অৱ। অধিক ৷</p>
+<p>এই সকল তানেই মৎস্থেব ব্যবহাব অতাস্ত</p>
+<p>কুষ্ঠব্যাধি কি প্রণালীক্রথমে বিস্তৃত হয,</p>
+<p>অধিক। ২৪ প্রগণা, থুল্না, বাপবগঞ্জ, তাহা আমাদের জানা নাউ। যে কমিশন</p>
+<p>ফবিদপুব, যশোহব, নোয়াখালী এবং চট্টগ্রাম</p>
+<p>প্রভাত জেলা সমুদ্রের সন্নিকটে, নদাব সংখ্যা নিযুক্ত হইয়াছিল, তাগা হইতেও বিশেষ</p>
+<p>যথেষ্ট, বিলও যথেষ্ট আছে, এই সমস্ত কাবণ সস্তোষজনক কিছুই প্রাপ্ত হওয়া যায় নাই।</p>
+<p>উপবে যে মানচিত্রেব বিষৎ উল্লেখ</p>
+<p>মৎস্তের পবিমাণ অত্যস্ত অধিক। লোকে কবিয়াছি, তাহাতে দেখিতে পাই, --- এক্সদেশব</p>
+<p>যথেষ্ট প্রিমাণে মংস্থা ভক্ষণ ক্রিযা থাকে। ভিন্ন ভিন্ন স্থানে এই পৌডাব প্রাচ্ডাব বি-িন</p>
+<p>শুট্কী মৎস্থ প্ৰস্তুত কৰে। অথচ সেনসান্</p>
+<p>বিপোর্টে দোখতে পাই,---এই কয়েক জেলায় রপ। বঙ্গদেশের পূর্ব্ব ও মধ্যাংশে এবং বিহাবেৰ উত্তৰাংশে এই পাডা বিৰল, কিন্তু</p>
+<p>কুষ্ঠব্যাধিগ্রস্তেব</p>
+<p>সংখ্যা</p>
+<p>নিতান্ত বিহাবের দক্ষিণাংশে, বঙ্গদেশেব উত্তরাংশে</p>
+<p>স্থতবাং জনাথন হচিশনের সিদ্ধান্তেব প্রমাণ এবং উডিয্যাদেশে কুষ্ঠব্যাধিব প্রাগ্রভাব</p>
+<p>কোথায় ? পুরুষান্মক্রমে নেরামিষভোষ্ণীদের অধিক। পবস্ত বীরভূম, বাস্কুব',</p>
+<p>বৰ্দ্ধমান</p>
+<p>মধ্যে কুষ্ঠন্যাধিব প্রাহতাব এবং অত্যধিক এবং মানভূমে অত্যন্ত অধিক।</p>
+<p>মৎশুভোজীদের মধ্যে তাহাব অভাব দেখিয়া</p>
+<p>কিন্ত কি জন্য এত অধিক, গাহাব কোন কাবণ স্থিব</p>
+<p>বোধ হয়.—জনাথন হচিশনের</p>
+<p>কল্পনা-</p>
+<p>নিদ্ধান্ত কথন স্থিবসিদ্ধান্তে পরিণত হইবে হয় নাই। বঙ্গদেশের অন্তান্ত স্থানেব অধি- বাসীদিগেব অবস্থা যেরূপ, ইহাদিগেবও</p>
+<p>সংবাদ। বঙ্গীয় দিভিল হস্পিটাল এদিষ্টাণ্ট</p>
+<p>অন্তগত নর্হাম ডিস্পেনসারীর কার্য্যে</p>
+<p>নিযুক্ত হঠলেন। শ্বেণীর নিয়োগ, বদলী এবং বিদায়</p>
+<p>প্রথম শ্রেণীর সিভিল হস্পিটাল এসিষ্টাণ্ট</p>
+<p>শীযুক্ত মহমদ বসিরুদ্দীন ধারভাগাব মন্তর্গত</p>
+<p>ইত্যাদি।</p>
+<p>নর্হাম ডিস্পেনসারীর কার্য্য হইতে বাঁকী-</p>
+<p>১৯০৩। জানুয়াবী।</p>
+<p>পুৰ হস্পিটালে স্থ: ডি: করিতে আদেশ</p>
+<p>চতুর্থ শ্রেণীর সিভিল হস্পিটাল এসিষ্টান্ট</p>
+<p>পাইলেন ৷ 💐 বুক্ত শশীভূষণ মালাকাধ বগুড়া ডিন্পেন-</p>
+<p>চতুর্থ শ্রেণীর সিভিল হস্পিটাল এসিষ্টাল্ট সারীর অস্থায়ী কার্য্য হইতে তথায় স্থ: ডি:</p>
+<p>শ্রীযুক্ত দিগেশরঞ্জন ঘোষ বহরুমপুর লিউ- করিতে আদেশ পাইলেম।</p>
+<p>ন্তাটিক এদাইলামে অস্বান্নী কাৰ্য্য হুইতে</p>
+<p>চতুর্থ শ্রেণ্টার সিভিল হস্পিটাল অসিষ্টাণ্ট</p>
+<p>যশোহর জেল হস্পিটালের কার্য্যে নিযুক্ত অখুক হরেন্দ্র হারে গলোপাধ্যায় সাঁওতাল</p>
+<p>হইলেন। ন পৰ্যপাৰ পলপৰা ভিউটা হইতে হাৰভাষাৰ</p>
+<p>চতুর্থ শ্রেণীর সিভিল হস্পিটাল এসিষ্টান্ট</p>
+<p>ভিষক-দর্পণ।</p>
+<p>িজান্যুয়ারি, ১৯০৩ শ্রুকু যতীশচন্দ্র বন্দ্যোপাধ্যার যশোহব</p>
+<p>সিনিয়ার শ্রেণীব সিভিল, হস্পিটাল</p>
+<p>হস্পিটালেব</p>
+<p>অস্তায়া কাৰ্য্য হইতে</p>
+<p>1/18/00</p>
+<p>শীযুক্ত চন্দ্রকান্ত দাস বিদায়ে বহরমপুব লিউন্তাটিক</p>
+<p>এসাই লয়ের</p>
+<p>কাগ্যে</p>
+<p>ইনি বিদায়কাল শেষ না হই-</p>
+<p>আছেন। নিযুক্ত হটলেন।</p>
+<p>তেই ক্যান্থেল হস্পিটালে স্বঃ ডিঃ কবিতে</p>
+<p>প্রথম শ্রেণীর সিভিল হস্পিটাল এদিষ্টান্ট</p>
+<p>মন্বমতি পাইলেন। শ্রীযুক্ত আনন্দময় সেন পূর্ব্ববঙ্গ বেলওয়েব</p>
+<p>তৃতীয শ্ৰেণীৰ সিহিল হস্পিষ্টাল এসিষ্টান্ট গ্রদাইয়ের ট্রাবলিং হস্পিটাল এসিষ্টান্টের</p>
+<p>শীযুক্ত ইন্দুভূষণ সেনগুপ্ত চাঁইবাসা ডিস্পেন- কাৰ্য্য ১ইতে নইহাটিব টাবলিং হস্পিটাল</p>
+<p>সাবীৰ সঃ ডিঃ হটতে ষশোহৰ পুলিশ হস্পি এসিষ্টাণ্টেব কার্য্যে নিযুক্ত হুইলেন।</p>
+<p>টালেব কাৰ্য্যে নিযুক্ত হুইলেন।</p>
+<p>দ্বিতীয় শ্রেণীব সিভিল হস্পিটাল এসিষ্টাণ্ট</p>
+<p>প্রথম শ্রেণীব সিভিল হস্পিটাল এসিষ্টাণ্ট भीयक अतिनां महस खश शृर्वतत्र दिल ७ राव</p>
+<p>শ্রীযক্ত হীবালাল সেন যশোহব পুলিশ হস্পি- নইহাটীৰ ট্ৰাৰ্লিং হস্পিটাল এসিষ্টান্টেৰ</p>
+<p>টালেব কাৰ্য্য হইতে যশোহৰ ডিস্পেনসাবীৰ বাৰ্য্য হইতে বৰসাইয়েব ট্যাবলিং হস্পিটাল</p>
+<p>কাৰ্য্যে নিযুক চইলেন। এসিষ্টাণ্টের কার্য্যে নিযুক্ত হইলেন।</p>
+<p>সিনিয়র শ্রেণীব</p>
+<p>সিভিল</p>
+<p>হস্পিটাল</p>
+<p>৩৫। শ্রেণীব দিভিন হস্পিটাল এসি</p>
+<p>এসিষ্টাণ্ট শ্রীযুক্ত কার্ত্তিকচন্দ্র মন্ত্রমদাব যশো- ষ্টাণ্ট শ্রীযুক্ত গোপালচন্দ্র দে পুরুষক বেল-</p>
+<p>হব ডিদপেনসাধীৰ কাৰ্য্য চইতে ২৪ পর- ওয়ের পার্বতীপুর ষ্টেশনের ট্রাবলিং হাস্প-</p>
+<p>গণাব অন্তর্গত তেঁতলিয়া (বিলবুলী) ভিদ- টাল এসিষ্টান্টের কার্য্য হইতে কাঁচরাপাডাব</p>
+<p>পেনসারীব কার্য্যে নিযুক্ত হুটলেন। মেডিকেল আফিসাবেব এসিষ্টাণ্টেব কাৰ্য্যে</p>
+<p>চতুৰ্গ গ্ৰেণীৰ সিভিল হস্পিটাল এসিষ্টাণ্ট নিযক্ত হইলেন।</p>
+<p>শ্রীযুক্ত ব্যিকলাল গুহ জলপাইগুড়ীর অস্ত- ২০। শ্রেণীর সিভিল হস্পিটাল এস-</p>
+<p>র্গত আলীপুৰ চুয়াৰ ডিসুপেনসারীৰ অস্থায়ী ষ্টাণ্ট শ্ৰীযুক্ত বাধিকামোহন দাস চট্টগ্ৰামেৰ</p>
+<p>কাৰ্য্য ১ইতে জলপাই গুডীতে স্থ: ডি: করিতে স্থঃ ডিঃ হইতে তথাকাব পিলগ্ৰিম ক্যাম্পে</p>
+<p>আদেশ পাইলেন। কয়েক দিনের জন্স কার্য্য কবিতে আদেশ</p>
+<p>২৫। শ্রেণীৰ সিভিল হস্পিটাল এসি-</p>
+<p>ষ্টান্ট শ্ৰীযুক্ত ইমামআলী থাঁ ক্যাথেল হস্পি- পাইলেন। ঐ কাগ্য শেষ হইলে পুনব্বার তথায় স্থ: ডিঃ করিতে হইবে।</p>
+<p>টালেব স্থ: ডিঃ হ'তে মেদিনীপুৰ সেণ্টাল চতুর্গ শ্রেণীর সিভিল হস্পিটাল এসিষ্টান্ট</p>
+<p>জেল হস্পিটাশের অতিবিক্ত সিভিল হস্পি- শ্রীযুক্ত শশীভূষণ মালাকার বণ্ডড়ার স্থ:ডিঃ</p>
+<p>টাল এসিষ্ট্যাণ্টেব কাৰ্য্যে অস্থায়ী ভাবে নিযুক্ত হটতে তথায় স্পেসিয়াল কলেবা ডিউটা</p>
+<p>হইলেন। ৰুবিতে আদেশ পাইলেন।</p>
+<p>চতুর্গ শ্রেণীর সিভিল হস্পিটাল এসিষ্টান্ট প্রথম শ্রেণীর সিভিল হস্পিটাল এসিষ্টান্ট</p>
+<p>শ্রীযুক্ত শশীভূষণ মালাকাব বগুড়ার স্পেসি- শীযুক্ত বিহারীলাল সেন তগলী পুলিশ হস্পি-</p>
+<p>য়াল কলেরা ডিউটী হইতে বগুড়া ডিসপেন- টা লর কার্য্যসহ তথাকার মিলিটারী পুলিশ</p>
+<p>সারীতে বঃ ডিঃ করিতে আদেশ পাইলেন।</p>
+<p>চতুর্গ শ্রেণীব সিভিল হস্পিটাল এসিষ্টান্ট হস্পিটালেব কাগ্য করিতে আদেশ পাইলেন। চিতৃর্থ শ্রেণীর সিভিল হাস্পটাল এসিষ্টান্ট</p>
+<p>শ্রীযুক্ত মতিলাল মুখোপাধ্যায় ক্লফনগর জেল জীযুক পূর্ণচন্দ্র পাল ময়মনসিংহের হা ডি:</p>
+<p>হস্পিটালের অস্বায়ী কার্যা হইতে ক্রম্বনগর হটতে আমবাড়িরা ডিদ্পেনসারীর কার্য্যে</p>
+<p>ডিস্পেরসাবীতে ন্থ: ডি: করিতে আদেশ অন্থায়্ট ভাবে নিযুক্ত হটলেন। এই আদেশ</p>
+<p>পাইশ্বেন। টেলিগ্রামে জানাৰ হইয়াছে।</p>
+<p>২০। 'শ্রেণীর সিভিল হম্পিটাল এলি- জ্বান্যুয়ারি, ১৯০৩]</p>
+<p>সংবাদ। ষ্টান্ট শ্রীযুক্ত নিবাবণচন্দ্র দে চট্টগ্রাম পাব্বত্য</p>
+<p>প্রতিনাসয়াল কবণেশন ক্যাম্পের স্পেসিয়াল প্রদেশের মহলবেড়া ডিসপেনসারার অস্থায়ী</p>
+<p>ডিউটা হইতে তাঁহাব পূৰ্ব্বকাৰ্য্য---ভাগলপুৰ কাৰ্য্য হইতে বাঙ্গামাটী পুলিশ হস্পিটালে</p>
+<p>পুলিশ • হস্পিটাো</p>
+<p>থাসিতে</p>
+<p>আদেশ স্তঃ-ডিঃ কবিতে আদেশ পাইলেন।</p>
+<p>পাইলেন ৷</p>
+<p>চতুর্ব শ্রেণীব সিভিল হস্পিটাল এসিষ্টাণ্ট</p>
+<p>চতুৰ্গ শ্ৰেণীৰ 'সভিল হম্পিটাল এসিষ্টান্ট শ্ৰীযুক্ত সতীশচন্দ্ৰ সান্তাল ঢাকা মিটফোৰ্ড</p>
+<p>শীযুক্ত প্রমোদাপ্রসাদ বন্থ ভাগলপুর পুলিশ হস্পিটালেব স্থ: ডিঃ হইতে নইহাটী ইমি-</p>
+<p>হস্পিটালেব অস্বস্থায়া কাৰ্য্য চহতে ভাগলপুর</p>
+<p>ডিম্পেনসাবীতে স্থঃ ডিঃ কবিতে আদেশ গ্রেশন হাস্পটালেব কার্য্যে নিযুক্ত হইলেন।</p>
+<p>চতুৰ্থ শ্ৰেণীৰ সিভিন্স ১াম্পটাল এসিষ্টাণ্ট</p>
+<p>পাইলেন ৷ শ্রীযুক্ত সেখ আবহুল হোসেন দিনাজপুব</p>
+<p>৩৫। শ্রেণীব সিভিল হস্পিটাল এসিষ্টাণ্ট ডিদপেনসাগ্রী স্থ: ডি: হইতে আবা পেলে</p>
+<p>শ্রীযুক্ত অক্ষযকুমাব সবকাব</p>
+<p>মেদিনীপুবেব</p>
+<p>অন্তর্গত দাঁতন ডিদুপেনসাবীব কার্য্যে অস্তায়ী প্লেগের কার্য্য কবিতে আদেশ পাইলেন।</p>
+<p>চতুৰ্থ শ্ৰেণীৰ সিভিল হাস্পটাল এসিষ্টাণ্ট</p>
+<p>ভাবে নিযুক্ত হইযাছিলেন।</p>
+<p>ভৎপবিবৰ্ত্তে</p>
+<p>ক্যান্থেল হস্পিটালে স্ব: ডিঃ কবিতে আদেশ শ্রীযুক্ত স্থৰেশচন্দ্র চট্টোপাধ্যায় দোশেন্দা</p>
+<p>পাইয়া, পবে বাস্কুবা পুলিশ লিউন্তাটিক এসাইলামেব অস্থায়ী</p>
+<p>হস্পিটালের</p>
+<p>বাধ্য হইতে বাঁচী জেল হস্পিটালেব কাৰ্য্যে নিযুক্ত</p>
+<p>কাৰ্য্যে নিযুক্ত হইলেন।</p>
+<p>তৃতীয শ্রেণীব সিভিল হস্পিটাল এসিষ্টাণ্ট হটলেন।</p>
+<p>শ্ৰীযুক্ত তাবানাথ চৌধুবী বাস্কুবা পুলিশ হস্পি-</p>
+<p>চতুর্থ শ্রেণীর সিভিল হস্পিটাল এসিষ্টাণ্ট শ্রীযুক্ত অতুলচন্দ্র চট্টোপাধ্যায় বাঁচী জেল</p>
+<p>টালেব কাৰ্য্য হইতে মুঙ্গেবের অস্তর্গত চপা- হস্পিটালেব অস্থায়ী কাৰ্য্য ২ইতে দোলেন্দ।</p>
+<p>বণ ডিন্পেনসাবীৰ কাৰ্য্যো নযুক্ত হইলেন। লিউক্তাটিক এসাইলমেব কার্য্যে অস্থায়া ভাবে</p>
+<p>২০ ৷ শ্রেণীব সিভিল হস্পিটাল এসিষ্টাণ্ট নিযুক্ত হইলেন।</p>
+<p>শ্রীযুক্ত দৈযদ মহম্মদ ওযাবেম হোসেন</p>
+<p>বাঁকীপুৰ স্বঃ ডি: হইতে ছাপ্ৰা পুলিশ হস্পি-</p>
+<p>চতুর্থ শ্রেণীর সিভিল হস্পিটাল এসিষ্টান্ট শ্ৰীযুক্ত অপুৰ্বকুমাৰ বন্থ ক্যাম্বেল হম্পিটালেব</p>
+<p>টালেব কাৰ্য্যে নিযুক্ত হইলেন । স্থ: ডি: হইতে কয়েক দিনের জন্ত দোলেনা</p>
+<p>৩৫। শ্রেণীব সিভিল হস্পিটাল এসিষ্টাণ্ট লিউক্তাটিক এসাইলমে কার্য্য করিতে আদেশ</p>
+<p>শ্রীযুক্ত সেখ এবাওলা ছাপবা পুলিশ হস্পি- পাইলেন।</p>
+<p>টালেব অস্থায়ী কাৰ্য্য হইতে পেনশন লইতে শ্ৰীযুক্ত হালিম উদ্দীন আহমেদ সবকারী</p>
+<p>অনুমতি প্ৰাপ্ত হইলেন। কার্যা স্বীকাব করায়, চতুর্থ শ্রেণীর সিভিল</p>
+<p>চতুর্গ শ্রেণীব সিভিল হস্পিটাল এসিষ্টান্ট হস্পিটাল এসিষ্টাণ্ট নিযুক্ত হইয়া, কউক</p>
+<p>শ্রীযুক্ত মতিলাল মুথোপাধ্যায় ক্লম্বনগর পুলিশ</p>
+<p>হাস্পটালেব কার্যা ইইতে ফরিদপুবের অস্তর্গত জেল হস্পিটালে স্থ: ডিঃ কবিতে</p>
+<p>刘亿历州</p>
+<p>ভক্তাশন ডিনুপেনসাবীব কাৰ্য্যে অস্থায়ী ভাবে পাইলেন। ২০। শ্রেণীর সিভিল হস্পিটাল এসিষ্টান্ট</p>
+<p>নিযুক্ত হইলেন। 🛢 যুক্ত নিবারণচন্দ্র দে রাঙ্গা মাটীর স্থা ডি:</p>
+<p>চতুর্থ শ্রেণীর সিভিল হস্পিটাল এসিষ্টান্ট হইতে চষ্টগ্রাম পার্বজাপ্রদেশের মহলচেড়া</p>
+<p>শ্ৰীযুক্ত মাতকড়ি গলে।পাধ্যায় হাজারীৰাগ ভিন্পেনসারীর কার্য্যে অস্থারী ভাবে নিযুক্ত</p>
+<p>ডিদ্পেনদারীর হু: ডি: হইতে ছারভালার</p>
+<p>অস্তর্গত রসেরা ডিসুপেনসারীর কার্য্যে অস্থায়ী রহদেন। জুন্টায় শ্ৰেণীৰ সিভিল হস্পিটাল এসিষ্টাণ্ট</p>
+<p>ভাবে নিযুক্ত হইলেন। জিৰুক শদীভূৰণ গলোপাধ্যায় দিলীয় বৈজন</p>
+<p>তৃতীয় শ্রেণীর সিভিক হস্পিটাল এসেয়ান্ট</p>
+<p>ভিষক-দর্পণ।</p>
+<p>জামুহারি, ১৯০৩</p>
+<p>দিনিয়াঃ খেণীৰ সিভিল হস্পিটাল এসি- শ্রীযুক্ত দারকানাথ দেব বংপুরের অন্তর্গত নিলফামারী মহকুমার অস্থায়ী কার্য্য হইতে</p>
+<p>ষ্টাণ্ট শ্ৰীযুক্ত হরিমোহন গুপ্ত হারভাঙ্গাব রংপুবে ন্থ: ডিঃ কবিতে আদেশ পাইলের।</p>
+<p>অন্তর্গত বগেবা ডিন্পেনসাবীব কার্যা হইতে</p>
+<p>তিন মাদেব প্রাণ্য বিদায় প্রাপ্ত হইলেন ৷ চতুর্থ শ্রেণীব সিভিল হস্পিটাল এসিষ্টান্ট</p>
+<p>প্রথম শ্রেণীর সিভিন্ত হস্পিটাশ এসিষ্টাণ্ট শ্ৰীযুক্ত আবহুল আজিজ খাঁ চট্টগ্ৰাম পিলাগ্ৰম</p>
+<p>শীযুক্ত মহম্মদ বদিকদ্দীন বাঁকীপুর হস্পিটালে ক্যাম্পের কার্যা হটতে তাঁচার পুরাকার্য।</p>
+<p>স্থ: ডি: কবার আদেশ পাইয়াচিলেন ; তৎপরি- জেল হস্পিটালে যাইতে আদেশ পাইলেন।</p>
+<p>চতুর্থ শ্রেণীব সিভিল হস্পিটাল আসষ্টান্ট</p>
+<p>বর্ত্তে তিন মাদের প্রাপ্য বিদায় প্রাপ্ত হইলেন। শ্ৰীযুক্ত মধুস্থদন বন্দ্যোপাধ্যায় চটটাম জেল হস্পিটালের অস্থায়ী কার্য্য হুইতে ঢাকা মিট</p>
+<p>ভ্রম সংশোধন। ফোর্ড হস্পিটালে ম্বঃ ডিঃ কবিতে আদেশ</p>
+<p>আমবা ভ্ৰমক্ৰমে গত মাসে লিখিয়াছিলাম পাইলেন।</p>
+<p>যে, কলিকাতা মেডিকেল কলেজের প্রিমিপল<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">1</a></sup></p>
+<p>ভিষক্-দর্পণ।</p>
+<p>চিকিৎসা-তত্ত্র-বিষয়ক মাসিক পত্রিকা।</p>
+<p>যুক্তিযুক্তমুণাদেয়ং বচনং বালকাদপি</p>
+<p>জন্ত তুণনৎ আজং যদি ব্ৰহ্মা স্বযং বদেৎ ॥</p>
+<p>ফেব্রুয়ারি, ১৯০৩। 2010 100</p>
+<p>২য সংখ্যা।</p>
+<p>পথ্য-বিধান।</p>
+<p>লেখক ভীযুক্ত ডাজাৰ কুঞ্জবিহাৰী স্ব্যোতিত্বিগ। (der-(Beal Aegle marmelos.)-</p>
+<p>ইহাতে যে ট্যানিক এসিড আছে, ইহার বিশ। ইহা সবজন গবিচিত ফল, ১তএব</p>
+<p>সম্বোচক ক্রিয়া তাহাবই উপব নির্ভন্ত করে।</p>
+<p>অবে ইহা অস্ত্রসেব আকর্ষক। এই ইহাৰ স্বাদ গৰাদি বৰ্ণন কৰা নিস্প্ৰয়োজন।</p>
+<p>সমুদায় ১েতু বশতঃ অতিসাবাদি বোগে বিৰ শস্তে ট্যানিক এসিড, তিক্তগার, বিশেষ এক প্রকার অষ্ণ, শর্কবা ৫ একবিধ তৈল</p>
+<p>বাবন্থা কৰিয়া আশাতীত ফললাভ করা ষায়। প্রাপ্ত হওয়া যায়। অধ্যাপক ম্যাকনামার!</p>
+<p>ইহাে অবস্থিত শৰ্কবা ৭ তিক্তগায়ই</p>
+<p>ইহাঁব পোষক ক্রিয়ার মূল। বলেন, এই সমুদায় পদার্থ অপরু নিত্র অপেক। পৰু বিৰেই অধিক পরিমাণে অবন্ধিত ক(.)</p>
+<p>खर्भाक (दार्ग, (य गकल इरल खरिक এত খাতীত ব্যালসাম অব্পিরব ভাগ আব</p>
+<p>পরিমাণে অস্ত্রস্থ বস নিস্থত হইয়া জলবৎ ভেদ এক প্রকাব পদার্থ বর্ত্তমান থাবি তে দৃষ্ট হয়।</p>
+<p>উপস্থিত করে, তথায় ইহা পয়োগ করিলে,</p>
+<p>বেল মৃত্র বিঝেচক, পোষক এবং সঙ্কো</p>
+<p>মলের তারল্য বিদুরিত হইয়া যায় ও পুন: ठक छगरिमिष्ठे। (वल छक्तन कतित्ल, घानन</p>
+<p>পন: ভেদ ক্ষাস্ত হইয়া থাকে ৷ খন্টাৰ মধ্যেই ইহাৰ ক্ৰিয়া প্ৰাকাশ পায় এবং</p>
+<p>কোষ্ঠবন্ধ লোগে ইহা বাবস্থা করিলে, অতি সরল ভাবে কোষ্ঠশুদ্ধি হইয়া থাকে</p>
+<p>সঞ্চিত মল নিস্তত না হইলেও এয়জ্জনিত নিস্থত মণের গন্ধ এতদেই বির অন্থরপ। বেল</p>
+<p>মল নিঃসবণ হওয়ায়, রোগী বন্ত পরিমাণে উকল করিলে, অৱস্থ স্ঞিত মধ্যে কোন</p>
+<p>সচ্চলাহভব করিয়া থাকে; এবং প্রভাহ के को को रहा नो, चुछताः हेश मल निःमत्राला-</p>
+<p>বেল ভক্ষণ কৰার, কোষ্ঠবন্ধান্ত্যাস ভঙ্গ হই য</p>
+<p>যার ও শরিশেষে রোগারোগ্য হইরা পঁড়ে বেলে ব্যবহা করা বাইতে পাবে না,</p>
+<p>ভিষ্ক-দপণ।</p>
+<p>িফেব্রুয়ারি, ১৯০৩</p>
+<p>व वादयांकः लघू लिग्नः উল্লিত, প্রশাবে অতিসাব ০ উদনাময (बार्शि हे की मावा राथहे डेलकाव लक्त इठेंग्रा</p>
+<p>িকং বাতকফাপহং ৷ থাকে। এ সকল স্থলে মপরু বেল দগ্ধ</p>
+<p>পৰুং গুৰু ত্ৰিদোষং স্থাৎ করিয়া প্রয়োগ কবিলে, সঙ্গোচক ক্রিয়া</p>
+<p>হক্তরং পৃতিমারুত: । প্রকাশ ক্রিয়া, শীঘ্রই আরোগ্য ক্রিয়া</p>
+<p>বিদাৃি বিষ্টস্তকরং থাকে ৷</p>
+<p>মধুবং গাহ্দমান্দাকুৎ</p>
+<p>পুরাতন বক্তামাশয় রোগে, বেল বিশেষ</p>
+<p>বৰাদগুতা নিজেষ উপযোগী পথা।</p>
+<p>মামস্তদ দ্বিগুণাধিকং कठि दिल थ छ थ छ कविया दोए छ छ</p>
+<p>जागाविवांगवामीनाः * করিয়া লইলে উহা বেলঙঠ বলিযা আভহিত</p>
+<p>तलः ख्रुः ख्रीांत्रम्॥ হয়। হহাও বিলগদ নক্ষোচক গুণাবাশাই।</p>
+<p>ৈদাক গ্রন্থে ীপ্ল'পত হটাগাচে, কাঞ্জি- আন্ডগাৰ, আমাতিসাৰ, বক্ষানিসাৰ প্ৰভাত</p>
+<p>কান্তঃ বি আগ্ন সম্পাদক (बाहा इंश नावडा कावरन, आहतके (बाहा- ateria_ (Prunus amygdalus. রোগা হইয়া থাকে।</p>
+<p>Almond )-বাতাম ইং। হুই প্রকার। সচবাচৰ তিনস্কেডি সহযোগে বেলের সর-</p>
+<p>এক প্রকার বাদামের গামাদ তিক্ত এবং বত, কোষ্ঠ প'বঞ্চাব কবণার্থ ব্যবহৃত ১হয়া</p>
+<p>অপর প্রকার মিষ্ঠান্তাদরিশিষ্ট। তিক্ত বাদা-</p>
+<p>ডিন্ঠিডিবও মৃত্র বিবেচক থাকে ৷</p>
+<p>শক্তি</p>
+<p>মকে এমিদডেগা আমিশা (Amygdala আছে ৷ amora) এবং মিষ্ট বাদামকে এমিগডেলা বালকদিগের সামাত্ত জ্বরে, বিষ্পুত্র বস</p>
+<p>ভল্গিস ( Amygdala dulcis ) करका ব) বস্থা কবিলে, কথন কখন বিশেষ উপকাৰ</p>
+<p>তিক্ত বাদাম ভক্ষণাগ বাৰহুত হয় না, প্রাপ্ত হওয়া যায়।</p>
+<p>যেহেত উগতে হাইডোসিখা নক এসিড নামক বমন বোগে, ! খ্ৰমুল পেষণ কাৰ্যা ঐ</p>
+<p>এক প্রকার । নয়বৎ পদাথ বর্ত্তমান থাকে। রস পান করিলে, শীষ্ণই ঐ বোগ বিনষ্ট হইযা</p>
+<p>ইণ দ্বাৰা ভযানক অবসন্ধতা উপস্থিত হয়, যায়।</p>
+<p>ও পরিশেয়ে পাণ বিযোগ খটে। ভাৰপ্ৰকাশ গ্ৰন্থে বেলেব নিম্নলিখিত</p>
+<p>মিষ্ট বাদাম স্থাহ, স্মিকর, গুরুপাক, अत्वत्र खेल्लथ मुहे २३ ।---</p>
+<p>বায়নাশক ও শুক্রণদ্ধক। ইহাতে একপ্রকাব</p>
+<p>ত্রীফলস্তব গরিকো</p>
+<p>তৈল ও শৰ্করা আছে, ইড়াবাই বাদামের</p>
+<p>গ্রাহীরকোহগিপিতকে ৷</p>
+<p>স্থাছৰ নিদান। ইহার তৈল স্বিয়কর ও</p>
+<p>ব।তলেশহরো বালো।।</p>
+<p>বিরেচক গুণবিশিষ্ট, কিন্তু অন্তান্ত বিশ্লেচক</p>
+<p>লঘুরুষ্ণত পাচন: ॥</p>
+<p>তৈলের স্তায় ক্রিয়াবিশিষ্ট নহে। বাজী কর-</p>
+<p>বালং বিৰফলং গ্ৰাহি</p>
+<p>দীপনং পাচনং কটু।</p>
+<p>আনলকী।</p>
+<p><em>Scan pages 48–53 of the <a href="https://www.indianculture.gov.in/rare-books/title=ভিষক_-_দর্পণ,_খন্ড_১৩/nid=2677667">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p51-1">
+<p>৷ শ্রেণীৰ সিভিন হাস্পটাল এসিষ্টান্ট</p>
+<p>ডাক্তাৰ ৰমফোৰ্ড সাতেৰ বন্ধীয় সিভিল হস্পি- শীযুক্ত জান মহম্মদ চট্টগ্রাম পিলগ্রিন জ্যাম্পের</p>
+<p>টাল সমূহের উন্স্পেষ্ঠাব জেনারাল চটবেন ) ডিউটী হইতে ক্যান্বেল ১ম্পিটালে স্থু ডিঃ</p>
+<p>গুরুতপক্ষে লাহোর মেডিকেল কলেজের করিতে আদেশ পাইলেন।</p>
+<p>প্রিন্সিপল লেপটেনন্ট কর্ণেল S. Haslett</p>
+<p>২৫। শ্রেণীৰ সিভিল হস্পিটাশ এসিষ্টান্ট</p>
+<p>Browne M. D C. I. E. মহাশয় বঙ্গীয় শ্রীযুক্ত প্রসন্নকুমাব দাস বংপুবেব অন্তর্গত</p>
+<p>দিভিল হাম্পটাল সমূহের ইন্স্পেক্টার জেনে- উগীপুর ডিদপেনসাধীৰ কার্যা হইতে তিন</p>
+<p>রাল হটবেন। আগামী ৭ই এপ্রিল চুইতে মাসেব প্রাণ্য বিদায় প্রাপ্ত হইলেন।</p>
+<p>ইনি এই কাৰ্য। গ্ৰহণ কবিবেন।</p>
+<p>চতুর্থ শ্রেণীব সিভিল হস্পিটাল এসিষ্টান্ট</p>
+<p>বঙ্গেব জেল সমূহেব ইনস্পেক্টার জেনেরাল শ্রীযুক্ত স্থবেশচন্দ্র মণ্ডল ভগুলী মেলিটাবী</p>
+<p>Dr. W. J. Buchanan major I. M. S. 'পুলিশ হস্পিটালেব কাৰ্য্য হইতে এক মাদের</p>
+<p>মহাশয় আগামী এপ্রিল মাদের মধ্যতক দশ প্রাপ্য বিদায প্রাপ্ত চইলেন।</p>
+<p>মাসের বিদায় লইয়া বাটী ঘাইবেন। তাঁহার</p>
+<p>চতুৰ্ণ শ্ৰেণীর সিভিল হস্পিটাল এসিষ্টাণ্ট শ্রীযুক্ত দক্ষিণাপদ ভট্টাচার্য্য মেদিনীপুর</p>
+<p>স্থানে পঞ্চাব জেলবিভাগের সিনিয়ার অঞ্চি- দেণ্ট্ৰাল জেল হাস্পটালেব কাৰ্যা হইতে ছই</p>
+<p>भार Major R. J. Macnamara महाभन्न মাসের প্রাণ্য বিদায় প্রাপ্ত হইলেন।</p>
+<p>অস্থায়ী ভাবে কাৰ্য্য করিবেন।</p>
+<p>ভিষক-দর্পণের নিয়মাবলী।</p>
+<p>ভি পি গোষ্টে ভিষক-মৰ্পণ পাঠাইব। গ্ৰাহক মহালয় &gt;। বঙ্গীয় গবর্ণমেন্টের অমুমোদনে এবং আমুকুলো প্ৰতি মাদে একবার প্রকাশিত হয়।</p>
+<p>তাহাতে আপত্তি করিতে পারিবেন না। ২। ব্ল্যবাহিক হয় টাকা। আজিম মূল্য ভিয়</p>
+<p>় গ। কোন মাসে যদি কেহ পত্ৰিকা না পান, তবে কাহাতেও গ্রাহক লেণ্টভুক্ত করা হর না।</p>
+<p>পরের সংব্যা পাওয়াসাত সংবাদ দিলে, পুনর্ব্যার বিনা</p>
+<p>ন্লো পত্ৰিক। পাঠাইয়া থাকি ; কিন্ত বিলম্বে সংবাদ ৩। বুলা শেষ হইলে যদি পত্রিকাপ্রেরণ-নিবেধ- পত্ৰ না আইনে, তবে নিয়মিতরুপে গালিকা প্রেরণ করিব</p>
+<p>দিলে মৃল্য সিতে হয়।</p>
+<p>४। ভिरकार्गन मरझिष्टे रे रकान गय. धर्म, मरनांक बर ओइक मुलाज बस मानी साकित्वम ।</p>
+<p>এবং পুত্তকানি আধার নামে মিরলিখিত টিকাষাহ পত্রের উত্তর পাইতে ইক্সা করিলে ১০ ভাক।</p>
+<p>পাঠাইতে হয় ৷</p>
+<p>নীগিরাশচন্ত্র বাগালী</p>
+<p>प्रामहाडे किंद</p>
+<p>विरक्षण्ड मण्डाप्त्र&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. বিবিধ তত্ত্ব">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. বিবিধ তত্ত্ব
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. পথ্য-বিবাদ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. পথ্য-বিবাদ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

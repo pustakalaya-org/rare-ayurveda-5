@@ -1,0 +1,1278 @@
+
+<!doctype html>
+<html lang="ml" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-navakhandam-text/navakhandom.html">
+<link rel="prev" href="title-pages-and-contents.html">
+<link rel="next" href="chapter.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NAVAKHANDOM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#navakhandom_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NAVAKHANDOM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">NAVAKHANDAM (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NAVAKHANDOM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="navakhandom.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NAVAKHANDOM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#navakhandom_1" class="md-nav__link">
+<span class="md-ellipsis">
+NAVAKHANDOM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. നവഖണ്ഡം / ക്ഷായഖണ്ഡം
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#navakhandom_1" class="md-nav__link">
+<span class="md-ellipsis">
+NAVAKHANDOM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="navakhandom">NAVAKHANDOM<a class="headerlink" href="#navakhandom" title="Permanent link">&para;</a></h1>
+<h2 id="navakhandom_1">NAVAKHANDOM<a class="headerlink" href="#navakhandom_1" title="Permanent link">&para;</a></h2>
+<p>C. N. NARAYANAN MOOS,</p>
+<p>Honorary Director of Ayurveda, Trivandrum. PUBLISHED UNDER THE AUTHORITY OF THE GOVERNMENT OF HIS, HIGHNESS THE MAHA BAJA OF TRAVANCORE.</p>
+<p>TRIVANDRUM</p>
+<p>PRINTED BY THE SUPERINTENDENT, GOVERNMENT PRESS</p>
+<p>1939.</p>
+<p>NO .... Car al 22122</p>
+<p>മുലതത്പങ്ങളിൽ വിയോജിക്കുന്നില്ല എങ്ക ലം ശാസ്ത്രങ്ങാം മിക്കവാറം പ്രാദേശികമായ വൈജാത്വം പകന്ത് വിഭിന്നരീതി യെ അവലംബിച്ച കാണുന്നു. പ്രായോഗികവിദ്യയായ വൈള് ശാസ്ത്രം തുടങ്ങിയവയിൽ ഇത്തരം സമ്പ്രദായപൈജാത്വം കുറ ക്രടി പ്രകടമായി പ്രതിഫലിച്ചിട്ടുണ്ട്. ഈ വസ്തതയ്ക്ക് മകദോ ഭാഹരണമാണ് പ്രസ്തത നവഖണ്ഡം എന്ന പ്രാചീന ചികിത്സാ onno.</p>
+<p>കേരളത്തിൽ സാധാരണ കണ്ടുവരാറുള്ള രോഗണ്ടാംക്കു ശമനങ്ങളായ കൈകണ്ട ഒരഷധങ്ങളെ സചപ്രതിഭാചിശേഷം അനുസരിച്ച് നിമ്മിച്ചം ഔത്തരാഹഗ്രന്ഥപ്രോക്തങ്ങളായ ഒൗ ഷധങ്ങളെ ദേശകാലാവസ്ഥാനുഗുണം പരിഷ്കരിച്ചം അനേകം യോഗങ്ങാം ഇതിൽ പ്രതിപാഭിക്കപ്പെട്ടിരിക്കുന്നു.</p>
+<p>ഈ ഗ്രന്ഥം ക പ്രായം കംഭം പർ-ാനം- വരെ ആയുവേദ ഡയറക്കുങ്കട ചാർജ് വഹിച്ചിരുന്ന ആയുവേദകാളേജ് പ്രിൻസി പ്പാളിൻെറ മേൽനോട്ടത്തിൽ പരിശോധിക്കുകയും ഫവം പേ ജവരെ അച്ചടിപ്പിക്കുകയും ഫവം മുതൽ ഫന്തെ വരെ പേ ജകാംക്ക് സെക്കൻഡ് പ്രൂഫ് വരുത്തുകയും ചെയ്തിരുന്നതാണ്.</p>
+<p>ഇതിനെറ പ്രസിദ്ധീകരണവിഷയത്തിൽ സഹായമായി ആയുപ്പേട ഇൻസ്പെക്കർ മി. പി. വാസുദേവൻപിള്ളയുടെ പക്കൽനിന്നും ഒരു കുട്ടെയ്ത്ത് ഗ്രാഥമാണും ലഭിച്ചിട്ടുള്ളയും. ഈ ഗ്രന്ഥം പ്രായേണ അശുദ്ധവും അപൂണ്ണവും ഗ്രന്ഥാന്തരവി ഷയസമ്മിശ്രവും ആയിരുന്നു. ഇതിൻറെ പ്രതികരം ലഭിക്കുന്ന തിനുള്ള ത്രമം ഇന്തം തുടന്ത കൊണ്ടിരിക്കുകയാണ്.</p>
+<p>ലഭിക്കുന്ന പക്ഷം ഇതിൽ കണ്ടേയ്ലാവുന്ന സ്ഖലിതങ്ങളെ നിശ്ശേഷം നീക്കി ഗ്രന്ഥാന്തഗ്ഗതങ്ങളായ വിഷയങ്ങളെ പരാമശിക്കന്ന പരി ഷ്കരിച്ച മഖവുരയോടുകൂടി അടുത്തപതിപ്പ് പ്രസിദ്ധീകരിച്ചു കൊള്ളാവുന്നതാകുന്നം.</p>
+<p>ധന്വന്തരിദാസ്,</p>
+<p>സി. എൻ. നാരായണൻമുസ്സ്,</p>
+<p>ത്തണററി ആയുവ്വേദ ഡയറപ്പർ,</p>
+<p>വിഷയാനുക്രമണിക.</p>
+<p>കഷായഖണ്ഡം.</p>
+<p>വിഷയം</p>
+<p>പിഷയം</p>
+<p>0000</p>
+<p>400</p>
+<p>ജ്ചരത്തിന</p>
+<p>പ്പെട്രോഡാദിക്കാക്ക് M COO O</p>
+<p>പാന്തിനു അല്പാലി മാവിചഞെട്ടിയാലി 😽</p>
+<p>തുഷത് പ്കുപ്പുണ്ടതാലി പുക്കം പുണ്ടയുമിത്വാലി</p>
+<p>കസ്തംബയ്യാദി</p>
+<p>മല്പികാലി ദ്രക്ഷാപി ത്തുതോതതരം</p>
+<p>അശ്നസ്തിന് മഭികാമി</p>
+<p>ട്ലസ്റ്റർശകാലി ആരണ്യ ഉളസ്വാദി</p>
+<p>വാതശമനത്തിനും മററും ഭാർണ്ഗാലി</p>
+<p>ഗന്ധപ്പന്താലി</p>
+<p>ജ്ചരാതിസാരത്തിന്</p>
+<p>ത്രഷ്യാശസ്സിന പാറുത്തുംലി</p>
+<p>തത്വാവാലി</p>
+<p>രകരഹിത്തത്തിന</p>
+<p>ഉഭാവത്തത്തിന് ചന്ദണാശീരാമി to UTTE</p>
+<p>അഭയാലി പ്രഭരാസ്ഥിസ്രാവങ്ങരം ക്ക്</p>
+<p>ത്തമാതിസാരത്തിന് മസലിഖദിരാടി leon cococo</p>
+<p>ക്ഷയകാസത്തിന്</p>
+<p>ജ്ചരംതിസാരത്തിന് ബലാബുഹത്വാളി വിള.യു. ഭി</p>
+<p>ട്രാലഭാലി</p>
+<p>ത്രസത്തിന്</p>
+<p>അരുപ്പാദികാക്ക് ോർങ് ഗികണം ദി</p>
+<p>തത്തെയുകാനം</p>
+<p>ഇക്കിളിന്</p>
+<p>മൂത്രകല് ശ്രത്തിന് 8:00 2008</p>
+<p>ത്രണം ഞചമുഖാലി</p>
+<p>സ്വരസാഭാദികാംക്ക്</p>
+<p>കൃശ്മാണ്ഡവച്ചാങി പ്പോഷാദി</p>
+<p>യൂഥീമല്വാളി</p>
+<p>അന്ദചിക്ക്</p>
+<p>(BOL000 ( 8 00</p>
+<p>പ്രമേഹത്തിന് ആളപല്ലവാളി ആശപല്ലവാളി</p>
+<p>പാചോററിയുമി</p>
+<p>ഭക്തദേചഷത്തിന</p>
+<p>നിശാകതകാലി</p>
+<p>കരുവിന് ചവികരി</p>
+<p>ചരദ്ദിക്കു</p>
+<p>നിംബാലി വിച്ചാനാന്വികംമി</p>
+<p>വരണാലി വ്ചാത്താല്</p>
+<p>Terrara Construction</p>
+<p>വിഷയാനക്രമണിക — (തുടർച്ച).</p>
+<p>വിഷയം</p>
+<p>000</p>
+<p>പിഷയം</p>
+<p>0.00</p>
+<p>വാതത്തിന്</p>
+<p>പ്പദ്ധിക്കു</p>
+<p>സഹചരാളി എഷ്ണ ഭി</p>
+<p>നയോപായം ഇന്ദ്ര പല്പിയാലി B musel</p>
+<p>ദേദം ർവാടി</p>
+<p>ഷഡ്ഡരണം ഉള്ളിവെട്ടുകാലി</p>
+<p>വാതരക്തത്തിന്</p>
+<p>കോഷ്യവാതാദികഠംക്ക് ഗന്ധവ്ഹസ്കാരണ്ഡാലി</p>
+<p>രാസ്റ്റൈണ്ഡാമി</p>
+<p>ശ്വലത്തിന്</p>
+<p>വാതപ്പൈഗ്രണ്യത്തിന് തിർഗ്രണ്ഡാംലി</p>
+<p>പുശ്ലാം ഞ്_ാലി മളയിലാളി</p>
+<p>ഗർഭിണീജരചത്തിന</p>
+<p>വിരംബന്ധാദികരംക്ക്</p>
+<p>പരസ്വാലി</p>
+<p>ഗഭിണീശചാസകാസങ്ങ് ക്ര സപസാരം</p>
+<p>പനിമതലായതിന്</p>
+<p>ഹരീതക്വാദ അമതാലി</p>
+<p>ഗ്രദകിലാളികാംക്ക്</p>
+<p>പാണ്ഡുവിന്</p>
+<p>പിരിവിചാളി ഹസചപത്തിരുമാലി</p>
+<p>ഗർഭിണീഛദ്ദിക്ക് ന്ത്രികാലി</p>
+<p>വിചാലി</p>
+<p>യിന്നാല്</p>
+<p>Indication to</p>
+<p>ഗർഭിണിക്കും മററും ഉണ്ടാകുന്ന പത്താലി പ്കെപുണ്ടാളി</p>
+<p>പാതത്തിന് ഹരീതച്ചാദി</p>
+<p>ബലാനാനരക പാഥം</p>
+<p>പിസപ്പത്തിന്</p>
+<p>സ്ഖപ്രസവത്തിന് പടോലമാവ്യാജി</p>
+<p>ംവാം കാശ്യ ളവാലി</p>
+<p>സൃതികാജചത്തിന്താമററും وصادر مه ديد صه ( enceuse) and a strange an</p>
+<p>മസൂരിക്ക്</p>
+<p>ബാലന്മാക്ടണ്ടാകന്ന പിത്ത ജീവന്ത്വാളി</p>
+<p>ശീതവിത്തത്തിന്</p>
+<p>ജചരാളികാറംക്ക്</p>
+<p>ഉശിരാളി അമതാരജന്ന്വ മി</p>
+<p>ഹര്ത്താഗ്നേത്ര്രളമാ</p>
+<p>വിസ്റ്റോടത്തിന്</p>
+<p>പിലാളിലാലി ചന്ദനപർപ്പടകാളി</p>
+<p>ഉന്മാടത്തിന</p>
+<p>കഷ്യത്തിന്</p>
+<p>എണ്ടാക ശേറ്റാല് പടോലമലാലി ലഭിരാളി</p>
+<p>അപസ്താരത്തിന്</p>
+<p>ത്രുക്കിന്താലു</p>
+<p>പിഷധാനത്രകമണിക ___ (ഇടർച്ച.)</p>
+<p>പിഷയം</p>
+<p>വിഷയം</p>
+<p>0000</p>
+<p>1000</p>
+<p>പ്രതിശ്വായത്തിന്</p>
+<p>നേത്രരോഗത്തിനു</p>
+<p>മള്ഗാമലകംഭി തിഹലാഭധ്യകാരി</p>
+<p>പീനസത്തിന്</p>
+<p>ശോഷത്തിന്</p>
+<p>ചെറുപഞ്ഞ മൂലാളി പേരാ കടതയിത്വാലി amu aa demjoel</p>
+<p>ജ്ചരത്തിന</p>
+<p>മഖരോഗത്തിന്</p>
+<p>പേയാടേടങ്ങറം</p>
+<p>ഭക്തരോധത്തിന് പടോപഗ്രണ്യാദി സപ്തഛമാളി</p>
+<p>പുനന്നവാഭിക്ഷിരചേയാ</p>
+<p>ജിഹ്വാരോഗത്തിന്</p>
+<p>കൃമിക്കും മററും വൃാഘിബചാലി</p>
+<p>അരളകാടിവിലേപി</p>
+<p>രക്താതിസാരത്തിന്</p>
+<p>കണ്ണരോഗത്തിന്</p>
+<p>പയസ്വർദ്ധോടകേത്വാലി കലസ്ഥാലി</p>
+<p>അതിസാരിക്ക്</p>
+<p>തലനോവിന്</p>
+<p>വാതാനലോമനത്തിന് ഉഴന്നകോളാലി</p>
+<p>അഭയാളിപേയാ</p>
+<p>ലണത്തിന്</p>
+<p>ഗ്രഹണിക്കു ക്ഷിതിതാശാലി</p>
+<p>ഒശമലാളിപേയാ</p>
+<p>ണത്തത്നെവാ</p>
+<p>മുത്രകല് ശ്രത്തിന നിശാന്നും ദി</p>
+<p>ഹ്രസ്വപത്തില്ലപ്പോ പടോലശ്മണ്യാദി</p>
+<p>വിപ്പുള്ള ഗളഗണ്ഡഗണ്ഡമാലകാംക്ക്</p>
+<p>ഹരീതക്വാലിപേയാ ഹംസംവള്യാലി</p>
+<p>16, 27</p>
+<p>ശോഫത്തിസ്</p>
+<p>യോനിന്തുലത്തിന്</p>
+<p>ഹനവിഘാളി ഭർഭനിയ്യഹാദി</p>
+<p>ന വിത്തോലാലി</p>
+<p>റ്റിഷിതോസങ്കുറം</p>
+<p>വിസപ്പത്തിനു ജീവന്ത്വാലി</p>
+<p>ക്ഷിരിവ്വക്ഷപ്പേയാ പുക്കംന കചെറുപോളാലി</p>
+<p>കമ്പലമേഹങ്ങാംക്ക്</p>
+<p>ജ്ചരത്തിൽ-ലംഘനക്രമവും</p>
+<p>ഖളിഭപേയാ</p>
+<p>2000</p>
+<p>ക്രമിക്ക് ഒന്നമിരണ്ടുമിത്വാദി</p>
+<p>വിഭാൽവേരഃടി തൽ മൊട്ടാലി</p>
+<p>വാതരോഗത്തിന് ഞാവിത്തോല് ടി രക്തവിത്തത്തിൽ തപ്പണാവ</p>
+<p>ദശദൂപബലാദിപേയാ</p>
+<p>തപ്പണക്രമം</p>
+<p>Burn Burn</p>
+<p>0100</p>
+<p>പിഷയം</p>
+<p>000</p>
+<p>വിഷയം</p>
+<p>കാമിലയും പേയാനർമ്മരോഗങ്ങറം</p>
+<p>കുട്ടതിപ്പല്പാലി ഗർഭിണിശോഹത്തിന് 19</p>
+<p>പരാണകിട്ടാലി 800 gal 8 a - 200</p>
+<p>ശോപത്തിന്</p>
+<p>പിഞ്ഞാളാലി</p>
+<p>ഖളഖണ്ഡം.</p>
+<p>കാമിലയ്ക</p>
+<p>വനതിന്ദിശഖളം</p>
+<p>അരു പ്വാദിക്കക്ഷ്</p>
+<p>ക്രേതപാരന്തികാലി കടകൻകരിന്തക ളീത്വാടി</p>
+<p>പാണ്ഡുവിന്</p>
+<p>ജ്ചരത്തിന്</p>
+<p>കയ്യോ:ന്വാലി മസുവി</p>
+<p>വ്വോകാലി</p>
+<p>രക്തപിത്തത്തിന്</p>
+<p>ശോപത്തിന് ബലാപാമാർഗാരി</p>
+<p>സംര്യം ചാം</p>
+<p>വിസറ്റ്പാടികരംക്ക്</p>
+<p>ശ്ലേഷ്യരോഗത്തിന് മുക്കാൽകാണമിത്വാദി</p>
+<p>രക്തപാരന്തിഖളം</p>
+<p>നാവാര്ന്നന വേഗ്ന</p>
+<p>ക്രമിക്ക് ഭംഗരാജഖളം</p>
+<p>ഇമ്പക്കട മുക്കട്ടി</p>
+<p>കാസശചാസങ്ങാറംക്ക്</p>
+<p>വാതത്തിന് പടോല്ലി</p>
+<p>1904 ( DOD</p>
+<p>മുലരോഗത്തിന്</p>
+<p>കാടിയാവണക്കാലി</p>
+<p>ഗഭ്ണിയുടെ അതിസാരത്തിന് അടക്ഷോയനാലി</p>
+<p>അതിസാരത്തിന്</p>
+<p>ഇത്തിണാലചാലി പരാലവണാലി</p>
+<p>പ്രണത്തിനു ചിഞ്ഞാബിജനി</p>
+<p>രംത്രഫലം</p>
+<p>മുത്തു പ് ക്രത്തിന്</p>
+<p>വിഷത്തിന മത്സ്വാക്ഷ്യാലി</p>
+<p>ചരചീരാലി</p>
+<p>ലമോത്തിന തിർമൈവരിവേരാലി<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">1</a></sup></p>
+<p>വിഷയാനക്രണിക --- (ഇടർച്ച).</p>
+<p>0,001</p>
+<p>'al march</p>
+<p>വിഷയം</p>
+<p>000</p>
+<p>നീചീമാക്ക് പാലി പാഷോററ്യാളി കോജംഭി</p>
+<p>ശാക സാരാദി അഷ്ട - ത്രാതലം</p>
+<p>ക്ഷീരബലാ</p>
+<p>കേതകിമ്ലാളി അഷ്പത്രതെലം ດດ່ ຍາອອກຄາ</p>
+<p>ദേവദാവി ഭ ഗാമല കാളി</p>
+<p>ന ലാം കാരണ്ഡമുലാമി നീച്ചാളി</p>
+<p>ബാറാതള്പ്പാടം lasacen ( lo cu</p>
+<p>പഞ്ചാക്തതതതലം</p>
+<p>സ്നുഷ്സാരസാഭി 1800 000 ചന്ദനോഭിച്ചാലി</p>
+<p>സ്നൂഹൃഷ്ണെ മാദി തംഗദ്രമാദി</p>
+<p>ചിഞ്ചാളി ബലാധാത്ര്വാലി</p>
+<p>പഞ്ഞാ ാക്ത്തെതലം മഞ്ജിഷ്ട്രി</p>
+<p>ചിഞ്ചാമാമം തേപാം ക്വനേത്വി 39</p>
+<p>പ്രസാരണിത്തെലം 00000000000</p>
+<p>പ്രസാരണിതൈലം ലാക്ഷാലി</p>
+<p>കാർപ്പാസം സ്ഥ്വാമി അശ്വനസാലി</p>
+<p>പരിണതഭകയ്യാളി ലാക്ഷാളി</p>
+<p>ചിക ചരസാദി ന്തിരുന്നാല്യാന നിശോശീരാദി</p>
+<p>മാകക്വാഥാലി</p>
+<p>കാർപ്പാസാസവുടി പ്രണ്ണോവി 20 ട്രനം</p>
+<p>ബലാദിതെതലം a comosi</p>
+<p>ദശമൂലബലാളി കടചത്വനാലി</p>
+<p>പിപ്പ ചീമുലാലി വാതാരനാ).<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">2</a></sup></p>
+<p>വിഷയം</p>
+<p>0,00</p>
+<p>200</p>
+<p>പിഷയം</p>
+<p>പതിപിഷാലി ത്രിമിശ്രക്കതെലം</p>
+<p>സരതതസഷപാളി 8കതക്വാലി</p>
+<p>വരണാക്കാലി ad mainunancel പ ഇശ്ലീത തെലാ</p>
+<p>രംഭാക്കപത്രാലി mathbf{46}</p>
+<p>ശതാവയാലി പന്ദനാളിരെ നലം</p>
+<p>ഭൂമികളംബാളി ഹീബോദിതെതലം ഏരണ്ഡ പ്ലാദിതതമം</p>
+<p>ത്രികട്ടതെതാലം</p>
+<p>നാസാശോഷയ്നൗതെലം മാമളംഗാലി</p>
+<p>രിഗ്ര സിംഹ്വാമി കമുള്ള പാൽവള്ളിയാറ്റി</p>
+<p>ຫຼອ ທີ່ ພາດແນງ വസ.പ്രയോഗം സഖസൂതികള്ള തൈലങ്ങാ</p>
+<p>സരസാലി വാട്ട്വാലകാളി</p>
+<p>ഹിംഗ്വാളികട്ടതൈലം കടകാചാബാദി</p>
+<p>ചവികാളിതെതലം ഉപോടകാലി</p>
+<p>ഗഞ്ജ നസ്വരസാളി ശിശാകളംട ലേബസ്ത്രാ</p>
+<p>അജ്ഝടാമി</p>
+<p>ശണ്ഡിരാലി</p>
+<p>മററം തെലങ്ങാം പസാരണിതെയം</p>
+<p>ശാപംഖശിഫാദി ത്രിഫലാമി</p>
+<p>ശരപംഖശിഫാടി മഞ്ജിഷ്ഠാദി</p>
+<p>കലതിരത്തെലം അ സന പിച്ചാലി</p>
+<p>െ മൗണ്ഡ്വാലിതാതലം മളചീബലാദി</p>
+<p>ചിത്രകാളിതെതലം അസനാമുതം</p>
+<p>നിന്റുണ്ഡാലി അസനസാരാലി</p>
+<p>മധു കകേരത്തെലം പരിംബലാലി</p>
+<p>വിളംഗാലി ബചാഹരാദി</p>
+<p>പ്പലില്ല മാഷമൽഗാലി</p>
+<p>കിച കഫലാലി താളികാരതെലം</p>
+<p>അരകോലബിജന്ദി നാഗരാമിതെ പം</p>
+<p>കടുതയതെതലം തിഹാന സനാസാരാജി</p>
+<p>ത്രിഫലാത്ര്യൂഷണമകരമം ധുത്തു കേടെത്തലം</p>
+<p>« യൂ v ബിജതൈ പം അരിമേദതപശാദി</p>
+<p>പുരാണതിന്ത്രിണ്യഭി ഖദിരാഭിരെയലം</p>
+<p>നിംബേക്ഷ.്യാകുവാലി മഞ്ഞിഷ്യാമധുകാലി (അണ്ഞതെയം)</p>
+<p>മഹാവ്യ ഷാമിരതെലം</p>
+<p>ചന്ദനാഗുവാലി (ഞണാതെതലം)</p>
+<p>ഉള്ക്കിന ധാര</p>
+<p>100 01800 800 000 000 000 000 000 000 00</p>
+<p>ഴ തഥാളി അബോണ</p>
+<p>കളീരശ്രംഗ്വാമിതേഷം</p>
+<p>ദശ്ദധവ്രണഹരതതെലം</p>
+<p>അജാക്ഷിമാമി</p>
+<p>ദശ്ദ്ധവ്രണഹരംതെലം</p>
+<p>ശിഗ്ര്വാളിതെത്രലം</p>
+<p>കോരണ്ഡപർണാലി</p>
+<p>എരണ്ഡമ ചാദി</p>
+<p>പ്രേകാളിന്നെലം</p>
+<p>ക്ഷാരത്തെലാം</p>
+<p>വചാടിരെതലം</p>
+<p>വിഷയം</p>
+<p>0000</p>
+<p>000</p>
+<p>പിഷയം</p>
+<p>വിസപ്പത്തിന് വ്വോഷാദിതൈലം ലദിരാഗ്നിദശ്ചാദിതെലം</p>
+<p>ശതവെനതമുതം ബ്രഹ്മിപലാശാളി</p>
+<p>പിടകാശോഫത്തിന് കരണ്ണുതതെലം</p>
+<p>മണാളാലി ലാംഗലിതൈലം</p>
+<p>പിടകയ്യം ഭദഗ്രീദാപ്പാദി</p>
+<p>അമുതാറ്റി കരാഭാമിതെതലം</p>
+<p>നന്ത്വാർവട്ടാലി ഈഴച്ചേമ്പാലി</p>
+<p>തിലസരിഷപാദി കങ്കുമോശീരാലി</p>
+<p>കെ 🖌 - ട്രാവാദി കങ്കമചാരനാലി</p>
+<p>കരുവിനൻറ കണ്ണവിഴാൻ നഖ ഭരാഗംല നത്തെലം ഗ്രഹ്വരോഗം പ്രത്യെ പം</p>
+<p>പന്ദ്രം തെലിയാലിയാലി ഗ്ര നിരോഗം പ്രം പം</p>
+<p>പത്ഥ്യാഭി ഗ്രഹ്വരോഗംബ് നരെതലം</p>
+<p>മലക്കുരുവിന് ഗ്രഹ്വ രോഗം പ് നതെലം</p>
+<p>ഉപോടകംടി ഗ്ര പ്രതോഗാഷ് നതതെലം</p>
+<p>കരാക്കാക മോന വ്വാപത്തിനു തൈകങ്ങറാം</p>
+<p>ഗോഗജാശ പാജകേലാനാമിനു ദി സ്നേഹധാരാഗുണങ്ങറാം</p>
+<p>പൊട്ടിയ കുരുക്കാറംക്ക്</p>
+<p>വരാളി പറകുഴമ്പും</p>
+<p>ചെമ്പ്രാവള്ളിയ: ഒിറംകഴസ്</p>
+<p>കൃന്വുഖണ്ഡം.</p>
+<p>വ്വദ്ധിക്ക്</p>
+<p>തേങ്ങാപ്പാലിചിത്വം കി അംഗശോഷത്തിനും മറും</p>
+<p>ചേക്കരുപിഷത്തിന് ലാക്ഷാളികഴസ്പ്</p>
+<p>ക്ഷിരേണ തിലാളിത്വാദി ചെറിയലാക്ഷാളി കഴമ്പ്</p>
+<p>പിത്തപിസർപ്പത്തിന്</p>
+<p>മലംനാവിന്</p>
+<p>ന്വസോധാമി ലാക്ഷാലി</p>
+<p>ഗ്രന്ഥിവിസർപ്പത്തിന് കഴനു് പച്ചക്കഴനു് മുതലായ</p>
+<p>തിന്റെ സാമാന്വഗണം</p>
+<p>ഭന്ത്യാമി</p>
+<p>പിത്തവിസർപ്പത്തിന</p>
+<p>ഇക്കിളിന് തിഫലാദി</p>
+<p>ന്ദരാനന്ദാല്</p>
+<p>ഗ്ലേഷ്യവിസർപ്പത്തിന്</p>
+<p>അശ്നസ്റ്റിന് കള്ളിച്ചോരാലി</p>
+<p>തിഫലാലി</p>
+<p>അധോഗരക്തസ്ര തിക്ക്</p>
+<p>കർഭ്രമവിസർപ്പത്തിന് gourel</p>
+<p>ഉറ്റംബരാടി</p>
+<p>കല്ലടപ്പിന് (അശൂരിക്ക്)</p>
+<p>പിസർപ്പവികാരത്തിന് കഴമ്പുകറം</p>
+<p>തമേരാമി</p>
+<p>400</p>
+<p>വിഷയം</p>
+<p>400</p>
+<p>പിഷയം</p>
+<p>വിസപ്പ്ത്തിന് വ്വോഷാദിതൈലം ല്ലിരാഗ്നിദശ്ധാളിതെലം</p>
+<p>ശതധൌതഘുതം ബ്രഹ്മീപലാശാലി</p>
+<p>പിടകാശോഫത്തിന് കരണ്ണുത്തെലം</p>
+<p>മണാളാലി ലാംഗലീരെതലം</p>
+<p>പിടകയ്യു ടേത്രിഭാപാദി കരാഭാദിതെയം</p>
+<p>അമുതമി</p>
+<p>നന്ത്രാർവട്ടാടി ഈഴച്ചേമ്പാലി കങ്കുമോശീരാലി</p>
+<p>തിലസരിഷപാദി</p>
+<p>കെ 🖌 - 🔓 പോലി കങ്കമചന്ദനാളി</p>
+<p>കുരുവിനെ കണ്ണവീഗാൻ നഖ മോഗാഘ നത്തെലം ഗ്രഹ്വരോഗഫ് നുറൈവം</p>
+<p>പരുംതൊലിയാളി ന് പിഗോസം പയം പം</p>
+<p>പത്ഥ്വാമി ഗ്രഹ്വരോഗഘ് നരെതലം</p>
+<p>മലക്കുരുവിന് ഗ്രഹ്വരോഗഫ്നതെലം</p>
+<p>ഉപോടകംഭി ഗു പ്പ സോഗംബ് നതെതലം</p>
+<p>കുരുക്കാംക്ക് മോന വ്യാഹത്തിനു തൈകങ്ങറാം</p>
+<p>ഗോഗജാശപാജകേഷാനാമിച്ചും ലി സ്നേഹധാരാഗുണങ്ങറാം</p>
+<p>പൊട്ടിയ കുരുക്കഠംക്ക്</p>
+<p>വരാളി വറക്ഷഴമ്പും</p>
+<p>ചെമ്പ്രാവള്ളിയ:ദിവറകഴമ്പ്</p>
+<p>കൃമ്പൂഖണ്ഡം.</p>
+<p>വ്വദ്ധിക്ക്</p>
+<p>തേങ്ങാപ്പാചിചിയ്യം ദി അംഗശോഷത്തിനും 20 രം</p>
+<p>ചേക്കുരുപിഷത്തിന് ലാക്ഷാദികഴസ്</p>
+<p>ക്ഷീരേണ തിലാളിത്വാദി ചെറിയലാക്ഷാളി കുഴസു്</p>
+<p>പിത്തവിസർപ്പത്തിന്</p>
+<p>മലംനാവിന്</p>
+<p>ന്താനാല്വ ലാക്ഷാലി</p>
+<p>ഗ്രന്ഥിവിസർപ്പത്തിനു് കഴമ്പു് പച്ചക്കഴമ്പു്</p>
+<p>മുതലായ</p>
+<p>തിന്റെ സാമാന്വഗണം</p>
+<p>ഒന്ത്രാമി</p>
+<p>ഇക്കിളിന്</p>
+<p>പിത്തപിസർപ്പത്തിനു തിഫലാദി</p>
+<p>ന്റതോധപാലി</p>
+<p>ശ്ലേഷ്ടവിസർപ്പത്തിന്</p>
+<p>അശ്സ്റ്റിന് കള്ളിച്ചോറാലി</p>
+<p>ത്രിഫലാളി</p>
+<p>കർഭ്രമവിസർപ്പത്തിന്</p>
+<p>അധോഗരക്തസ്രൂതിക്ക് Barel</p>
+<p>ഉറ്റംബരാങി</p>
+<p>കല്ലടപ്പിന് (അശൂരിക്ക്)</p>
+<p>വിസർപ്പവികാരത്തിന് കഴമ്പുകറം</p>
+<p>തമേരാമി</p>
+<p>വിഷയാനന്ത്രമണിക—( ഇടർച്ച),</p>
+<p>0,00</p>
+<p>വിഷയം</p>
+<p>2200 alano</p>
+<p>കൃമിക്ക് കവാലകുഷ്യത്തിന്</p>
+<p>പഠണൽവേരാലി ഭാസ്തരകാണ്ഡക്ഷാരാലി</p>
+<p>സിദ്ധ് മത്തിന്</p>
+<p>കിടിപത്തിന</p>
+<p>ജംബിരാജി സ്നക്ക്ഷിരാലി</p>
+<p>ചിരങ്ങിന്</p>
+<p>വിപാഭികയ്യം</p>
+<p>ശേള്യാകാളി തിഹമാലി</p>
+<p>കാന്നയിലാളി സ്നഹാദി</p>
+<p>കണ്ഡുവിന്</p>
+<p>സിദ്ധ് മത്തിന്</p>
+<p>ഏളകജാലി മരിചാടി</p>
+<p>തപിട്ടകഴസ് ടസ്സ് പേനം</p>
+<p>കഷ്ടം പ്രം സ്</p>
+<p>കമ്പത്തിന്</p>
+<p>ഷണ്സാദികാറാക്ക് கைறைப்கி</p>
+<p>രാരിനോ പരിതാരം வு அறு வி</p>
+<p>ഒദ്ര മണ്ഡലാമികമംക്ക്</p>
+<p>വിചച്ച് കയ്ക</p>
+<p>ദിനേശവല്യാദി സ് അക്കാണ്ഡ മി</p>
+<p>പുഴക്കടിക്ക്</p>
+<p>പാമാദിക്കക്ക്</p>
+<p>ഗസ്വകകുഴമ്പ് Cate and and age കട്ടികാരക്കുള്ള പുഴക്കടിക്ക്</p>
+<p>അരിമ്പാറയ്ക് കള്ളിപ്പാലരസെപിഷ്ടാ ഇത്വാദി</p>
+<p>കള്ളിപ്പാഷി</p>
+<p>ചിരങ്ങിന്</p>
+<p>ദര്ര വിന് വിളയും മളം ാദി</p>
+<p>നാളികേരജലേത്യാദി</p>
+<p>കഷ്യത്തിന്</p>
+<p>കിണഹരപ്രലേപങ്ങാം തൈരിഷപാഗാളി</p>
+<p>ഗജാസ്ഥ്യാങി</p>
+<p>പാമയ്യം</p>
+<p>തിത്തിപ് കാന്നപ്പതാലി</p>
+<p>മസകാലി</p>
+<p>ഗജചാമത്തിന്</p>
+<p>പാണ്ടിന് കേരിപ്പാലാളി</p>
+<p>പ്രോക്കിക്കും വു</p>
+<p>കാൽവിള്ളന്നതിന്</p>
+<p>ലണകൃമിക്ക് കഴന്നുകരം</p>
+<p>തേരകണ്ണക്കഴസ്പ്</p>
+<p>കഴിനഖത്തിന്</p>
+<p>വാതത്തിന് പേരാലിൻതൊലിയ: ദി</p>
+<p>വാതപ്രമാഥിയാളി</p>
+<p>പദസരിക്ക്</p>
+<p>ന്ദ്ര തേ്ഷകൽ ന്ന വഹ്ഷന്ദാലി</p>
+<p>(Bor O (Boo E o the</p>
+<p>വിശ്വാക്കുലാനാമി.ഇറലി ഇത്രപ്പംവണ്ണങി വപ്പോളിയുന്നു</p>
+<p>പിഷയം</p>
+<p>0,00</p>
+<p>000 പിഷയം</p>
+<p>ഗ്രഹാവേശത്തിന് അപബാഹകത്തിന്</p>
+<p>നോഗങ്ങേന്ദ്രവിഷാണം ഗ്രലഗ്നമു കാപ്പ്രസബീജ-ലി</p>
+<p>13/20</p>
+<p>സപ്തവാതത്തിന്</p>
+<p>ഭിത്വാലി</p>
+<p>ശിഗ്തക്കളുടെ ഇക്കിളിന് നിംബത്വനാരി</p>
+<p>STOR COLLONG CE</p>
+<p>അർദ്ദിതത്തിന്</p>
+<p>കുഴന്ന</p>
+<p>ഉന്മാടത്തിന ഏരണ്ഡതൈലാലി</p>
+<p>ക. t ഞ്ഞുഞ്ഞുനം</p>
+<p>ഗാത്ര സ്തം ഭത്തിന്</p>
+<p>കൺനോവു് പോളവിക്കം ക്രേസ്ലാലി</p>
+<p>മുതലായവകയ്യൂം ഷണ്വി ജാനശോഫാദികാംക്ക്</p>
+<p>മുറോളി പുറമ്പടക.00</p>
+<p>കാതുവള്ളി തടിക്കാൻ ധത്തരലവണമേപം</p>
+<p>വാതരകതത്തിന്</p>
+<p>0.580B</p>
+<p>സ്തനവർദ്ധനത്തിന് മഗനാഭിപ്രാലപം mainlacel ലഹവുമാലി</p>
+<p>കണ്ണവർദ്ധനത്തിന് က္လွန္မွာော်းမျ</p>
+<p>അശപഗസാപി ലാജാലി ബരാതമന്പാല്</p>
+<p>ഭമികഭംബ ലി ഉമ്മത്തിൽകയോംി</p>
+<p>മൂക്കിലെ ദശയ്യം ധുത്തുരഹചബീജാദി</p>
+<p>വയന്റു തേററാമ്പരലാളി വെണ്ണക്കഴന്യ്</p>
+<p>ഗളഗണ്ഡത്തിന്ത് പങ്കളുകന്ദാളി പഞ്ചാസ്നഹേത്വാളി</p>
+<p>ലശ്രനാളി</p>
+<p>ദന്തരോഗത്തിന് ആരനാളാലി പിണ്ഡതൈലം</p>
+<p>അരിമേളത്വനാടി ഗർഭിണ ക്ഷ തലനോവിന്</p>
+<p>തലനോവിന്</p>
+<p>ചന്ദനം മവണ്ണയുമിത്വാടി മത്തങ്ങാലി</p>
+<p>സുഖപ്രസവത്തിന്</p>
+<p>മുടി കുറുക്കുവാൻ ഇലപിൻതോലിയാളി</p>
+<p>നീല്പാലി കുഴനും</p>
+<p>സദ്വംദ ലസൂതിക്ക്</p>
+<p>കുട്ടികഠംക്ക് തലയിൽ ചിര വിശച്ചാപ്പലേപം</p>
+<p>ങ്ങിനാ</p>
+<p>ഗർഭശല്യത്തിനു്</p>
+<p>രെമലാഞ്ചിയാളി ബാംനല്പാലി</p>
+<p>പേർപോകാൻ</p>
+<p>സുഖപ്രസവത്തിന്</p>
+<p>തൈലം മന്യൂട്ടിലായുക്തമിത്വാമി സിലായാഗത്താ</p>
+<p>മുടിവളരുവാൻ</p>
+<p>മാവുപിറക്കുവാൻ</p>
+<p>മാംസ്വാമി സിരദ്ധൗഷധങ്ങറാം</p>
+<p>200</p>
+<p>പിഷയം</p>
+<p>ഗോഘുതാലി 87</p>
+<p>നരമാരവാൻ</p>
+<p>സെന്ധവധുത്തുരദ്ചപം A PON</p>
+<p>അർബുടഹരപ്രയോഗങ്ങറം</p>
+<p>തലവേദനയ്യ</p>
+<p>ചിത്രകാലി ചന്ദനാലി</p>
+<p>ഉ വാന്തപഞ്ചാം ഗ്രലാമി</p>
+<p>ശോഹനിവാപണം</p>
+<p>ശ്രീപഭത്താന് m .m.m.e)</p>
+<p>ധത്തരാലി</p>
+<p>വ്രണത്തിന്</p>
+<p>സർഷപവിജയാളി പടോഖാലി</p>
+<p>എരിക്കിൻ ചേരാലി യവാളി</p>
+<p>അവചിക്ക് BO CHENCE</p>
+<p>വചാലി</p>
+<p>ഒഷ്യമണത്തിന്</p>
+<p>ഗോഖരാശ്വഖരമഷി മഹാവ്വ ക്കാലി</p>
+<p>നാളീലണത്തിന് രിഹലാദി രക്തം നിവത്തവാനുള്ള പ്ര</p>
+<p>ഘോണ്ടാഫലത്വന് ദിവത്തി</p>
+<p>പിഭിതകാലിവത്തി</p>
+<p>യോഗങ്ങൾം</p>
+<p>ഗ്രസ്ഥാലിക്കക്ഷ് സഭച്ചാവുണത്തിനു വച്ചകെട്ടവാൻ 85</p>
+<p>ഹരീതക്യാളി സഃസപ്പാഞ്ജനലോദ് ധ്രകമിത്വാദി</p>
+<p>മേദോഗ്രന്ഥിക്ക് താല സ്വപേശീമിത്വാലി</p>
+<p>തീപ്പൊള്ള ലിന്</p>
+<p>സുരണാലി</p>
+<p>പാതഗ്രന്ഥിക്ക് ഉടൻ ചെയ്യേണ്ടത്</p>
+<p>കണ്ടാലി</p>
+<p>ഭംഗത്ത ന്</p>
+<p>നാളീവ്രണത്തിന് OUN #0 81 - 06 - 00</p>
+<p>ത്രത്താനാല</p>
+<p>താംബുഖാമി</p>
+<p>ചമ്മകീലത്തിന് പുനർഭ്രവടപത്രാണീത്വാലി ang ada ao gool</p>
+<p>അജാപതീഷാങ മ.ഞ്ഞാ 20 202 പ്രാലി</p>
+<p>അവചിക്ക്</p>
+<p>പ്രണവത്തി</p>
+<p>കടചിഡാലി (Bow was</p>
+<p>ക്കാരവിധിം</p>
+<p>നാളീവ്രണത്തിന്</p>
+<p>ച്ചണങ്ങിന് ഇവുളാലി</p>
+<p>പാഷാണാലി</p>
+<p>ഭഗനുരത്തിന്</p>
+<p>കാൽ വിള്ളന്നതിന് ഹരിദ്ദ് ദി</p>
+<p>സിലൌഷധങ്ങറം</p>
+<p>ഗ്രന്ഥിക്ക്</p>
+<p>പാടകണ്ടകത്തിന് കെഡയ്യുലാലി</p>
+<p>രവി ഒന് ലാപുരണം പുന്ന പാലി</p>
+<p>വാതകഫകോവാളിക0ംക്ക് രംഖച്ചണ്ണാടി</p>
+<p>ARause)</p>
+<p>സ്പഗാലവിഷത്തിന് കരിമങ്ങ മതലായതിന് പുത്ത പേരാചിചയാലി</p>
+<p>കാരവല്പാനുചിച്ചാരി</p>
+<p>മകരവിഷത്തിന് രക്തചന്ദനാലി ജീരകാടി</p>
+<p>Bowerord ഉല്പലാലി</p>
+<p>ഗോധാവിഷത്തിന് arol</p>
+<p>കടത്രയാലി ഗോമയസ്വരസാലി</p>
+<p>മാജ്ജാരവിഷത്തിന്</p>
+<p>കനഖത്തിന</p>
+<p>ഭംഗരാജസ്വേത്രംഭി പേരാൺ സ്നോതാല്യാലി</p>
+<p>മാനമോവിഷത്തിന്</p>
+<p>ഉപദംശത്തിന്</p>
+<p>വചാലി മത്ഥാലി</p>
+<p>അംഭ്യംഗത്തിന്റെ ഗണം ക്രാവാണിയൻ പോവാൻ</p>
+<p>പന്ദനാനുള്ളപനഗണം @ mm g 06]</p>
+<p>യോനിരോഗത്തിന്</p>
+<p>ഘതഖണ്ഡം. താഹമാലിചത്തി യോനിമാർട്ടവകരപ്രയോഗം ,,</p>
+<p>കല്യണക ഘുതം യോനിടൌഗ്ഗസ്വനാശകരം „</p>
+<p>മഹാകല്പാണകഘുതം</p>
+<p>വശ്വലയോഗങ്ങൾം</p>
+<p>ധാന്ത്രാളിഘതം</p>
+<p>വാരാഹ്വാടിഷ്യതം</p>
+<p>വിഷത്തിന്</p>
+<p>മൂണാളസ്വരസഘുതം മത്തങ്ങയാലി</p>
+<p>ശശവംശ ഖ ഘതം തേരംവിഷത്തിന്</p>
+<p>കൊട്യാവണക്കാലി 180100 log</p>
+<p>ശ്വാസ എഎത്രം</p>
+<p>ഭജങ്ഗാദികളുടെ വിഷ</p>
+<p>വൃഷഘതം</p>
+<p>ത്തിന്</p>
+<p>തൃഷ്ണാഹരഘതം</p>
+<p>രാജയക്ഷുഹരം ഘാം അക്സ്വെ ഒഗ്ലോന ഇത്വാടി</p>
+<p>അ ശാനസ: എതം</p>
+<p>ലൂതാവിഷത്തിന്</p>
+<p>ചിരിവിചാംിഘുതം ലോള്ധ്രാളി</p>
+<p>മഹ ൽ പഞ്ചാശാപാ എതം</p>
+<p>എലിവിഷത്തിന്</p>
+<p>ഞ മാനന്നം ലിഘതം</p>
+<p>100</p>
+<p>ബന്ധൂ കഘതം അധാരവുമാലി</p>
+<p>ംഗുലനവനീരം</p>
+<p>ഗോദംശവിഷത്തിന്</p>
+<p>ബഖ ദിഘതം</p>
+<p>101 തിചാലി</p>
+<p>ഭംഗരാജഘതം</p>
+<p>മണ്ഡുകവിഷത്തിന്</p>
+<p>യഷ്ട്രീ ഡേക: ഒിഘതം</p>
+<p>ക്രക്കാറിഘതം മരിചാളി</p>
+<p>മത്സ്വവിഷത്തിന്</p>
+<p>ബ്രഹ്മിഘതം</p>
+<p>വൈ പ്രാസ് നാരം പ്രതം മരിചം ലവണമിത്വാമി</p>
+<p>പഞ്ചഗവ്വഘതം</p>
+<p>111</p>
+<p>102 ക്ഷാരഘതം ഭാവിത്വനാളിഘതം</p>
+<p>ബ്ബഹ്മിഘുതം കടക ചാറലിഘുതം</p>
+<p>(ഞശ്വാനം) പഞ്ഞാവം പ്രാലഭാമിഎതം</p>
+<p>സാരസ്വതം ബല പാമ.ർഗ്ഗാളിഘുതം</p>
+<p>പടോമാളിഘതം</p>
+<p>ജീവന്ത്വാറിഘുതം ന്ന് പാളിഘുനം ഹീബോദിഎതം</p>
+<p>സ്ഭാമധുകുമ്പതം</p>
+<p>113 8 a ( ) a ) a ) a</p>
+<p>ചന്ദനാഭിഘതാ</p>
+<p>103 തെത്രകണ്ടക ദിഘതം</p>
+<p>ഘനനാഭശിഫാടിഘതം</p>
+<p>തടാക ശക്ത്വാദിഘതം പസ്സ് ്വാമയാന്തകഘുതം എകന യകഘുതം</p>
+<p>ഷഡ്വാനുഘതം</p>
+<p>104</p>
+<p>പരിജീവന്ത്വാദിയമകം ധ നചന്തരഘതം ശതധെനത്രിഘതയോനങ്ങറാം</p>
+<p>മായുരാഘതം</p>
+<p>105</p>
+<p>മഹാമായൂരഘതം സു കമാരഘതം</p>
+<p>114 ശ്രുലാരികം എതം</p>
+<p>ജാത്വാഭിഘതം ല _മന⁻ദിചിത്രാതെലം</p>
+<p>ഗ്രണീഘതം</p>
+<p>106 ഗന്ധവ്തതതം 20</p>
+<p>പ്രസിയോയായം കിയം സ്നാക്ക്ക്റ്റെല്ലാം</p>
+<p>ഗ്രള ഹീനൈയ്യകാദിഘതം (ഭംത്രാവായ്യാലി)</p>
+<p>ഫംസപ്പിസ്സ് പനന്നവഘുതം</p>
+<p>ശതാവയ്യാദിഘതാ</p>
+<p>BR COCIO</p>
+<p>107 ആർദ്ദ കന്മാരാവുതം</p>
+<p>മത്തങ്ങാനരനീണ്ടിയാലി താംനമാന്താം</p>
+<p>പാരാ 1 താളിഘുതം ഗോപാത്മജാളിഘതം</p>
+<p>പഞ്ചാശിരിഷഘതം ക്ഷിരിവ്വക്ഷ ദിഘതം</p>
+<p>പഞ്ചാരവിന്ദഘതം ളപ്ാരസാളിഘതം</p>
+<p>ശതാവരിഘതം ട്റവാരസ ഭിഘതം</p>
+<p>രതിമല്ലഘുതം തിക്തകഘുതം</p>
+<p>നേഷ് 108 എതം</p>
+<p>108 മഹാതിക്ത 6 എത ഇൽ ഇലതിക്തക എതം തിക്തകത്രയസംസ്കാരഭേദം</p>
+<p>109 പാരന്തിഘതം</p>
+<p>ചുണ്ണമാണ്ഡം. ഇന്ദുകാന്തഘതം കാരസ്കരഘാര</p>
+<p>നിത്തപജതിത ആമ്രാ - കാല്പാം</p>
+<p>ഗനധുമാളിച്ചണ്ണം</p>
+<p>110 ബ്രഹ്ത്രിഘുതം</p>
+<p>വിസപ്പാദികുഠംക്ക് വ്വോഷാദിഘതം</p>
+<p>തൽ സത്രംത സാരസ്വതഘതം</p>
+<p>പ്രദരാസ്ഥിസ്രാവങ്ങാംക്ക് കൃതാണ്ഡപ്പാരം</p>
+<p>118 ഹിം മാടിപ്പതം</p>
+<p>ഹരിന്നരുഹാദി ബ്രഹ്മിഘ്വാം</p>
+<p>അസ്വശത്തിന്</p>
+<p>സരസിജമകരന്ദാദി</p>
+<p>പിഷായം</p>
+<p>0,00 രെഗരികാളി</p>
+<p>118</p>
+<p>ാരർളിക്ക്</p>
+<p>സാമരോഗത്തിന്</p>
+<p>122</p>
+<p>കല്വാണചൂണ്ണം ശതാവരീപയോഗം</p>
+<p>കാപ്പാസാസ്പാലി</p>
+<p>രക്തസ്രാവത്തിന്</p>
+<p>കാസത്തിന് മാഷാമിച്ചണ്ണം</p>
+<p>(Bo ans og) ശംഖാലി</p>
+<p>ക്ഷയത്തിന്</p>
+<p>രക്തപിത്തത്തിന്</p>
+<p>ຍວສວຍງ സഞ്ഞനിയ്യാസചുണ്ണം</p>
+<p>ശബ്ദംനന്നാവാൻ</p>
+<p>123</p>
+<p>അസ്ഥിസ്രാവത്തിന്</p>
+<p>119</p>
+<p>ദ്രംസാവാത്ത പിരുപാലി</p>
+<p>എൽപീഡമുതലായ രോഗ പഷ്ട്രാനുഗചുണ്ണം</p>
+<p>ങ്ങറാക്ക്</p>
+<p>രക്തപിത്തത്തിന്</p>
+<p>മരിചാലി ഖദിരാലി</p>
+<p>ശ്വാസഹൃദ്രോഗങ്ങാംക്ക്</p>
+<p>അസ്ഥിസ്രാവത്തിന്</p>
+<p>ശ്രണ്ണിസൌവർ ച്ചലാകി സഹസ്രവധ്യാദി</p>
+<p>അ്രസ് പാണ്ഡുമതലായ</p>
+<p>ക്ഷയകാസത്തിന്</p>
+<p>200 കർപ്പരാടി</p>
+<p>ലോഹമലാളി</p>
+<p>കാസാഭിക്കാക്ക</p>
+<p>120</p>
+<p>അഗ്നിഭീപ്പിക്ക് ഏലാത്പനാലി</p>
+<p>സാജമോജാലി യവാന്ത്വടി</p>
+<p>അഗ്നിഭീപനത്തിന്</p>
+<p>124 ഭീപ്പകാളി ദേവമാവാലി</p>
+<p>ശ്രംഗിവേര: ഭി</p>
+<p>അശ്സസ്റ്റിന്</p>
+<p>121 ജ.പത്വാമി woulder</p>
+<p>സുരണചുണ്ടാലി താലീസം ത്രാമി</p>
+<p>ഗ്രഹണിഭോഷത്തിന്<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">3</a></sup></p>
+<p>പിഷയം</p>
+<p>000</p>
+<p>പിഷയം</p>
+<p>000</p>
+<p>നെല്ലിക്കാലി</p>
+<p>130</p>
+<p>വാതഗ്നന്മത്തിന്</p>
+<p>125</p>
+<p>പരാണകിട്ടാലി ഹിംഗിൽകം</p>
+<p>പാണ്ഡുവിന്</p>
+<p>ത്തത്രത്രലത്തിന്</p>
+<p>കെട്ടവേചിയാലി തത്രശ്രലാലി</p>
+<p>നിത്തഫത്തിന്</p>
+<p>വ്വദ്ധിക്ക്</p>
+<p>I31</p>
+<p>അജാജ്യാലി ശോച്ഛാണമിത്വാദി</p>
+<p>പുനന്നവാലി</p>
+<p>നാഭിശൂലത്തിന്</p>
+<p>ശ്രംഗിവേരാളി കടതിലാളി</p>
+<p>നംഗരാലി</p>
+<p>വാതവൃദ്രോഗാഭികാക്ക്</p>
+<p>കണ്ടാലി ഗളഗ്രണി</p>
+<p>മസൂരിക്ക്</p>
+<p>ഗന്മത്തിന്</p>
+<p>126</p>
+<p>(Bacuso ocrocos) സിന്ധ്യത്ഥാളി</p>
+<p>കഷ്യത്തിന്</p>
+<p>132 ഹിംഗ്രാമി</p>
+<p>ര.ജ്യമത്പശാലി and arright ചണ്ണരാജൻ</p>
+<p>അപരാജിതച്ചർണ്ണം ഏരണ്ഡബിജാദി</p>
+<p>ഹഠചൂർണം അജമോജാടി</p>
+<p>ഗന്ധകച്ചർണ്ണം ഹിംഗ്രവചാദി</p>
+<p>127</p>
+<p>ആരഗ്വധവന്ദാകചൂർണ്ണം Mana (கி. கி. கி.</p>
+<p>133</p>
+<p>ശശാംകരേഖാലി ഹിംഗത്വധാരി</p>
+<p>ശശിഖണ്ഡബിജചൂർണ്ണം കിട്ടാമിച്ചർണ്ണം</p>
+<p>128</p>
+<p>കൃമിക്ക് കമാരിസ്റ്റോ</p>
+<p>പിപ്പല്പാലി ഗഹധുമാദി</p>
+<p>കോഷ്ഠവാതത്തിന് இபத்துவி പിത്തരോഗാദികാക്ക</p>
+<p>യവാന്ത്വാങി</p>
+<p>129 അവിപത്തി</p>
+<p>അപതന്ത്രകാദികാക്ക്</p>
+<p>തോഫോടര അറംക്ക</p>
+<p>ഡാഡിമാമി</p>
+<p>പാതശോണിതത്തിന് ഭരതാനമോനായരാലി പിത്താളർള്യാളികഠംക്ക്</p>
+<p>ന്റെ പുകല്പം ചുകംജീംകലി</p>
+<p>സ്ഥൌല്വത്തിന്</p>
+<p>134</p>
+<p>ദീപനത്തിന്രം മററും</p>
+<p>പിളംഗാളി മാണിമന്ഥാലി</p>
+<p>കാശ്വത്തിന്</p>
+<p>പിത്തപാണ്ഡുവിന്</p>
+<p>ം ക്രസ്ഥാന വാം പ്രം നെല്ലിക്ക ചന്ദനാഭി</p>
+<p>സുഖസൂതിക്ക് കച്ചോണ്വാലി</p>
+<p>പേയംലി</p>
+<p>കാമിലയ്ക്</p>
+<p>ഗഭംഉണ്ടാവാതെയിരിപ്പാൻ</p>
+<p>130 വരോഹാദി</p>
+<p>ഇല്ലക്കരിയാമി ഗഭിണിഹിദ്ധ്മയ്യം</p>
+<p>134</p>
+<p>ശ്ചാസകാസങ്ങാംക്ക</p>
+<p>137 പേരാൽവേരാലി</p>
+<p>ഹരീതക്വാമി ഗഭിണീശപാസകാസങ്ങാംക്കി</p>
+<p>Dan Charles ഹരീതക്വാി</p>
+<p>വട്യംഗാരി</p>
+<p>ഗഭിണീഛദ്ദിക്ക്</p>
+<p>ക്ഷയത്തിന് കുസ്ലംബു അക്രഖ് ക്കം</p>
+<p>ഭവാനസാവടി ഗ്ഭിണീവാന്നിമാന്ദ്വത്തിന്</p>
+<p>ാരർദ്ദിക്ക 100562050-1</p>
+<p># ല്വാണകവടി</p>
+<p>മേധയും</p>
+<p>135</p>
+<p>പാർശചന്തുലാടിക്കാക്ക് 138 വചാകല്പം</p>
+<p>Goonesel സുവർണ്ണകല്പം</p>
+<p>ഉദാവത്തത്തിന്</p>
+<p>വാഗചിശ്രദ്ധിക്ക്</p>
+<p>യവുഭാദി വിശ്ചാജമോജാളി</p>
+<p>പ്രമേഹത്തിന</p>
+<p>കുട്ടികളുടെ ചുമയ്ക</p>
+<p>നിന്ദയ്യാലി നേത്തതില്പചിയുമിത്വാലി</p>
+<p>കിംഗ്രകത്പഗാലി</p>
+<p>തിമിരത്തിന്</p>
+<p>ജ്ചരത്തിന്നം മററും തിപ്പെടാപ്പയോഗം</p>
+<p>നൂയ്പ്പെട</p>
+<p>ശ്രലത്തിന്</p>
+<p>ഒന്തരോഗത്തിന</p>
+<p>ചിഞ്ചാത്വ ഒനുഗുളിക കാളകചൂർണ്ണം</p>
+<p>139</p>
+<p>കിട്ടംലി ജരപോക്കുവാനം മററം 136</p>
+<p>ശോഫഗുന്മാദികാക്ക വിളംഗഭല്ലാതകാലി</p>
+<p>യെയവനം നിലനില്പാൻ</p>
+<p>ന്റെ നങ്ങളെ രവം</p>
+<p>സംഖവിരേചനഗ്രളിക ധാത്രാലി</p>
+<p>പാണ്ഡ് മരങ്ങാറംക്ക്</p>
+<p>ത്രകവിങ്ങിക്കു</p>
+<p>മത്പരിത്തി മധുകകല്പം</p>
+<p>പാണ്ഡുപിന് സ്വയംഗ്ലപ്പെക്കുരകല്പം</p>
+<p>പത്ഥ്വാങി</p>
+<p>140</p>
+<p>ഗ്രളനാഗരാളി</p>
+<p>ഗ്രളികാഖണ്ഡം</p>
+<p>മണ്ഡുരവടകം</p>
+<p>തള്ള പ്രനിക്ക്</p>
+<p>കഷാദികാംക്കു എചിപ്പാഷാണാമി</p>
+<p>മാണിഭദ്രവടികാ</p>
+<p>137</p>
+<p>രക്തസ്രാവത്തിന്</p>
+<p>കുകുകാരം കാധരികഗളിക</p>
+<p>നേത്രരോഗങ്ങുറംക്ക് ഗ്രഹണീദോഷാദികാക്ക</p>
+<p>AG 00 081 താചീസപത്രാമി</p>
+<p>ലാവ്വാലി</p>
+<p>1 39</p>
+<p>ഛദ്ദിക്ക്</p>
+<p>പിമചാഗ്രളികാ</p>
+<p>படுபுல ຊດເມສາຍງ</p>
+<p>വിഷയം</p>
+<p>ഗ്രന്മാപ്പങ്ക്രോഗാദിക്കാക്ക് 148</p>
+<p>141 കർഷ്ടരാലി</p>
+<p>വുംജീരസാമനം</p>
+<p>142 തോടന്താലി</p>
+<p>ക്ഷയകാസാഭികാംക്ക് 149 ദ്രവവത്തി</p>
+<p>143</p>
+<p>ഗുളാർദ്ദകരസംയനം സംത്തി</p>
+<p>ാരർദ്ദ്യാദികഠംക്ക് താമാലി</p>
+<p>144 wan an an an an an an an an an an an an a</p>
+<p>വിഖാമി annu Loal</p>
+<p>കാസശചാസാദികാക്ക് തിമിരഭാസ്കരം വിളംഗാല്യഞ്ജനം</p>
+<p>ളശമുഖരസായനം</p>
+<p>150</p>
+<p>തിന്മാതകാമി AUBRIES</p>
+<p>പാണ്ഡ്വാദികാംക്ക്</p>
+<p>145 ഗോഗതാലി ms and</p>
+<p>നാളികേരരസായനം ലിനിശ:ലി</p>
+<p>ഗുന്മാദികുറംക്ക്</p>
+<p>151 കർപ്പരംസെന്ധവാലി കർപ്പരാണ്ടുനാലി</p>
+<p>ഹിംഗതിഗണാ</p>
+<p>ഒരുലകരഞ്ഞാളി നെവത്തി</p>
+<p>മുത്രകല് ഫ്രോദ് കാംക്കി</p>
+<p>152 അക്ഷബിജാലി</p>
+<p>146 മരിചാളി</p>
+<p>ശതാവര്!ഗുളം</p>
+<p>പീനസാദികാക്ക്</p>
+<p>ദന്നാമാദികാംക്ക് വ്വോഷംഭി</p>
+<p>പ്പതീക ശ്ലാകതം</p>
+<p>ഘാണരോഗത്തിന്</p>
+<p>പൂതീക ഗ്ലാക്തം</p>
+<p>153</p>
+<p>ഗുന്മാദികുറംക്ക് നികംഭാളിവണ്തി</p>
+<p>പളിംകഴമ്പ്</p>
+<p>മഖരോഗങ്ങാംക്ക്</p>
+<p>ഗ്ളഹാരീതകി</p>
+<p>154 ഖളിരാളി</p>
+<p>പ്രതും ഹലത്രയം</p>
+<p>147</p>
+<p>പടകാളികയക്ക് അമതാമി</p>
+<p>155</p>
+<p>കല്പഖണ്ഡം പിഷപീഡാദികഠംക്ക് പന്ദോമയം</p>
+<p>കഷായപാകവിധി</p>
+<p>ക്ഷീരപാകവിധി</p>
+<p>കഷായകഞ്ഞിവിധി</p>
+<p>രസായനലണ്ഡം</p>
+<p>148</p>
+<p>മകടിവിധി</p>
+<p>156</p>
+<p>വിഷമജ്ചരത്തിന്</p>
+<p>പാളമോത്</p>
+<p>മാനവിധി പഞ്ചസാരം</p>
+<p>സ്നേഹപാകവിധി</p>
+<p>രക്തവിത്തത്തിന്</p>
+<p>157</p>
+<p>പൂർണ്ണാളിമാനം</p>
+<p>158 ചന്ദനകളം</p>
+<p>ധാനാകല്പം</p>
+<p>159 കാസാദികാംക്ക്</p>
+<p>സ്നേഹപ്രവൃത്തികാലം</p>
+<p>160</p>
+<p>യാന്വാമപിയി ക്രശ്മാണ്ഡകരസാചനം</p>
+<p>Caburdo a</p>
+<p>നവഖണ്ഡം</p>
+<p>ക്ഷായഖണ്ഡം നവഖണ്ഡാ ഗ്ലാന്തെ സകുതകമിക്ഷപ്രകാണ്ഡനിവഹാനാം സ്ഥാദം സ്ഥാദം യേന സ്ഥകരേണൈഷ് പ്രസാഭമേതു വിള്ം. പ പ്രയോഗഫേത്രം സർവേഷാം യോഗാനാം സാരസംഗ്രഹം ലിഖുതെ വാസുഭേവേന ചികിത്സാക്രമകാംക്കിണാം</p>
+<p>കേപിൽ കഷായൈശ്വ ഖളൈശ്വെ കേപിൽ</p>
+<p>കേചിച്ച തൈലൈശ്വ ഘത്തെശ്ച കേചിൽ</p>
+<p>കേചിച്ച ചൂണ്ലൈന്റ്റ്ളികാഭിരണ്വൈ?</p>
+<p>കേചിച്ച ലേഞ്ചൈശ്ച ചികിത്സയന്തി.</p>
+<p>കേചിച്ച വസ്ത്വാദിഭിരേവ കമ്മദിം</p>
+<p>കയ്യായികിത്സാം ഭിഷജൊ ഗദേഷ്യ</p>
+<p>അന്വേ ച സിലൌഷധരത്നമന്ത്ര_</p>
+<p>രസായനാട്വൈ? പ്രഥിതാ ഭവന്തിം</p>
+<p>(ജ്വരത്തിനു ഷഡംഗാദിപാചനകഷായങ്ങറം) ഘനപന്ദനശുണ്ട്വംബുപർപ്പടോശീരസാധിതം ശീതം തേട്ട്വൊ ഹിതം തോയം പാചനം തുഡ്ജ്വരാപഹം. (ത മാവിലഞെട്ടി കരിന്വും മലർ ചുക്കും ക്രവളം കുരുന്താട്ടി ഇവകൊണ്ടുള്ള കഷായം പനിയിലിതേ പാചനം ശമനം.</p>
+<p>പുക്കുചുണ്ടയമുതാടലോടകം</p>
+<p>തുവവേർ ജലദപർപ്പടഞ്ച തൽ</p>
+<p>എഴൊറോന്ന പതിനേഴ കാണമാ-</p>
+<p>യ്യെന്തനീർ പനിയിൽ നന്ത കേവലം. ചുക്കം ചുണ്ടയുമമ്പയം മുത്തങ്ങായും കുടിയും നിഷ്കചഥിതം ചെറിയകിമാതാദിരയം പനിയിലിതേ പാചനം ശമനം.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0004.jpg" alt="Page 4 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1285">
+<figcaption><strong>Scan page 4.</strong> Page 4 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0007.jpg" alt="Page 7 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1285">
+<figcaption><strong>Scan page 7.</strong> Page 7 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 2–20 of the <a href="https://archive.org/details/NAVAKHANDAM">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p7-1">
+<p>വിദ്രധിക്ക്</p>
+<p>തൈലമാണ്ഡാം.</p>
+<p>പാരന്തിച്ചം</p>
+<p>ആന്ത്രവലാക്ക്</p>
+<p>സഹദേവ്യാടിക്കതലം</p>
+<p>അശ്ചാവാടിതെലം</p>
+<p>ഇന്ദ്രാല്ലിഖളം</p>
+<p>കട്ടരോമാണുംഭി</p>
+<p>കുമോരാക്ഷിഖളം</p>
+<p>ഫേണ്ണോവാലി</p>
+<p>കളഞ്ഞാലിഖളം</p>
+<p>രാസാനാഗ്യാത</p>
+<p>02005Qde51</p>
+<p>ത്രംഗാരകരെതലം</p>
+<p>ആവിൽക്കുമ്പിയാളി</p>
+<p>മോടകത്പഗാലി ലിപഞ്ചുലാങി ഗസ്ഥവ്നതത്ചാം മഷേതതലം ഹിംഗതിഗണാദി കാർപ്പാസാസ്ഥ്വാദിചയ്യസ്സേഹം கு கட்பாதி ദശമുഖബലംലി പഞ്ചസ്നേഹം പുനന്നവാലി സർകപങി പറഞ്ചള്ളിയാലി ലഗ്രനാലി [Skt.] gd:el ശതാവയ്യാലി ടന്നുഫാളികാരതെലം പഞ്ചാല്ലാലി ജംബിഫോലാലി നാലാമരാടി നാരായണടെ തലം lacom m con cue cue അതെലം കാനസ്സരാമി ബലാതതെലം പാമാഹരതത്തെലം (അവത്തനവിധിം) ഇംഗള,മാലി ബലാതൈലം കാഞ്ഞിരക്കരുവാലി അംകോചബിജാളി ബലാരത്തെലം ഗ്രള പിത്തതലം യിലീപർപ്പടാളി ബമാഗ്രളപ്പി. ലി&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-1">
+<p>2 00B</p>
+<p>കീചകഫലാളി</p>
+<p>ബലാനുള്ളപ്പാല്പ&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>mm 0 251: B)</p>
+<p>കാട്ടതിപ്പല്പാലി</p>
+<p>അന്ദാപ്പാക്ക</p>
+<p>പഴമുളകാലി</p>
+<p>ജാതീതക്കോലാലി</p>
+<p>മൃത്രകല്ക്രത്തിന്</p>
+<p>ഹിദ്ധ് മാ ഛർദ്ദിക ാംക്ക്</p>
+<p>ഏല: ഒി</p>
+<p>COMB(B)</p>
+<p>കാമിലാദികഠംക്ക്</p>
+<p>122</p>
+<p>കാസശചാസങ്ങാംക്ക്</p>
+<p>വ്യോഷാമി</p>
+<p>കണോഷണാമി</p>
+<p>അന്തവിര്ദധിക്ക്</p>
+<p>125</p>
+<p>ഹിദ്ധ് മയ്യം</p>
+<p>കരണ്ണാരി</p>
+<p>ശ്രണീകണാലി</p>
+<p>കഷ്യാദികരംക്ക്</p>
+<p>ശചാസഹിദ്ധ്മകാംക്ക്</p>
+<p>ഇൽഇലുപഞ്ചപലം</p>
+<p>ശല്പാലി&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="title-pages-and-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Title Pages and Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Title Pages and Contents
+</div>
+</div>
+</a>
+<a href="chapter.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. നവഖണ്ഡം / ക്ഷായഖണ്ഡം">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. നവഖണ്ഡം / ക്ഷായഖണ്ഡം
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

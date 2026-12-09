@@ -1,0 +1,930 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2677667-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. নব্য-অন্ত্র-চিকিৎসা প্রণালী - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. নব্য-অন্ত্র-চিকিৎসা প্রণালী
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভিষক - দর্পণ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক-দর্পণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ত্রয়োদশ খণ্ড ভিষকৃ-দর্পণের স্থূচীপত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. আমাশ্য পীড়ার চিকিৎসা প্রণালী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. এদেশের স্বাভাবিক দৈহিক উত্তাপ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. আত্মহত্যার অভিপ্রায়ে গলা কাটা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. নব্য-অন্ত্র-চিকিৎসা প্রণালী
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. নব্য-অন্ত্র-চিকিৎসা প্রণালী
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 নব্য-অন্ত্র-চিকিৎসা প্রণালী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. কৃমি বিকার কি কলেরা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. আর্ত্তবস্রাব পীড়া পটাশ পারম্যাঙ্গেনেট
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বিবিধ তত্ত্ব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. সংবাদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. পথ্য-বিবাদ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 নব্য-অন্ত্র-চিকিৎসা প্রণালী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-">Chapter 4: নব্য-অন্ত্র-চিকিৎসা প্রণালী<a class="headerlink" href="#chapter-4-" title="Permanent link">&para;</a></h1>
+<h2 id="41-">4.1 নব্য-অন্ত্র-চিকিৎসা প্রণালী<a class="headerlink" href="#41-" title="Permanent link">&para;</a></h2>
+<p>HÆMOPHILIC DISEASES tion ভাইবাৰ সম্ভাবনা এবং কোন কোন</p>
+<p>ন্তা কাৰ্টিলেজেৰ সম্পূৰ্ণ অভাৰ ঘটিয়া থাকে</p>
+<p>OF JOINIS</p>
+<p>ও ফাইবাধুটিও আসিয়া তাহাব স্থান অধি- হামো'লালযাগ্রস্ত ব্যাক্তাদগের শোন জয়েল্ট স্পেন, ষ্ট্রেন বা মোচডবৎ কোন</p>
+<p>ববি কৰে। স,মালত সাফে পি সকলেব প্ৰকাৰ আঘাত লাগিলে আটি কউনাৰ্ গহ্ববে</p>
+<p>পাস্তভাগে ecchondrosis উৎপন্ন হইয়া क्रि रक शाखा हरा, धेरे के हार गार</p>
+<p>পবে অস্থিতে পবিণত হটয়া থাকে। এই</p>
+<p>সকল পাৰিবৰ্ত্তন অন্তিয়া-আৰ্ণু ইটিদেব পরি ফুলয়া উঠে, বেশ্বানিত হয, এবং তবন পদার্থে পাবপুর্ণ দেখা যাক, সন্ধালনে একটু</p>
+<p>বর্ত্র সমূচের অনুরূপ। লিগামেণ্ট ও কষ্ট হয়, আক্রান্ত সংশ গণম হয় ৭ টাটা</p>
+<p>সাইনোভিয়াল মেমব্রেণগুলির বিধানো- ইয়া উঠে এবং ২ক্ত জমাট বাগিলে তাহা শক্ত</p>
+<p>পাদান স্বাভাবিক থাকিবা যায়, অথবা ও দৃঢ় হইয়া থাকে সম্পূর্ণ আবোগ্য সাধিত</p>
+<p>সামান্ত একটু পুরু হইষা russet brown বর্ণ হইতে পারে, অথবা জযেণ্ট একাল হইযা</p>
+<p>ধাবণ করে। এচেশাণ, প্রায়ই থাকে;</p>
+<p>তহোতে গতিনিধির বড়হ ব্যাঘাত ঘটে। থাকে এবং তাহাতে আবাব বত্তস্রাব ও প্রদাহ হইবার শস্তাবনা ক.টি.লেল্সমু-</p>
+<p>TREATMENT - STORES SIN. হের সচবাচব স্বাভা বেক বর্ণট রহিয়া যায়,</p>
+<p>টাকে বিশ্ৰ মাদিবে; প্ৰথম অবস্থায় ওাছতে</p>
+<p>বরফ প্রযোগ কবিবে, পবে তাহাতে ঘর্ষণ, তবে তাহারা পাতলা, ক্ষ'যত ও অগমান</p>
+<p>মেশাজ ও দঞ্চাপ হিতকর। • কখন জয়েন্ট হুইয়া পড়ে। তাহাদিগের যে গকল অংশ অধিক সঞ্চাশিত হয়, সেই সকলু অংশেই</p>
+<p>এস্পিবেট্ ব বিডে চেষ্টা করিবে না, 'এমন আই প্রেকার পরিবর্ত্তন অধিক লাক্ষত ২হয়া</p>
+<p>কি সে জন্ত কখনও একটা স্কু স্চা ? ৰাকে নেট্ৰিক্সেৰ fibrous degenera-</p>
+<p>তাহ'তে বিদ্ধ করিবে না 🖌 LOOSE BODIES IN JOINTS.</p>
+<p>পারিপার্ণিক</p>
+<p>কতকণ্ডাল অংশ তাহাদের জয়েণ্ট সমুঙে নিমোক্ত প্রকাবের নানাবিধ</p>
+<p>সংযোগ হলতে বিস্নিষ্ঠ হটরা গহুর মধ্যে loose bodies (ral ata, (s) melon-</p>
+<p>শিথিলভাবে র'হয়। যায়। এচরপে আষ্টিয়ো- seed bodies ইহাবা ঘনাভূত ফাইব্যেড্</p>
+<p>গাগ্রাইটিন ২ইলে একণ্ড্রোসিন নকল</p>
+<p>বিচ্ছিন্ন হটতে পাবে, কিন্ধা মেক্যানিকাল টিহুতে গঠিত, পাৰেৰ্ডিত blood clet,</p>
+<p>উপায়ে অস্থিন আটি কউল’ব সাফে সের অথবা ক পিক টি টবাকি টলান্ প ভাব fibrin</p>
+<p>াোন কোন আশ পুথক হটয়া পদিতে ous exudation হটতে উংপর হটরা</p>
+<p>শাবে, অথবা এমন কি স্কিবোজত স্থান থাকে: প্রথম প্রথম তাহাবা অসমান ২বং</p>
+<p>সকল বিনা পৃথোত্বেই এক প্রকার rarefy- তাহাদের ডপাদান স্তবাভূত হইতে দেখা ing ostertis দ্বাৰা পুখৰীক্বত হইয়া পাজে-</p>
+<p>কিম জমেন্টের সঞ্চালনে ক্রমে যায</p>
+<p>টৰ বাৰ্ণত “কোখায়েও নিক্রোাসস্” নামক ভাহাবা গোলাকাৰ হইমা পড়ে জযেণ্ট</p>
+<p>গবস্থাৰ পৰিণত হলতে পাৰে - অপেক্ষা বাশা ও টেওনশিধ, গকণ সচবাচৰ</p>
+<p>১৯ সকল “লুজ বডা” পবিপোষণ কেন্দ্রবিষয় বিজ্ঞান প্রিপোষণ কেন্দ্রবিষয় বিষয় বিজ্ঞান বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বিষয় বি অনিক আক্রান্ত হয়। তাহাদের সংখ্যা</p>
+<p>২ইন্ড বিচ্যুত হইলেও যে পৃষ্টিকর বসে ইংারা MIND W'नक 281 (२) (भकानिका'ल उल প্রয়োগের মলম্বরপ অনেকগুলি আটি কউ</p>
+<p>সলদা সাভাযক্ত থাকে, এদ্বারা ইহাবা সম- লাব ক'টিলেজের কোন কোন অংশ ছিন্ন</p>
+<p>ভাবে বাহুগ যায়।</p>
+<p>SYMPTOMS---জাটিকিউলাৰ গাফেঁস হইয়া ‘লুজ বড়ী’ কপে অবস্থিত ১ইতে গাবে: ভাহাবা মাটিকিউলাব কাটিলেজের</p>
+<p>সকলেৰ মধ্যে লুজ্বভী সকল সময়ে সময়ে</p>
+<p>আবদ্ধ ১৬যাতে কিষৎক্ষণের ভক্ত জয়েন্ট এক একটা মস্প ও গোল অংশ এবং ত'হা</p>
+<p>আটকার্ডা যায়, তজ্জ লালগামেণ্ট্ সকলে দেব প্রত্যেকের অভাস্তার এক একটা</p>
+<p>টান গড়াতে উৎকট বাথা হইয়া থাকে। central bony nucleus দেখা যায়। (৩) সাইনোভিয়াল ফ্রি কিম্বা ভিলাইয়ের</p>
+<p>এই আবদ্ধ ভাব অল্পসায়েব জন্ত থাকে,</p>
+<p>কাৰন ইংবা সংজেই স্থানচ্যত হয়, কিন্তু কোন কোন অংশ কাটিলেজে পবিণত হইয়া</p>
+<p>তাহাৰ পৰেট সাৰ্ একিউট সাইনোৱাই- এই রপ ল অহ্বঙী হয়। ইংগদেব আ য়তন</p>
+<p>টিস্ উৎপন্ন হয়। অনেকবাব এই প্ৰকার প্রায়ই অসম ও lobulated এবং তন্মানা</p>
+<p>ঘটলে লিগামেণ্ট গুলি শিথিল হই যা থাকে calcified cartilage বা আছি (দখা যায়, ভাহাতে কতকটা স্নাভাবিক কাটিনেজন্ত</p>
+<p>এবং জয়েণ্ট কিয়ৎ পরিমাণে াশধিল ও ধাকিতে পাবে। অষ্টিয়ো-আর্গ্রাইটিসে এই</p>
+<p>বিফারিড হয়। এইরপ অবস্থান ল,জ বন্তী অবস্থা অনেক প্ৰময় দৃষ্টিগোচর হইয়া থাকে ৷</p>
+<p>সকল হস্তধারা অনুভব ও এক স্থান হইস্তে किछ क्रथन कथन (य गकल कार्टिलिकिनाम्</p>
+<p>অন্ত হানে, পরিচালেত করিতে পারা বার; দেল্ হইত্যে তাহারা জন্মে, দেইগুলি জনগাবন্থা</p>
+<p>কিঃ ইহারা বড়াপটিছল বলিয়া, ধরিন্তে হইতেই, সেই ভাবে থাকে। (৪) অন্থির</p>
+<p>গেলেই জয়েন্টের অভাস্তরে স্রিরা যায় ৷</p>
+<p>পর্যান্ত জয়েণ্টকে বিশ্রাম দিবে এবং বিছু নী অয়েণ্ট • দর্বাপেক্ষা আধক আক্রান্ত হয়; কিন্তু এল্বো ও টেম্পোরো ম্যাক্জিলাবী</p>
+<p>কালেন জন্ত elastic knee cap ব্যবহাৰ काहिंकि डेलमानिवछ धक्रम घृष्टि भारत।</p>
+<p>ব্যবস্থা ৰুরিবে. DeaGNOSIS---ল্জ্বভী হটলে</p>
+<p>NEURALGIC JOINTS -173- জয়েন্টের অববোধ ফণকালেব জন্ত হয় ও</p>
+<p>২টিক্ ব্যক্তিদিগের বিশেষত:</p>
+<p>অল্পয়স্কা আপনিই সরিয়া যায়; কিন্তু সেমি'লউনাব</p>
+<p>স্ত্রীলোকাদুদগের অনেক সময় জয়েন্টের এক ক টিলেঞ্জের স্থানচাতি হইলে যতক্ষণ না তাহা</p>
+<p>প্রকাব নিউরালেজিক্ অবস্থা ঘটিতে পারে '</p>
+<p>সতর্কভাবে পবীক্ষা কবিলে বেদনা স্থপার- রিভিউস কবিয়া দেওয়া হয়, ততক্ষণ সেই অবরেধ থাকে। এতদাতাত উভরের ইতি-</p>
+<p>कितियाल बनियां बुबा यात्र। आहिकि डेल:ब् হাস সম্পূর্ণ স্বতন্ত্র; কেননা সোমালউনাব্</p>
+<p>সাফে লঙলি ঘৰ্ণ কবিলে সেই ব্যথা বুদ্ধি कार्टिटिट्ड् dislocation इस्टा, आध्र</p>
+<p>পায় না ±ব প্রায়ই তাহা জয়েণ্টে নিবদ্ধ তাহার পুর্বে জয়েন্টেব টুগ্র্ষ্ট, শ্রেগ ইত্যাদ</p>
+<p>গাকে না। সঞ্চালন-শাক্তি দুইতঃ সামাবন্ধ হইবার কথা শুনা যায়, 1+৩৫ লুজ্বডা</p>
+<p>হচমাপডে, কিস্তু যদি এনোন্ডসিমা সাধিত হইনে এরপ কোন অভিঘাতের বিবরণ শ্রুত</p>
+<p>হয, অথবা বোগীৰ চিত্ত বিষযান্তবে ব্যাপত হয় না।</p>
+<p>বাথা যায, তাহা হটলে জয়েণ্টের কোন</p>
+<p>প্ৰবাৰ অৰবোধ লক্ষিত হয় না৷ ক্যাভিটা কিউলেশানেব লাইনেব কিঞ্চিৎ উদ্ধ হইতে</p>
+<p>মধ্যে এফিউশানেব কোন চিহ্ন্ই দেখা যায় ষেদিকে ‘লুজ বাড’ থাকিবে, সেই দিকে</p>
+<p>না এবং বাত্তিকালে কোন প্রকার যাতনাই পাটেলা হুইতে প্রায এক ইঞ্চ দুবে ২ ইঞ্চ</p>
+<p>প্রকাশ পায় না সময়ে সময়ে পুরষদিগেরও দার্ঘ একটা ইস্সিশান দিবে। তবে প্যাটে-</p>
+<p>এই প্রকার অবস্থা লক্ষিত হয় ' লার বাহিবের দিকে ২ট টে তাশ হয়।</p>
+<p>TREATMENT-ত্থানিক ও সার্ঝা- স্থবিধা হইলে ইন্সিশান কবিবাব পূৰ্ব্বে জয়ে-</p>
+<p>লিক, জ্ববায়ুব কোন দোষ থাকিলে তাহার ণ্টের কোন একটা ল্যাটার্যাল পাউচে</p>
+<p>সংশোধন এবং সাধাৰণ স্বাস্থ্যের উন্নতি বিধা- অঙ্গুলি ছাবা লুজ বডি fixed রাখিতে</p>
+<p>নেব নিমিন্দ্র সার্ব্বাঞ্চিন চিকিৎসা অবলম্বিত হইবে। অতঃপর ক্যাপ্সিউল্ও সাইনো</p>
+<p>হইয়া থাকে । শীতল ডুণ্ও তাড়িত প্রবুজা। ভিষ্যাল মেমত্রেণ্ উন্ফু ক রিয়া ফংবণ্ বিভি</p>
+<p>কেছ কেছ লনে, 'ব্লু গাঁৱা ধাবা প্ৰত্যু- ৰাছির করিবে এবং আৰশ্রক বোধ হটলে</p>
+<p>গ্রতা সাধন কিয়া কটারী গারা রোগীর মান-</p>
+<p>সিক বিকাব অনেক পরিমাণে হ্রাস করিতে ষ্টেরিলাইঅ ্ভ ভালাইন্ সোলিউশান্ মারা ক্যাভিটি ধৌত করিয়া দিবে। তাহাব পর</p>
+<p>পারা যায়। সাইনোভির্যাল্ মেম্রেণ্ ক্যাপ্সিউল্ ও</p>
+<p>ANKYLOSIS. শক্ষে উত্তল সাবধানে</p>
+<p>নেগন প্রবার পুর্বাবন্ত্রী প্রদাহের জন্ত</p>
+<p>পৃণক্ভাবে</p>
+<p>অয়েণ্টের যে আংশিক রা সম্পূর্ণ অররোধ রেশাই করিয়া দিবে। ছই ভিন সপ্তাহ</p>
+<p>অন্তিব ধাবে যে সকল অষ্টিযোফাষ্ট উষ্ণুত घटि, खादाक अकिलागिन वला याय . छर्य- ণ্টের ব'হর্ভাগেব পরিবর্ত্তন সমুদায় হইতে যে</p>
+<p>হয়, তৎ সমুদয়েৰ interlocking ৰা সংযোগ অবস্থা উদ্ভত হয়, সময়ে সময়ে তাহা• false</p>
+<p>দ্বাৰ তাগ ২ইতে পাবে।</p>
+<p>CAUSES-একিলোগিসের কারণ এক- এপিলোসিস নামে অভিহিত হটয়। থাকে। ত্বকের সঙ্কোচ, পেশী সমুদাযের খর্বে । অথব।</p>
+<p>রূপ নহে; নিম্নলিখিতরূপে তৎসমুদয়কে পেশী সমুদায়েন মধো অন্তিমধু টিস্কুব উৎ-</p>
+<p>শ্রেণীবদ্ধ করা যাইতে পারে ,—</p>
+<p>১ আটি কউলার সাফে স সমুদয়েব পত্তি হটতে তাহা ঘটিতে পাবে। বিস্তু প্রকৃত</p>
+<p>ইস্থুনী,যথা, জয়েণ্ট পৰ্য্যস্ত বিস্তৃত ফ্র্যাক্চার। এল্বিলোসিসে সর্ববদাই গ্রন্থিবিধান সবল</p>
+<p>২। অন্যেণ্ট্ সকলেব সাপট&lt;েটীভ্ আক্রান্ত হয়। ইহা ফাইব্রাস, অথবা বোনি</p>
+<p>ইন্লামেশান্। ইহাতে যাইবাস্ এচিশান্ (bony) হটতে পাবে।</p>
+<p>বা fলগ্যামেণ্ট সকলেব সংকোচন হয়। FIBROUS OR INCOMPLETE</p>
+<p>৩। আন্থি সকলের ধ্বংস, তাহার একিলোসিস নিয়ালখিন তিনটা পদাৰ্থ হটতে</p>
+<p>সৃষ্ঠিত কোন আটিকিউলার্ পীড়া সংস্থষ্ট উৎপর হয, (क) লিগা। मण्डे मकला हु लो ভবন ও সক্ষোচন---গণোবিয়াল বিউম্যাটিক ্ষ্</p>
+<p>থাকুক বানাহ থাকুক। স্পাইনের পট্যেব</p>
+<p>পীডায় এবং একিটট বা টিটবার্কিউলাস হটতে যেরপ ঘটিয়া থাকে। (খ) একিউট সাইনোভাইটিসেব পৰ জযেণ্টেৰ মধ্যে বৰ্ড</p>
+<p>আর্থ্রিটিদের পর্বর্ত্তী পুযোৎপাদক ক্রম বা ব্যাওবৎ এ চিশান হটলে। গ) কাটিলেজ</p>
+<p>সনলে ঐকপ ১ইযা থাকে। क्य शाश जतर करि वाध्व इटेंग शाइल.</p>
+<p>৪ ৷ সমযে সময়ে কোন কোন সায়বিক -- উভয়দিকেই গ্রাণুলেশান সকল অন্ধবিত</p>
+<p>পীড়' আগাইটিসেব এক প্রকাব ক্রণিক</p>
+<p>প্রবাব উৎপাদন কবিয়া</p>
+<p>এন্বিলোসিসে হয় এবং তাহাদের পরস্পরের সংযোগে আটি- কিউলার সাদে স্পকলেব মধ্যে গত গাই-</p>
+<p>কাৰণ ১ইতে পাৰে ৷ ব্য়েড এচিশান্ ঘটিয়া থাকে এই সকল</p>
+<p>ে স্মি'হত অ'ত সকলেব দীৰ্ঘকাল-</p>
+<p>বাগী অস্বাভাবিক সঞ্চাপ হইতে এল্বেলোসিস অবস্থার অধিশাংশ স্থলেই প্রান্তাক্ষ সঞ্চালনেব</p>
+<p>হইতে পারে। ম্পাইনের ন্যাটার্যাল্ কার্ভে- ক্ষমতা কতক পরিমাণে বর্ত্তমান থাকে।</p>
+<p>চার্বা অষ্টাও-আর্থাইটিদে এইরপে হইয়া</p>
+<p>COMPLETE OR OSSEOUS</p>
+<p>থাকে ৷ শেষোক্ত পীড়ায় লিগামেণ্ট সকuिकिलागिम (Sy nostosis) कार्टित्नक स्वः-</p>
+<p>লের আসিফিকেশ'ন বা অষ্টিও-ফাইট সক- সের পর অন্ধির যে সকল অংশ অবশিষ্ট</p>
+<p>(नव interlocking क्य अन्द्रें। इति छ থাকে, তৎ সমুদয়ের অপবা তাহাদের কিয় দংশের সংযোগ হারা ইহা উৎপন্ন হয়।</p>
+<p>পারে ৷ সংষোগ প্রাণমে ফাইব্রান্ টিন্থ ধারা উৎপন্ন</p>
+<p>জয়েণ্টের ভিন্নতা অন্থ্যারে এইলোসি- হয়, কিন্তু পরে অন্থিতে পরিণত হইয়া থাকে,</p>
+<p>সের পোঞ্জিশান ও তাহার ফলাফলের প্রভেদ শটে ৫- শার্থ্যাইটিন, কিমা শার্কেরে পীড়ায</p>
+<p>ৰেখা যয়ি। জ্যসুযাবি, ১৯০০ ] নব্য-অস্ত্র-চিকিৎসা-প্র ণালী। পোৰ্ডাৰে displacement</p>
+<p>কাচ্বাবহাৰ আৰম্ভক হয় Knee joint a</p>
+<p>'ষ্য ত সামান্স, এবং স্ক্যাপিটলা ও ক্লাভিকেথে</p>
+<p>প্রতাঙ্গের সম্পূর্ণ সোজা পোজিশানে এক্স-</p>
+<p>লোসিদ কবিতে নাই; কেন না কংসামান্ত অবাধ সঞ্চালন জন্ত তাহাব অনড়তা তত গুরুত্ব নহে। Elbow joint বড় অনাবৃত</p>
+<p>ফে কশানেব অবস্থায় গমন, সোপানাবোহণ</p>
+<p>• উপবেশনে পা অদিকতর উপযোগী হইয়া at Esia fracture dislocation afs</p>
+<p>থাকে • এক ল জযোল্ট ফুট, লেগেব সহিত সাধারণ। এই জন্ম সচবাচর ইহাব এক্সিলো।সস্</p>
+<p>বাইট এঙ্গ লে না থাকিলে, অনড় অবস্থাব হয়। ইহাতে যে ক্যালাদ্ উৎপন্ন হয এবং</p>
+<p>জন্ম অতান্ত কন্ত হটবার সন্ত'বনা। ভয়েণ্টের মধ্যে যেরুপ এটিশান ঘটিবার</p>
+<p>TREATMENT -- (Ficitoria সম্ভাবনা থাকে, তাহাতে কেন এত অধিক এ খলোসিস ঘটে, তাহা সগজেই বুঝা যায ।</p>
+<p>প্রযোগে বলপুর্ব্বক অথচ বিশেষ সাবধানে</p>
+<p>প্রচাঙ্গের ম্যানিপুলেশান এবং তদ্ব'রা এটি আর্শ্ম right-angle অপেক্ষা অধিক পবি-</p>
+<p>শান ভাসিয়া ফাইব্রাস্ এ'রলোসিসের সবে flexed এবং হাত চিৎ ও উপড়েব</p>
+<p>াচনিৎনা কবিতে ২ইবে কিছু'দনেব জন্ত মধাৰ হী অবস্থায় একিলোসিস সৰ্বাপেকা</p>
+<p>প্রত্যঙ্গটীকে বিশ্রাম দেওবা আবশ্রুক; তাহার অধিক ঘটিয়া থ'কে। এচ অবস্থায় বোগী</p>
+<p>পব মেশাজ ও প্যাসিভ্মুভ মেণ্ট্ আবস্ত আহাবার্গে স্বীয় হস্ত ব্যবহার পাবতে পাবে না। গণোরিয্যাল ও বিউমাটিক সাইনো-</p>
+<p>কবিবে। বন্ড বড় এচিশান থাকিলে, একপ</p>
+<p>চিবিৎসায় গামাত্রট স্থকল ফলে, এমন কি ভাইটিসেব ফলম্বরপ wrist সর্বাপেকা</p>
+<p>সেগুলি ভাঙ্গিয়া গেলেও প্রায়ই পুনর্বার fixed হয় Hip-jointa aferenthera পে,জিশান চিকিৎসাৰ উপৰ আনেক পৰি</p>
+<p>সংযুক্ত হইয়া থাকে। টিউবার্কিটলান অব-</p>
+<p>স্থায় : রূপ কবিবে না, কাবণ ভাহাতে মাণে নির্ভর করে হিপু জয়েণ্টের কোনরাপ পীড়া হইলে উক্ত এড্ডাকশাস ও ইণ্টার্ণ্যাল</p>
+<p>পীডা ব্যাপিত হইতে অথবা পুনর্বাব উত্তেনিত রোটেশানেব পোজিশানে আসিয়া পড়ে এবং</p>
+<p>হইতে পারে। এই অবস্থার সঙ্গে প্রায়ই</p>
+<p>অন্বিব স্পষ্ঠ এট্রফি থাকে,সেই জন্ত জ্ঞাব্চার্ অক্ত পানের সম্মুথ দিয়। তাহা চালিত হয়।</p>
+<p>সহজেই ঘটিৰাৰ সম্ভাৰনা। এই মবস্থায় চিকিৎসাব ক্রটি হটলে, এ প্রকাব</p>
+<p>অসিয়াস এক্বিলোসিসের জন্ত নানা পোজিশানেই এ'ঙলোসিস হয়।</p>
+<p>কখন कथन উछद्र हिश्-खरारण्टेवरे आगार खना</p>
+<p>প্রকার অস্ত্রোপচাব প্রযুক্ত হটয়া থাকে। कांहित मछ (Scissor like) अक खकाद</p>
+<p>ইহার উদ্দেশ্ত দ্বিধ ; ডিফর্মিটা সংশোধন, ভিফবিটি ষটিতে দেখা যায়। তাহাতে</p>
+<p>অথবা সেই প্রত্যঙ্গের সঞ্চালন কার্য্য পুন:- একটা পা অপরটীর সন্মুথে থাকে। রোগী</p>
+<p>স্থাপন ' সোল্ডার্, রিষ্ট্, ও 'এজ লে স্পষ্ট</p>
+<p>ও বষ্টপ্রদ ডিফশ্বিটী না থাকিলে কিছুই অতি কট্টে চলিতে পারে। প্রত্যেক পদ- কৈপে তাহাৰ সময়ত শৰীর ঘুরিয়া যায়</p>
+<p>করিতে নাই। এল্বো জরেন্টে এক্সিশান্ (twisting of the body), are anat</p>
+<p>দ্বারা স্রফল পাওয়া যান্দ্র এবং ভাহাতে</p>
+<p>ভিষক-দর্পণ।</p>
+<p>্ জান্যুয়ারি, ১৯০৩</p>
+<p>HIP-JOINT DISEASE. শ্বয়েন্টের সচলন্তা প্রায়েই সাধিত হইয়া থাকে।</p>
+<p>হিপ-জয়েণ্টের পীড়া বলিলে যদিও সচ- তবে যদি কোন শিশুৰ এছিলোসিস হয়,</p>
+<p>রাচব টিউবার্কিউলাস আর্গাইটিস বুঝা যায়, তাহা চ্টলে যতদিন না আক্রাস্ত স'ন্ধ পুর্ণতা শাভ করে, ততদিন অস্ত্রপ্রথোগ স্থাগত বাথা</p>
+<p>তথাপ উক্ত সন্ধিব রিউম্যাটিক, গর্মোরয়াল,</p>
+<p>পায়িমিক অথবা সিম্পল সাইনোভাইটিস্ আবশ্রক।</p>
+<p>খাবাপ পোজিশানে নী-জয়েণ্টের এক্সি-</p>
+<p>বিরল নহে। ফিমারের আপার এণ্ডের লোগস হল কিউনিফর্ অষ্টিয়টাম, অর্থাৎ</p>
+<p>এবিউট অষ্টিয়োমায়েলাইটিন পীড়ার সেকে- অস্থি ১ইকে ভয়েজাকাব (wedge shaped)</p>
+<p>তাবীরপে একিউট্ আর্থাইটিস্ও হইতে একটী অংশ ধৰ্সাইজ কৰিযা লইলে</p>
+<p>দেখা যায় ৷ আইয়ো-আর্থাইটিন সচরাচর সোভা দৃঢ় ও ব্যৱহারোপযোগী প্রত্যঙ্গ</p>
+<p>হটয়া থাকে; এবং সার্কোর পীড়াও হটতে পাওয়া যায় '</p>
+<p>91641 হিপ ভয়েন্টের খাবাপ পো জনানে একি-</p>
+<p>TUBERCULOUS DISEASE লোসিস হইলে ফিমাবের তাফ টেব উদ্ধ অংশ</p>
+<p>OF THE HIP (Syn: Morbus কিছা দেকু দিভাগ কবিবে। এই উদ্দেশ্রে</p>
+<p>Coxæ, Tuberculous Coxitis (Cox- নানপ্রিকার অন্ত্রোপচার করা যাইতে পাবে। algia), --- অন্তাত ক্ষেণ্টের টিউবাকি উলাস্</p>
+<p>ফিমারের গ্রীবার অবস্থা নির্ণয় কবিবান</p>
+<p>পীডা হইতে ইহার কোনও পার্থক্য নাই। ইহা নিমিত্ত তাহাব একটা ভাষগ্রাফ, লওয়া আব-</p>
+<p>অস্তি বা সাইনোভিয়্যাল মেমব্রেণে উৎপন্ন শ্রুক। সময়ে সময়ে তাচা থব্ব হইয়া</p>
+<p>হটতে পাবে, এবং শেষোক্ত অবস্থায়, ইহা একেবারে সম্পুণ অদুশ্র হটয়া যায়; অন্তান্ত</p>
+<p>হয় আটিকিউলার কার্টিলেব্বের নিমে, নয় ন্থলে অত্যন্ত পুরু চইয়া পড়ে, এবং একটা</p>
+<p>কেপাট ফিমোরিদেব এপিফিসিয়াল কাটি- বৃহৎ অস্থিপুঞ্জের আকারে ট্রোক্যাণ্টার হইতে</p>
+<p>লেন্দ্রে শ্রাফ ট, সাইডে আরম্ভ হটয়া থাকে। ইলিয়াম পৰ্য্যস্ত বিস্তৃত থাকিতে পাবে;</p>
+<p>এই রোগ কখন কখন উক্ত আস্থিব নেকে তাহাতে টিউবার্কলময় উপাদানের encapsul-</p>
+<p>সীমাবদ্ধ থাকে এব দেরপ হটলে ভাগ</p>
+<p>ক্রিক এব সেদু রপে প্রকাশ পায়; ইহার ed foci থাকিবাৰ সন্তাৰনা। এই উভয়</p>
+<p>নিরপণ বড়ই চুরহ। অনেক সময় উহা बार्ड subtrochanteric osteotomy করিতে হইবে। এইরপ অবস্থায় সচরাচর</p>
+<p>নেকের নিম দিক দিয়া বিন্ত, ত হয় এবং এড ড: ক্টর পেশী সকল এত সহুচিত হয় যে,</p>
+<p>তাহাতে সাইনোভিয়্যন মেম্বেণ আক্রাস্ত প্রস্তান্নটা উপযুক্ত হ্নপ সোজা করিবার আগে</p>
+<p>গ্ট রা উহার এক প্রকার pulpy degener. পিউবিসের সহিত তাহাদের সংবোগ দুর করা ation হয়। এপিফিসিসের substances আবস্তুক হইয়া পড়ে। সার্তিক্সের দৈখ্য</p>
+<p>আক্ৰান্ত হইয়া থাকে; তাহাতে ইহার সামার ও আৰুার স্বাভাবিক থাকিলেই তাহার</p>
+<p>(कत्रिक वेवर (गरे नाक टनरे कार्कि कार्कि</p>
+<p>নিকোসিন হয় : এসেটাবিউবাবের করণ division TRI TIRe! জ্ঞান্থয়ারি, ১৯১৩ ]</p>
+<p>নব্য-অন্ত্রচিকিৎসা-প্রণালী। পরিবর্ত্তন ইইয়া থাকে। উক্ত পীভিত মাথাব</p>
+<p>বীব হতিহাস থাকে। প্রথমাবস্বায় প্রত্যাঙ্গেব সংস্পর্শে ও তাহার চাপে পোষ্টিবিযাব এসে-</p>
+<p>পৰীক্ষা কাৰলে যেন লথায় বড় হটযাছে টাবিউলার মার্জিন আশোষিত এব, কার্টি-</p>
+<p>বালয় বোধ হয় ; কিন্তু তাহা প্ৰকৃত নহে, টার আয়তন বুদ্ধি পায। ঠিক সেই সঙ্গে</p>
+<p>ঐ াদকেব উরুও কথঞ্চিৎ ক্ষীণ হইয়া থাকে। একটু উচ্চ সমতলে আস্থিৰ একটি নৃতন স্তব</p>
+<p>ঐ।দকেৰ nates চ্যাপ্টা হইযা পড়ে এবং</p>
+<p>দেই দকের খুটিয়াল্ফোল্ড্ অন্ত হইয়া প্রস্তুত হয়। এইরপে সকেটেব গভীবতাও</p>
+<p>যায় পুরেবে অবস্থা পেশা সমুদায়েব এটুফি আয়তন বুদ্ধি পায এবং তাহা হাডেব মাগাব</p>
+<p>এবং পববর্ত্তা অবস্থা প্রতাঙ্গের ফ্রেকৃশান জন্ত সহিত জ্ঞাম ইলিয়াইযেব পশ্চাৎ ও উদ্ধাদকে</p>
+<p>ঘটিয়া থাকে জযেণ্ট অৱাধিক পৰিমাণে সঞ্চালিত হুইতে থাকে ইখা "travelling-</p>
+<p>দৃঢ় হয, এবং তাঙাৰ সঞ্চালনে চেষ্টা, অথবা acetabulum" নামে আভাহত। পেশা</p>
+<p>গোডালা কিম্বা ট্রোক্যাণ্টাবে মাম্বাত করিয়া, সকলেব টনিক কাগ্যে প্রত্যপ্রটাকে ফেনুকৃশান্, এড্ডাক্শান্ ও ইন্ভাশানের পোজিশানে</p>
+<p>জযেণ্টে: মধ্যে কোনরূপ ধার্কা দিলে বেদনা</p>
+<p>বোধ হয় এই প্রাথমিক ক্রমেই সামান্ত বাথে, তাহাতে হাডেন মনেকটা এসেটা নউ</p>
+<p>বর্দ্ধমান ফ্রেক্নান্, এণ্ডাক্শান ও ইভার্ষা- লামেব বাহিবে থাাকয়া এবং প্ৰাষ্ঠানবাৰ্</p>
+<p>ণেৰ পোজিশান দেখা যায়। ইহাৰ হেতু লিগামেণ্ট গুলি কোগলীভূত ও ধ্বংস ১ইশা</p>
+<p>এই যে, তদ্বাবা লিগামেণ্টগুলি বিশেষত: ভিদ্প্রেদ্মেন্টের সাহায্য কবে। সমযে সমসে গ্র্যাণিউলেশানের একটা পুঞ্জ ক্যাভিটার কেন্দ্র</p>
+<p>হলিযো-ফিমোব্যালটী অতিশয শিথিল হইয়া</p>
+<p>পডে এবং জযেন্টেব আযতন সব্বাপেক্ষা হইতে অঙ্কুরিত হইয়া এই প্রক্রিয়াব সহাযতা</p>
+<p>অধিক হটথা থাকে এবং প্রত্যঙ্গ বিশ্রামেব করিতে পাবে। এসেটাবিউণাম ছিদ্রিত হইলে</p>
+<p>অবস্থায় থাকে। স্বস্থ শবীবে এসেটাবিউ- পেল্ভিসের অভ্যস্তরে টিউবার্কিউলাস্ এব-</p>
+<p>লামেব ভিতব দিয়া জয়েণ্টের মধ্যে বলপূর্ব্বক সেম্ হইবার সম্ভাবনা। পেল্ভিসেব অন্থি</p>
+<p>যদি থানিকটা জল প্রক্ষিপ্ত কবা যায়, তাহা সকল অষ্টিয়োফাইট সকলের সমাবেশে পুরু</p>
+<p>হইলে ঠিক ঐরূপ অবস্থা উৎপন্ন হয়। ফে ক- হয়, কিম্বা কেরিয়াসু হইযা পড়ে; সেপ্সিস্ খটিলে নিক্রোসিস্ও হটতে পারে।</p>
+<p>শান্ ও এব ডাক্শান্ কিস্তু সর্বদা পকাশ পায়</p>
+<p>CLINICAL HISTORY. - 75-</p>
+<p>না, কাবণ ম্পাইনেব লের্ডোসিস্ ধাবা ফে ক্- রাচর অল্পবয়স্ক বালক বালিকাদের এই রোগ</p>
+<p>শান্ এবং গীড়িত দিকে পেল্ভিস্ ঝুঁকিয়া হয়। রোগী থোঁড়োইয়া (limp) চলে;</p>
+<p>পঙা বশতঃ এব্ডাকৃশান আচ্ছন হইয়া পড়ে। হিপ, কিমা না-জয়েন্টের ভিতব দিকে ব্যথা</p>
+<p>পেশভিস্ ঝুঁকিয়া আসাতে পীড়িত প্ৰত্যঙ্গ</p>
+<p>দেখিতে একটু লম্বা বলিয়া বোধ হয়; কিন্তু অহতৰ করে। উত্ত ব্যধার কাবণ এই যে, উভয় জয়েন্টেই একই নার্ড থথা, এন্টিরিয়ার্</p>
+<p>হুটি প্রত্যঙ্গ মাপিলে সমান দেখিতে পাওয়া আইমার পারাটিক ও অব্টুরেটার ধারা</p>
+<p>যাইবে। স্পাইনের ল্যাটার্যাল্ জার্ভেচার্ supplied स्ट्रेज पारक। कथन कथन देशू-</p>
+<p>ঘটে; ইহাতে লামার্ কন্ভেক্সিটা আক্রাস্ক</p>
+<p>[ জান্সুয়ারি, ১৯০,০</p>
+<p>ভিষক-দৰ্পণ।</p>
+<p>থাইটি এব ডোমেণের উপর ফের্ব্ব কিন্তে দিকে থাকে এবং হুছ লেগটা এড্ডাকৃশানেব পোষিশানে আনিলে প্রত্যঙ্গন্বয়ের paralle-</p>
+<p>১ইবে। ইগতে লর্ডোসিন্ অস্তর্হিত হইবে lism সংরক্ষিত হইয়া থাকে। ফ্রেক্শানেব</p>
+<p>ও আক্রান্তদিকেব থাই ক্রমশঃ উথিত হইয়া</p>
+<p>যে এম্বেলে স্থাপিত হইবে, তাহাই তাহার পৰিমাণ নিরূপণ করিতে হটলে, স্থুত দিকের</p>
+<p>Fig. 180.</p>
+<p>Fig 185 - Positions in hip-joint disease (after the plan of Howard Marsh and Treves) A -e f, lumbar spine, b d, limb fixed in flexion and abduction-useless for walking B-e f, lumbar spine Patient corrects the condition in Figure A by curving the lumbar spine forward and rotating the pelvis on its transverse axis, thus making the femur point downward. The lumbar spine is curved laterally, the pelvis ascending on the sound side and descending on the affected side (apparent lengthening). c .- b d, limb fixed in flexion and adduction. D-e f, curve of lumbar spine to correct condition in Figure c (apparent shortening). ফ্রেকৃশানের পরিমাণ নির্দেশ কবিবে। ভুইটা</p>
+<p>সঙ্গে এবদেস সকল উৎপন্ন ১ইতে থাকে এন্টিবিয়ার স্থপিরিয়াব ইলিয়াক স্পাহনেব</p>
+<p>এবং একট একট জব ও সকাজীন অস্বস্থি উপর একটি সোজা কাঠি স্থাপিত কবিয়া</p>
+<p>প্রকাশ পায়। প্রত্যঙ্গের পোঞ্জিশন পবি-</p>
+<p>বর্ত্তি হয়; কারণ যদিও ফে ক্শান সংবক্ষিত তাহাব মধ্যস্থলের গহিত বাটট এঙ্গেলে আব একটা কাঠি বাখিলে দেখা যাইবে যে,</p>
+<p>হয, এবং এমন কি, বন্ধিত হয়, কিন্তু শেষোক্ত কাঠিটা শরীব-রেধাব সহিত সিশিত</p>
+<p>এড্ডাকৃশান ও ইন্ভার্শান নেই সঙ্গে দেখা</p>
+<p>পীর্জিতদিকে পেল্ভিস্ উঁচু হইয়৷ না হটয়া, তাহার দহিত একটা এলেল্ প্রস্তুত</p>
+<p>(931 করিতেছে ; ইহাতেই এব্ডাক্শানের পবি-</p>
+<p>উঠে, তাহাতে দুশ্তমান খন্মতা (apparent মাণ স্থিরীকুর্ত হইয়া থাকে। shortening ), ল্যাটার্যাল্ কার্ভেচাব্ এবং</p>
+<p>পীড়ার বৃদ্ধি সহকারে অন্ধি সকল বিস্তৃত-</p>
+<p>হুস্থ প্রত্যাদের এবডাক্শান্ ঘটে।</p>
+<p>কেন রপে আবুক্রাত হইরাপড়ে; ব্যথা বুদ্ধি পায়;</p>
+<p>যে এরপ পোজিশান ঘটে, তাহার কোন राखिकाल starting pain हहा। (गई ) मरखायबनक कार्रण निर्मिष्ट इन्न नारे; उद्ध জ্বামুয়ারি, ১৯০৩]</p>
+<p>নব্য-অস্ত্রচিকিৎসা-প্রণালী। সচবাচৰ আনেকে বলেন যে, ক্যাপ্দিউলের</p>
+<p>ডাক্শান ও ইন্ভার্শানেব ভাব ধারণ কবে। পেষ্টিবিয়ার ও আউটার অংশ াইাড়যা যায়,</p>
+<p>দেই সঙ্গে সেপ্টিক সাইনান্ সকল সমভাবে</p>
+<p>থাকিলে ভিসেবা সকলের এমিলয়েড পবি- এব সেই সঙ্গে ছোট ছোট এক্ষ্টার্ণাল্ বোটেটার পেশী সকলেব ইনফিল্টে শান্ ?</p>
+<p>বৰ্ত্তন ০ হেক্টীক্ জ্ঞব হইয়া মৃত্যু হটবার হুৰ্ব্বলতা সাধিত ২ওষাতে এড ডাক্টাৰ ও ইণ্টা-</p>
+<p>সন্তাবনা ৷</p>
+<p>যে কোন টেল্লেই স্টক না কেন, এক্ষি- র্ণাল্ বোটেটাবগুলি অবাধে সঞ্চালত হ ০-</p>
+<p>লোসিন হটয়া আবোগ্য সাধন কৰা ষাইতে য়াতে ঐরপ পোজিশান্ উৎপন্ন হয়। वरात्रम् उद्भन्न रहेत्न (बहे (द्रोकाग्हो-</p>
+<p>পাবে, কিন্তু এক্ষ্টেন্শান ধাবা প্রত্যকের বেৰ একটু সন্মুথে ও ভিত্তৰ দিকে টেন্সৰ</p>
+<p>অস্বাভাবিক পোষ্ট্রিশান্ সংশোধিত না</p>
+<p>কবিলে ডিফন্মিটা নিশ্চযই হইযা থাকে। ফেশিয়া ফিমোবিদেব ইন্সাশানেব অতি নিকটে সচরাচব তাহাব মুখ হয়।</p>
+<p>DIAGNOSIS.—ইহাৰ প্রথম ক্রমে</p>
+<p>ইহা ক্যাপ্সিউলেব সম্মুগ অ্বংশেন একটা ছিন্ত্র</p>
+<p>হাঁটুতে যে ব্যথা থাকে, তাহাতে ঐ সন্ধিব দিয়া এবাধে দাকে দৈ উপনীত হট্যা থাকে।</p>
+<p>পীডা বনিয়া ভুল হইতে পাবে। সেক্রো-</p>
+<p>ই'লয়াক পাঁডা হইতে ইহাব পার্থোকোব অথবা ক্যাপসিউলেব পশ্চাৎ অংশ হইতে বোটেটার পেশী সকল ও স্থপিবিয়ার গাট-</p>
+<p>বিষয়ে অতঃপব বর্ণিত ২ইযাছে। হিপ্- যাল্নার্ভের ধাবে ধারে আসিয়া উক্ত স্থানে</p>
+<p>कर्यण्डे नः क्वांस इटेल रय मकल स्वान माहे- বাহিব হইতে পাবে। কণন কণন এব্সেস্</p>
+<p>নাদ্ সাধাবণতঃ উদ্ভুত হয়, সেই সকল স্থানেব সকল ববাবর পশ্চাৎদিকে বিস্তৃত গ্র্টয়া</p>
+<p>কোন একটাতে যদি কোন সোয়াস এব- গুটিয়াল্ বিজ্ঞানে বাহিব হয, অথবা সমাুথ-</p>
+<p>সেদেব মুথ হয়, তাহা হটলেও ভ্ৰম হটতে ভাগে পিউবো ফিমোব্যাল্ লিগামেণ্টেব গায়ে</p>
+<p>পাবে। কিস্তু স্পাইনের এঙ্গুলার্ কার্ড্ডেচার্ গায়ে আসিয়া পুপাৰ্টন্ লিগামেন্টেব নিয়ে</p>
+<p>(मर्था (गल जवर (महे मन्द्र catifi हिश् मोड़ाव ফিমোব্যাল ভেসেল সকলেব অভাস্তব দিকে test movement সম্পন্ন কৰিতে পাৰিলে প্রকাশিত হটয়া থাকে। ক্রচিৎ টিউবার্কিউ</p>
+<p>সাজ্জন সহজেই বোগ নির্ণয় করিতে পারে। লাস প্রোসেস্ সোয়াস্ টেগুনের নিমন্থিত</p>
+<p>কিন্তু স্মবণ রাথা আবস্থাক, ছইটা অবস্থাই বার্শা পর্যাস্ত বিষ্ণৃত হটতে পারে। বাশা</p>
+<p>এক সঙ্গে থাকিতে পাবে। প্রত্যঙ্গটি যদি</p>
+<p>বাইট এঙ্গলে ফেনুক্স করিলে পেলন্ডিস্ সঞ্চা- জয়েণ্টেব সহিত প্রায়ই সংযুজ থাকাতে ক্ষাপার ট্রায়েঙ্গেলেব নিয়াংশে একটা এব সেন্</p>
+<p>লিতনা হয় এবং সেই অবৃষ্ঠায় নী-ফেব্লু উদ্ধৃত হয়।</p>
+<p>ক বিয়া ফিমার এবডাক্ট ও বাহির দিকে</p>
+<p>রোগের শেষ অবস্থায় হাড়ের ম ,টীব</p>
+<p>রোটেট করা যায় অর্থাৎ 'বোগী আসন ইরোষাণ, এবং ইলিয়ামের পশ্চান্তাগে স্থান-</p>
+<p>পিড়ি হইয়া শুস্থ থাইয়ের উপর আক্রাস্ত চ্যুন্তি ৰটাতে প্রকৃত থক্তা উৎপন্ন হয়।</p>
+<p>দিকের স্ট্দিয়া বসিতে পারে, ভাহা ইইলে</p>
+<p>হিপের কোনও পীড়াব্দর বুঝিতে ২ইবে। ইহাতে প্রত্যক্ষী অভিশয় ফে কৃশান্ এড - )</p>
+<p>ভিষক-দর্পণ।</p>
+<p>জিন্ফুয়ারি, ১৯০৩ मिमारवन (नरक अकृते encalpsuled अन-</p>
+<p>গোজা ও সরলভাবে বাথিনে। সম্ভবতঃ ইহাতে দেশ হইলে, প্রকৃত হেপ পীডা চহতে তাগব</p>
+<p>কিছু - র্ডোসিস্ উদ্ভনেব সহাষতা হইতে পার্থকা বুঝা কঠিন। (থাগী সর্বাদ। এন টা</p>
+<p>পাবে। কিন্তু পৈশিক আক্ষেণ যত শিথিল শুরুতর বাথা হইতে কট পায়, নেক টি'পলে</p>
+<p>হটযা আইদে, স্পাইনেৰ বক্ৰতা ততু অন্তুগ্ৰ বা টোক্যাণ্টাবের উপর আঘাত করিলে,</p>
+<p>হটতে পাবে: তবে যদি প্রভুত পরিমাণে সেই বাথা বাডিয়া উঠে। কিন্তু প্রকাগটা flexion থাকে, flexed প্রত্যন্ধটা বালিসে ধীরে ধীবে সঞ্চালন কাবলে বুঝা যাইবে যে,</p>
+<p>স্থাপনপুদ্ধক ভাহাব এক্সিন পথে exten ভযেণ্ট আক্রান্ত হয় নাই। sion ক্রিবে। কয়েক দিন পবেই flexion</p>
+<p>PROGNOSIS- হিপ পীডাৰ উপ-</p>
+<p>কমিষা যাইবে. ইহাৰ প্ৰহ প্ৰত্যঙ্গ ক্ৰমে যুক্ত চিকিৎসা হটলে, তাহাব প্রগ্নোসিদ</p>
+<p>ক্রমে হোবাইজন্ট্যাল</p>
+<p>পোজিশানে লইয়া নিতাস্ত অশুভ নয। তাবশ্য বোগীব সাধাবণ</p>
+<p>সাসিবে। এই সতৰ্কতা অবলম্বন না কবিলে, টিউবার্কিউলোসিস বা শহীবাংশেব কোন</p>
+<p>এক্ষ্টেনশান দ্বাবা কেবল লর্ডোসিস্ই উৎ-</p>
+<p>পন্ন হইতে দেখা যায় এবং ইণ্টা-আটিকিউ- প্রকাব টিউবার্কিটলাস পীডা হইবাব বিল্পষ</p>
+<p>অবহেলাবশতঃ এব্সেস্গুলি</p>
+<p>লার টেনশান হওযাতে, বাথা বুদ্ধি পাইযা সন্তাবনা ( যদি সেপ্টিক হটয়া পডে, তাহাহটলে</p>
+<p>থাকে। সেই সঙ্গে বোগীৰ সাধাৰণ স্বাস্থ্যেৰ পরিমিয়া, স্যাপ্রিমিয়া, ডেক্টিক ও এমিলযেড</p>
+<p>উপব বিশেষ দৃষ্টি বাথিবে, এবং কড লিভাব পীড়া প্রভৃতি গুৰুতর বিপদ ঘটিবাব সন্তাবনা।</p>
+<p>অযেল ও সিধাপ ফেবি আয়োডাইড ব্যবস্থা ধৰ্বতা বা এঙ্কিলোসিন জন্ত বিশেষতঃ</p>
+<p>কবিবে । গুরুতর লক্ষণ সকল অদুশু হইলে, শেষোক্ত অবস্থা দুষিত পোজিশানে হটলে,</p>
+<p>বোগী যাহাতে চলিয়া ফিবিয়া বেডাইতে পারে, যদিও প্রতাঙ্গটী অকর্ম্মণা হটযা পড়ে, তথাপি</p>
+<p>তজ্জন একটা Thomas's hip splint</p>
+<p>দিবে ৷ ইহা দেও ইঞ্চ প্রস্থ একটা লৌহম্বারা সাজ্যাতিক কোন যল ফলিতে পাবে না।</p>
+<p>TREATMENT- Abatsa fit-</p>
+<p>গঠিত, সেই লৌহখণ্ড এক্রিলা হইতে বার্কিউলান লিশান সকলেব যেরপ চিকিৎসা</p>
+<p>জামুব নিয়দেশ পৰ্য্যস্ত লম্বিত থাকিবে। করিতে হয়, সেই অমুসাবে হিপ পীডাবও</p>
+<p>শরীরের ভিন্ন ভিন্ন কার্ডে যাহাতে ইহা চিকিৎসা করা হয়। প্রথম অবস্থায একটা</p>
+<p>লাগিয়া যাষ, তত্বথোগী করিয়া ইহা নির্দ্মিত Liston's splint প্রয়োগ করিয়া, প্রত্যেক-</p>
+<p>হয়। নিপলম্বয়েব সমতলে এবং থাইয়ে ও টীকে বিশ্রাম দিতে হটবে; অথবা স্থাও-</p>
+<p>কাফে সংলগ্ন করিবার<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">1</a></sup> জানুয়ারি, ১৯০৩]</p>
+<p>নব্য-অন্ত্রচিকিৎসা-প্রণালী।</p>
+<p>(जत flexed (शांकिमारन ठिक मध्यश इस,</p>
+<p>তাহা হইলে এই পীডাব প্রথম ও অধিকতর</p>
+<p>Fig. 181. Fig 181 - Thomas's posterior splint. ষাতায়াত কবিতে পাবিনে। বোগেব প্রবন সমন্ত লক্ষণ অদুশ্ৰ হইলে, তাহাব পর চয় মাস পর্য্যস্ত এই যন্ত্র ধাবন কবা আবগ্রক। মদি ইহা একপ নোষাই য়া লওমা যায় যে, প্রত্য-</p>
+<p>Fig. 183.</p>
+<p>Fig. 183 .- Wyeths' combination method.</p>
+<p>যাতনাকব অবস্থাতেও ব্যবস্থৃত হইতে পারে।</p>
+<p>তাহাব পৰ বিশ্বামের ফলে muscular spasm (यमन कमिय' आहेएन, (जमनहे splint</p>
+<p>ক্রমে ক্রমে সোজা করিয়া লইবে; তাহা হই-</p>
+<p>লেই প্রত্যঙ্গ অবশেষে সম্পূর্ণ সোজা হইবে।</p>
+<p>এবদেশ হইলেই এণ্টিদে স্টিক প্রক্রি-</p>
+<p>যায় তাহা চিরিয়া দিবে ও ডে়েণ করিবে;</p>
+<p>অথবা ট্যাপ্ কবিয়া তন্মধ্যে আরোডোফর্শ্ব</p>
+<p>ইমাল্শান্ ইন্জেক্ট কবিতে হটবে। বিশ্ৰাম</p>
+<p>সর্বালীন চিকিৎসাসম্বন্ধে পুর্ব্বে</p>
+<p>সকল নিয়মের কথা বলা চইয়াতে.</p>
+<p>- 9.47</p>
+<p>সমন্তই পালন করা আবন্তাক।</p>
+<p>রোগের</p>
+<p>গতি প্রথম ক্রমেই ধর্ম করিবার নিসিন্ত এপি</p>
+<p>Fig. 182. Fig. 182 -- Sayre's long splint.</p>
+<p>রিয়ার প্রক্রিয়ার কিমারের মাধার এক্সি-</p>
+<p>ভিষক-দর্পণ।</p>
+<p>জামুয়ারি ১৯০৩ শান প্রভৃতি অধিকতব বিস্তুত অস্তোপচাব</p>
+<p>গন্তবপর দেখা গেলে সাইনাস্গুলিকেও ইন্- কবিতে হটবে। সকল স্থানে দীর্ঘকাশব্যাপী</p>
+<p>সিশানেব ভিতব আনিবে, এবং সকল অব- চিকিৎসা অসম্ভব বা অসাধ্য, যথা দবিদ্র-</p>
+<p>স্থাতেই সেগুলি উন্মুক্ত কবিয়া স্ক্রেপ্ কবিতে</p>
+<p>ಶಶेरत। এসেট। विडेलाम् निछुडका% आकास्ट দিগের মধ্যে তাথবা যে সকণ বোগীব সাধা-</p>
+<p>হটলে, হাডেব মাথাটী দূৰ কৰিবে ৷ পোষ্টি রণ স্বাস্থ্য ও শক্তি কম্। সেই স্কল স্থল ঐরপ চিকিৎসা বিশেষ হিতকর।</p>
+<p>রিযাব প্রক্রিয়ায় ডেপেজ বিষযে সর্বাপেক্ষা</p>
+<p>সমূল মাথাটী কাটিতে হইলে, আপার এপিফিসিশ</p>
+<p>আদক স্থানধা পাওয়া যায়। অবশু দেখিবে অনেকটা নষ্ট কবিতে হয়। এহজন্ত ফিমাব</p>
+<p>যে, বোগীৰ সাধাৰণ অবস্থা খুব থাৰা হয় অচিরে ধর্ব হইয়া পডে এবং তাহাব পূর্ণ</p>
+<p>নাই, এবং প্রত্যঙ্গটী ব্যবহার্য। বাথিবার</p>
+<p>বিশেষ আশা আছে , অতথা চিপ্ৰু জযেণ্টেব পবিবৃদ্ধি হয় না। এই সকল কাৰণে এবং</p>
+<p>ভিতব দিয়া এম্প্রটেশান করিবে। দোষ পেল- আরও অধিকাংশ স্থলে, বিনা অপাবেশানে ক্ষতিপূবন সম্ভবপৰ বালযা এই ন্যনস্থা। এক</p>
+<p>चिम श्रां ह निसु ठ इडेल, जाशरा यति जक् কালে যাহা খুব সাধাবণ ছিল, ক্রমে ক্রমে</p>
+<p>সিশানেব পব প্রত্যঙ্গটা চকাল হটয়া পড়ে,</p>
+<p>কিশা যদি অষ্টিনোমায়েলাইটিন দেখা যায়, তাহা বহিত হইতেচে এবং তাচাব স্থানে</p>
+<p>তাহা ২০লে এম্পুটেগান একাস্ত আবশ্বক। পুরাতন প্রথা প্রবর্ত্বিত চইতেছে।</p>
+<p>এক্সিশানের পরও সাইনাস বহিয়া গেলে কথন কথন মাথাব কিষদংশ বক্ষা কৰিতে</p>
+<p>এবং এদেটাবিউলাব ক্যাভিটী পর্যাস্ত বিস্তৃত পাবা যায়। যে স্থানে ইহা সন্তব, তথায ইহা অবশ্য কবিতে চেষ্টা কবিবে। সন্মুখ</p>
+<p>হইলে, তাহা হইতে প্রচুব পূঁষ নির্গত হইতে</p>
+<p>ণাকিলে, এম্পুটেশান্ কবিতে হঠবে। এই হইতে জয়েণ্ট উন্মুক্ত কবিষা, তাহাব অভ্যন্তব অবাধে curette ও হাড় scrape ক্ৰিতে</p>
+<p>অস্ত্রোপচাবে প্রায়ই উৎকৃষ্ট ফল পাওয়া যায় হয়। নেকের সম্মুখ চইতে ঘনীভূত টিস্থ</p>
+<p>এবং বোগীব অবস্থাব দ্রুত উন্নতি হুইয়। সর্বদাই দুব কবা আবশ্রত, তাহা হউলেই</p>
+<p>থাকে। এন্টাবয়ার racquet প্রক্রিয়াষ এপিফিসিয়্যাল লাইন বাহিব হইয়া পাঁড়বে,</p>
+<p>অঙ্গচ্ছেদ কৰাই সৰ্ব্বাপেক্ষা স্থবিধাজনক</p>
+<p>উপায়। এবং তাহার ভিতব পর্য্যস্ত অনুসন্ধান করা ষাইবে, এই কৌশলে থৰ্ব্বতা ও অসম্পূৰ্ণতা রুদ্ধি ও পোষণ অনেক পরিমাণে পরিহাব</p>
+<p>DISEASE OF THE SACRO-</p>
+<p>ILIAC JOINT. করা যাইতে পারে। পরবর্ত্তী ক্রমে বিশেষতঃ র্ষটিয়্যাল বিজ্ঞানে</p>
+<p>বয়:প্রাপ্তদিগেব এই জয়েণ্টের টিউবাকি- বা ট্রোক্যাণ্টারের পশ্চাতে সাইনাস্ হটলে,</p>
+<p>উলান্ পীড়া সচরাচর অধিক দেখা যায় ;-- পোষ্টিরিয়ার প্রতিয়ায় এক্সিশান করা ভাল।</p>
+<p>শিশুদিগের ধুব বিরল। সাইনোভিয়াল</p>
+<p>মেম্ব্রেণে ইহা আরম্ভ হইতে পারে; কিন্তু মাথাটী যথন ক্ষয়িত ও স্থানচ্যত হইবার</p>
+<p>সচরাচর পেল্ভিসের অস্থি সকল বিশেষতঃ সম্ভাবনা, তথন সচরাচর এইটাই সহজ উপায়।</p>
+<p>নব্য-অন্ত্রচিকিৎসা-প্রণালী। জারুয়ারি, ১৯০৩ ইলিয়ামে কোন দোষেৰ স্থচনা ২ইয়া পীড়া</p>
+<p>গ্রয়েণে অথবা ানয়াভিমুথে পেল্।ভসের মধ্য বিস্তুত হয়। অভাত টিউবাকিউলাস পীঙা</p>
+<p>किया डेकिरमा (ब्रेकेग्रेल कमा मरमा बाहिव इडमा</p>
+<p>পডে। ‘শেষোক্ত অবস্থা অতীব সঞ্চটকর; যেমন, ইহা 🕈 সেই কপ। Clinical Signs -- পৃষ্ঠেব নিয়াংশে ব্যথা</p>
+<p>ৰাৰণ ইহা গবা সেপ্টিক্পদাৰ্থ প্ৰবেশ ९ (मोर्व्यना (राध ; फाँछांटेल, ठलिल, टॉांठ-</p>
+<p>লাভ কবে।</p>
+<p>Diagnosis-गांगाहिका, १२ भीड़ा अ বার বা কাশিবাব সময় তাহা বাড়িয়া উঠে,</p>
+<p>স্পাহনাল্ পীডা হইতে ইহার পার্থক্য করা কাৰণ, এই সকল ব্যাপাবে এব্ডোমেনেব</p>
+<p>আবশ্রক। সায়াটিক। হইলে ব্যথা গ্রেট পেশী সকলেব হঠাৎ কাজ আবস্ত হয় এবং</p>
+<p>সাযাটিক্ সায়ুব গণ্ডিপথে উক্তব পশ্চাতে নিয়ে ইলিয়াম আক্কুই হইতে থাকে : ইহ'তে</p>
+<p>ছুটেযা আঁইনে। দেই স্নায়ু টিপিশে টাটানি বোগীৰ ৰড়ই কণ্ঠ হয়, যেন তাহাৰ পেল্ভস্ ङाकिया हुर्ग ३३ ७० ० लिला । लाखा (म आल</p>
+<p>বোধ হয়, দেখিতে প্রত্যঙ্গটী বড বালয়া বোধ কর্ড্ সন্ধিব সন্মুথ দিয়া চালয়া গিগাছে বা । যা,</p>
+<p>হণ না এবং পেল্'ভক্ ক্রেষ্টগুলিকে একর</p>
+<p>সঞ্চাপত করিলে, বাথা অন্তুত হয় না। গ,টিয়ালৈ বিজ্ঞান এবং নিয়ে পাথে বাগা</p>
+<p>া১প্ জয়েণ্টেব পীঙা হইতে এই প্রভেদ যে, প্রকাশ পায়। পেল্ভিদ্ অনড়না কবিলে,</p>
+<p>পেল্ভিদ্ াস্থৰ কাৰ্যা উৰু সকল দিকেই প্রতাঙ্গের সঞ্চালনে বেদনা বোধ হয, ইন্ত-</p>
+<p>অনাযাসে সঞ্চালিত কবিলে বেশী কোন মিনেট্ অস্থি সকলেব এক তা সঞ্চাপন অথবা</p>
+<p>কষ্টই হয় না। হিপ্ ডিজিজে পেল্ভিসের তাহাদের পৃথক্ কবিবাব চেষ্টা দ্বানাই ব্যথাব</p>
+<p>সঞ্চালনেও কোন কষ্ট হয় না। হিপ্ ডিজি- অন্তিত্ব ও স্থান নিরপিত হটতে পাবে।</p>
+<p>জেব পবিণত অবস্থায় দৃশ্রমান বা প্রকৃতই বোগী সেই দিকেব উপর ভব দিয়া দাঁডাইতে</p>
+<p>থব্বতা ঘটে, কিন্তু এই পীড়ায় সে দোষ পাবে না; চলিবার সময় থোঁডাইয়া চলে;</p>
+<p>কদাপি দেখা যায় না৷ স্পাইন্ও পেল্ভিস্ কিশ্বা যটি সাহায্যে চলিতে পাবে, শবীব</p>
+<p>সাবধানে পৰাক্ষা করিলে, স্পাইন্তাল পীড়াব সমুখে ঝুঁ কিয়া পড়ে, দেখিলে বোধ হয যেন তাহাব আক্রান্ত দিক একটু লম্বা হটয়াছে,</p>
+<p>সহিত পাৰ্থক্য ৰুঝা যাইবে। কিন্তু এণ্টিবিযার স্থপিবিয়ার স্পাইন হটতে</p>
+<p>Prognosis—সব্দা অশুভ বলিয়া</p>
+<p>কাথত হটলেও যদি এসেপ্সিস্বক্ষা কবা ইন্টার্ণাল ম্যালিয়োলান গ্যাস্ত মাপিলে তাহা</p>
+<p>যায়, তাহা হইলে অশুভ নতে, সেপ্সিক্ প্রকৃত নয় দেখা যাইবে। ইহাব কাবণ এই</p>
+<p>প্রবেশ লাভ করিলেই বিপদ্ ঘটিয়া থাকে। যে, সমগ্র ইন্তমিনেট্ অস্থি নিম্নে ও সম্মুথে ঝুকিয়া পড়ে। সিন্কণ্ড্রোসিসের স্থানটাতে</p>
+<p>বালিকাবা এই রোগে আক্রাস্ত হইলে, ভাুহা-</p>
+<p>দের পেল্ভিস্ বিষ্ণুত এবং প্রসবে কষ্ট প্রায়ই ফুলো কাঁপাও টাটানী অরুভূত হয়। াকছুকাল পরে তথায় এব্সেস্ থেণা দেয়।</p>
+<p>হইতে পারে। শেই সকল এব সেদু কখন সন্ধির নিকট,</p>
+<p>Treatment- अधरम कारम. मन्दूर्ग কখন বা উদ্ধে লাম্বাঙ্গ প্রদেশে, কখন সন্মুথে।</p>
+<p>বিশ্রাম করিতে দিবে; সেই সঙ্গে চামড়ার</p>
+<p>্র জান্মারি, ১৯৭৩</p>
+<p>ভিষক-দর্পণ।</p>
+<p>XXIV. OPERATIONS ON ক্যাপ ও স্পি ত বা পাষ্টার হাবা পেলাভন্ অনড রাখিবে এবং রোগীর সাধাবণ ত্বাস্থ্যের</p>
+<p>BONES AND JOINTS. প্রতি বিশেষ দৃষ্টি বাখিবে। এই সঙ্গে local</p>
+<p>আধুনিক সাজ্জন, নিম্নলিখিত তিনটা অপারে- counter irritation ও আৰম্ভক হইতে</p>
+<p>শান বুঝিষা থাকেন, থাবাপ পোৱিশানে</p>
+<p>এব্সেম্ উৎপন্ন হইলে অবাধে পারে ৷</p>
+<p>এবং প্রোব, দিয়া</p>
+<p>এক্লিলেন্ড প্রত্যঙ্গ সবল করিবার নিমিত্ত চিরিয়া দিবে;</p>
+<p>যদি</p>
+<p>কিথা অন্থিময়ডিফন্মিটার সংশোদন, অথবা পীড়িত অস্থি জানা যায়,</p>
+<p>তবে তাহা</p>
+<p>কোন ফ্র্যাক্চাবেব দুষিত সংযোগেব প্রতি- চাঁচিয়া বা কাটিয়া লইবে এবং পিযোক কাকলিক এসিড ছারা সেই সকল স্থান</p>
+<p>কাব জন্ত অস্থি ছেদন। লিনিয়াব অষ্টিয়ো- মুছাইয়া দিবে।</p>
+<p>পীড়িত স্তল ধৰিবাব</p>
+<p>টমীতে অন্তিখানে এক স্থানে ট্রানসভার্ষ</p>
+<p>ভাবে বিভক্ত কৰা হয়। কিউনীযন্ম অষ্টিযো- জন্ত সময়ে সমযে পোষ্টিরিযার স্থুপিবিযার</p>
+<p>টমাঁতে কোন অস্থিব ত্রিকোণ অংশ দুবাঁক্বত স্পাইনেব নিকটে ইলিয্যাক ক্রেষ্টেব পোষ্টি-</p>
+<p>হটয়া থাকে ৷ অষ্টিযোটমা একখানি কবাত রিয়াব্ অংশ কাটিযা ফেলিতে হয়। একটা ভাটিক্যাল ইন্সিষাণের ভিতব দিয়া চিজ্জেল বা</p>
+<p>কিশ্বা অষ্টিযোটোম দাবা সম্পাদিত হয়।</p>
+<p>করাতে গুঁডা উৎপন্ন হয়, উণ্ডের অভাস্তরে টে ফাইন্ ধারা এই কার্য্য স্থসিদ্ধ চইতে পাবে।</p>
+<p>বায়ু চালিত হয, এবং টিস্থ সমূহ প্রভূত-</p>
+<p>Fig. 184.</p>
+<p>184-Adam's large saw</p>
+<p>Fig</p>
+<p>Fig. 185</p>
+<p>Fig.</p>
+<p>185 -Osteotome.</p>
+<p>Fig. 186.</p>
+<p>Fig. 186.-Rawhide mallet. জানুয়ারি, ১৯০৩ ]</p>
+<p>नग-अञ्चिहिकिৎमा-अर्थाली। পরিমাণে 🏟ত বিক্ষত হইয়া থাকে। অধি</p>
+<p>বদাইবে এবং ফিমাবের এক্সিদের অভিমুখে</p>
+<p>উদ্ধদিকে এক ইঞ্চ দীর্ঘ একটা ইন্সিশান কাংশ সাৰ্ব্ধন সেই অন্ত বাটালা বা অষ্টিয়ো- টোম পছল करतन । अष्ठिरशाটোম इवे मिक</p>
+<p>কবিবে তি এই উণ্ডের নিয়কোলে এবং হইতে পাতলা হইয়া আসিয়াছে। বাটালা</p>
+<p>এপিফিসেব আধ ইঞ্চ উদ্ধে শাফ টের সহিত</p>
+<p>বাইট. এক লে একটা অষ্টিয়োটোম্বসাইবে। এক দিকে সোজা এবং</p>
+<p>পৰ দিকে ক্ৰমে</p>
+<p>একটা মালেট বারা অষ্টিযোটোমের উপর পাতলা হইয়া আসিয়াছে।</p>
+<p>OSTEOTOMY FOR GENU</p>
+<p>কয়েকবার আঘাত কবিবে; তাহার পর VALGUM (Macewen's opera-</p>
+<p>এটিয়োটোমেব বাঁটটী ধরিয়া, একটু তুলিয়া tion). এই অপাবেশানে একটা স্কাল্লেল,</p>
+<p>কয়েকবার নাড়িবে,</p>
+<p>ত্যাহাত</p>
+<p>অন্তির কয়েক কোড়া হিমপ্টেটিক ফদে প্ৰ, নানা</p>
+<p>ছেদটা একট বিস্তুত</p>
+<p>হইবে ৷</p>
+<p>অবোর আকারের অষ্টিয়োটোম, একটা ম্যালেট ও</p>
+<p>অষ্টিয়োটোমে</p>
+<p>মাথিবে;</p>
+<p>কয়েকবার একটা স্থাও ব্যাগ আবশ্যক। স্থাও ব্যাগ, এগেপ্টিক তোয়ালে জড়ত হওয়া চাই।</p>
+<p>রোগী পীড়িত-দিকে একটু কাত হইয়া চিত হইয়া শয়ান থাকিবে; পীড়িত দিকের লেগ কিয়ৎ পারমাণে উকর উপব এবং উরু পেল্ভিসের উপব flexed থাকিবে। সেই সঙ্গে প্রতাঙ্গটা তাহাব আউটাব সাফে সে</p>
+<p>Fig. 187. নাস্ত রাখিতে হইবে। আদকে স্তাও ব্যাগটা</p>
+<p>Fig. 187.-Osteotomy of the শব্যা ও একৃষ্ট্রীমিটীর মধ্যে অস্ত্রোপচাবের right femur in a case of knock- স্থানের ঠিক নীচের দিকে ঠেলিয়া দিতে knee: A B. epiphyseal line; C, হুইবে। জান্থুর ফ্রেকৃশানে পোপলিটিয়াল section of Macewen; D E, section ভেসেলগুলেকে শিাথল করিয়া দেয় এবং of Ogston. তাহাদিগকে আম্বাত ২ইতে রক্ষা করে।</p>
+<p>শাবাব তাহা পুর্ব্বোক্তরপে নাড়িবে। এই- দক্ষিণ পদে অপারেশান করিতে চইলে,</p>
+<p>রপে যতকণ না আন্থর এক-তৃতীয়াংশ সাৰ্ব্যন সেই পায়েব গাহিবে দাঁড়াতবেন;</p>
+<p>কাটিয়া যায়, ততক্ষণ এইরপ</p>
+<p>করিতে বাম পদে করিতে হুইলে বাম হিপের নিকট</p>
+<p>থাকিবে। অষ্টিয়োটোম দুটুরপে বদিয়া দণ্ডায়মান হইবেন। জামুর অভ্যস্তর দিকে</p>
+<p>গেলে, তাহা খুলিয়া একটা মপেক্ষাঁকুত ইনার কণ্ডাইলের এড.ডাক্টার টিউবার্কেলের</p>
+<p>ছোট অষ্টিয়োটোম ব্যবহার করিবে। অন্থির লম, খে এবং ফিমারের প্যাটেলারু আটি-</p>
+<p>দি-তৃতীয়াংশ ছেদিত ২ইলে অষ্টিয়োটোম্ কিউলার সাকে সের উর্দ্ধ কিনারার সমতলে ইৰলিখান করিবে : আতি পর্যায় চুরিকা</p>
+<p>बलिया गठेरा । (गठे फिरामन छेनन अकडे</p>
+<p>্ জান্যুয়ারি, ১৯০৩</p>
+<p>ভিষক-দর্পণ। ভিজা এণ্টিসেপ্টিক গত স্থাপন করিবে,</p>
+<p>এই অস্ত্রোপচার কচিৎ 'দাংঘাতিক a11 এবং বলপুর্বেক এড্ডাকৃশান দ্বারা ফিমাবের</p>
+<p>হটতে দেখা গিয়াছে। জ্ঞাক্চার কবিবে ৷ উগু সেলাই, বাঁ তাহাব</p>
+<p>OGSTON'S OPERATION .--</p>
+<p>এই অপারেশানে এডামেব করার্তি দারা</p>
+<p>হণ্ট.র্ন্যাল কণ্ডাইলটা তিষ্যকৃভাবে ছেদন</p>
+<p>কৰা হয়। ইহাতে নী সোজা কবিতে পারা</p>
+<p>ষায়। এই প্রক্রিয়ার বিরুদ্ধে এই মাত্র বলা</p>
+<p>ষাইতে পাবে যে, ইহা দ্বাবা না-জয়েণ্ট</p>
+<p>উন্ম ক্ত হয় এবং দেই গছৰৰ অক্সাধিক পার-</p>
+<p>মাণে বক্তে ও হাড়েব গুডায় পূর্ণ হইয়া</p>
+<p>পডে। মার্কিউয়েনের অপারেশান্ নিশ্চয়ই</p>
+<p>নিবাপন ।</p>
+<p>OSTEOTOMY FOR A BENT</p>
+<p>TIBIA --- নক্-নার অস্তোপচাবে যে সকল</p>
+<p>Fig. 188.</p>
+<p>অস্ত্র আবশ্যক, ইহাতেও সেই সকল Fig 188 .- Macewen's operation</p>
+<p>টিবিয়া</p>
+<p>ট্ান্সভাৰ্শ বা</p>
+<p>দ্বকার হয়। for genu valgum; the chisel is</p>
+<p>ওব লিক রপে বিভক্ত অথব। একটি ত্রিকোন held in the line for striking with</p>
+<p>আকাৰ অপ্ৰাটিয়া লওয়া হয়। ওবলিক mallet : the arrow shows the direc-</p>
+<p>ইনাসশান সক্ষোৎকৃষ্ট।</p>
+<p>টিাবয়াল কার্ডের in which the tion chisel is</p>
+<p>কন্ভেক্সিটি ভিতর দিকে হঠলে হাডথানি levered up and down so as to</p>
+<p>উদ্ধ হইতে নিয়াদকে এবং সম্ম হইতে make a wide gap in the bone</p>
+<p>পশ্চাাদ্দকে কাটিবে। কাৰ্ডাট সশ্বপ দিকে (after Barker).</p>
+<p>হটলে, অন্তিখানি উন্ধ চইতে নিমাভিমুখে আব নিঙ্গাশনের জন্ত ডে.পেজ বাবহাব</p>
+<p>এবং ভিতর হইতে বাহির দিকে হাড়থানি করিও না, কিন্তু তাহা এণ্টিদেপ্টিক প্রক্রিয়ায়</p>
+<p>চেদন কবিবে। ফিবিউলাব কচিৎ হস্তাৰ্পণ ছে দু করিবে, সমগ্র পা কটন জড়িত রাখিবে</p>
+<p>কবিণত হয়। অষ্টিয়োটমার পর ফ্রাক্চারের जर खेरेन পर्याख झाहि। व खाछ भातिन</p>
+<p>মত চিকিৎসা করিবে। ডে.সিং স্থাপন করিবে। ছই সপ্তাহে এই</p>
+<p>OSTEOTOMY FOR FAUL- ডেসিং খুপিয়া দেওয়া যাইতে পাবে।</p>
+<p>TY ANKYLOSIS OF THE HIP তর্থন তাওে ব্যাগ্ দিয়া উরুর ব্র্যাকচারে</p>
+<p>JOINT-প্রত্যাঙ্গর ধারাপ অথবা অন্থ- যেমন করা হয়, সেইরপে চিকিৎসা করিতে</p>
+<p>বিধান্দনক পোন্দিশানে এত্বিলোসিস্ হইলে হটবে। বিত এক্ষ্টেন্শান ব্যবহার করিবে তাহা সোলা করিবার নিমিত্ত এই অপারেশান্ জান্ময়ারি, ১৯০:০ ] 🛛 কৃমি বিকার কি কলেরা 🔋</p>
+<p>থাকিতে হয়। ফিমাবের নেক. কবিতে হয়।</p>
+<p>কোন কোন স্থলে একটা</p>
+<p>অপবা স্ঞাল্য জযেণ্ট পাটবাব আশা কৰা হয়;</p>
+<p>ট্রোক্যাণ্টাবম্বরের নিয়ে তাহার স্লাকটের কিন্দ্র অধিকাংশ স্থলেট সার্ক্সনকে একষ্টেন- ভিতব দিয়া অষ্টিয়োটমী</p>
+<p>করা বাইতে শানেই স্বস্থায় এছিলোসিন পাইয়াই সন্তুষ্ট পারে।</p>
+<p>ক মি বিকার কি, কলেরা ?</p>
+<p><em>Scan pages 18–33 of the <a href="https://www.indianculture.gov.in/rare-books/title=ভিষক_-_দর্পণ,_খন্ড_১৩/nid=2677667">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p27-1">
+<p>আড়ন্তাবে ব্যাগের মধ্যে স্থাপিত করিয়া, াওয়েট এক্সটেন্-</p>
+<p>তিনটা খণ্ড ইহাতে সংযুক্ত থাকে। দেহে ও শান দিতে হইবে। এই উপাযে তথু যে,</p>
+<p>প্রত্যাদে মুচ্ভাবে আবদ্ধ থাকে ৷ স্বন্থ পদের</p>
+<p>জ্তায় একটা প্যাটেন্ (খড়ম্) সংলগ্ধ বিশ্লাম দেওয়া হয়, এমত নহে, ডিফন্মিটাও নিবারিত হটতে</p>
+<p>করিবে, ষাহাতে আক্রাস্তঅঙ্গ মাটি ম্পূর্ণ</p>
+<p>ফে কৃশানের</p>
+<p>পারে ৷ אוֹגעויי אוזושיבלנה מוכוש לואי אויי אונה אונה : שוו גווא שווה אולא&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. আত্মহত্যার অভিপ্রায়ে গলা কাটা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. আত্মহত্যার অভিপ্রায়ে গলা কাটা
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. কৃমি বিকার কি কলেরা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. কৃমি বিকার কি কলেরা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
