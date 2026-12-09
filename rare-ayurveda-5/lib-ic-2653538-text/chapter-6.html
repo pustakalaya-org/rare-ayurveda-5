@@ -1,0 +1,897 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2653538-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. ম্যালেরিয়া - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. ম্যালেরিয়া
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্ব্বেদ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+বর্ষ-প্রশস্তিঃ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-আশ্বিন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. বায়ু পিত্ত, কফ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. বর্ত্তমান আয়ুর্বেদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. বৈত্যের কথা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. ম্যালেরিয়া
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. ম্যালেরিয়া
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 ম্যালেরিয়া
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. আয়ুৰ্বেদীয় চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. বাঙ্গালীর স্বাস্থ্যহীনতার মূলতত্ত্ব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সিদ্ধ-প্রদ মুষ্টিযোগ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. আয়ুৰ্বেদে শল্য চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. জব্যগুণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. আয়ুৰ্বেদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. প্রসূতি চর্য্যা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. শিশুচধ্যা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. নিদানপরিশিষ্টং
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 ম্যালেরিয়া
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: ম্যালেরিয়া<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 ম্যালেরিয়া<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>A .In the set [ কবিরাজ জীতারিণীচরণ সেন গুপ্ত বিভারত্ব ] Windows Land Por P. S in Sector</p>
+<p>REAR STATES AND</p>
+<p>উৎপত্রি।-- সাধারণতঃ মালেরিয়া-বিষ</p>
+<p>ম্যাগেরিয়ার উৎপত্তি সৰন্ধে আধুনিক তুণপর্ণাদিযুক্ত ভূমি হইতে উদ্ভত হয়। গ্রীশ্ম</p>
+<p>মত। -- ১৯০০ গ্রী: জ: লগুন ফুল অবট্টপিফেল প্রধান কেনের ক্ষেত্রস্থ, লতা, গুল্ম, তুণপর্ণাদি, fuferer (London School of Tropi- বৃষ্টি কিন্ধা নদীর বস্তাতে ভবিয়া পচিতে থাকে cal Diseases) fas ofsticon (8. 00 এবং তৎপরে জল অপসারিত হইলে স্থ্যের</p>
+<p>প্রকার জীবাণু বিশেষ (parasite) এই রোগের উত্তাপে এই সমুদায় গলিত দ্রব্য হইতে এই</p>
+<p>স্টির কারণ: এই জীবাণু কোন জমে মন্ত্র্য ম্যালেরিরা-বিষ উৎপন্ন হয়; এই সময় ষতই</p>
+<p>দেহে প্রবেশ লাভ করিলে মালেরিয়া আরের স্থ্যের উদ্বাপ বৃদ্ধি হয়, ততই ম্যালেরিয়া</p>
+<p>লক্ষণ সকল প্রাকাশ করিয়া থাকে। এনো- বোগের প্রকোপ চইয়া থাকে। স্থানীয়</p>
+<p>ফিলিস (Anopheles) জাতীয় মশক এই উত্তাপ ৩০ ডিগ্রীর (ফেরেন হীট) কম হইলে,</p>
+<p>ম্যালেরিয়া বিস্তারে ধথেষ্ট সহায়তা করে। কলাচিৎ ম্যালেরিয়া-বিষ জন্মাইতে পারে।</p>
+<p>বে কোন কারণে এই মশককলবুদ্ধি প্রাপ্ত হয়. এই মালেরিয়া বিষ জলীয় বাষ্প (moisture)</p>
+<p>সেই সকল কারণেই ম্যালেরিয়াও বৃদ্ধি প্রাল্প সাহচর্য্যে প্রসারিত হয়: জলীয় বাপ্প অতি-</p>
+<p>হয়, এবং ম্যালেরিয়া বুদ্ধি প্রাপ্ত হইলে মশক- রিক্ত চইলে, এই বিষ শোষণ করিয়া লয়,</p>
+<p>কুলেরও সংখ্যা বুদ্ধি হইয়া থাকে। এই স্বভরাং ম্যালেরিয়ার প্রকোপ হইতে পারে</p>
+<p>ম্যালেরিয়া জীবাণু দেহ মধ্যে প্রবেশ করিয়া না। আবার যদি এই জলীয় বাম্প না থাকে.</p>
+<p>কতিপন্ন দিবসের মধ্যে অব উৎপন্ন করিয়া তাহা হইলেও ম্যালেরিয়া-বিষ জন্মাইতে পারে</p>
+<p>প্রচ্ছন্নভাবে শরীরের মধ্যে অবস্থিতি করে; না। এখন দেখা যাইতেছে যে, প্রথম</p>
+<p>ঔষধ প্রয়োগ ইত্যাদি দ্বারা জীবাণু সমূহ সম্পূর্ণ তৃণপর্ণাদিযুক্ত ভূমি; দ্বিতীয় কিছুকাল স্থায়ী</p>
+<p>রপে ধ্বংস প্রাপ্তানা হইলে অল্প বা বহুদিনের হাৰ্য্যের কিরণ: তৃতীয়, যথাপরিমাণ জলীয়</p>
+<p>মধ্যে পুনরায় জর উৎপন্ন করিয়া থাকে। বাষ্প, এই তিনটীর সমবায়ী কারণে ম্যালেরিয়া</p>
+<p>এদেশে সচরাচর ছই জাতীয় মশক দেখিতে বিষ উৎপন্ন হইরা থাকে।</p>
+<p>পাওয়া যায়; এক জাতীয়কে কিউলেকস এই বিষ নিঃখাদের সহিত ফুদফুদ ও</p>
+<p>(culex) এবং অপর জাতীয়কে এনোফিলিস পাকাশয় এবং সম্ভবতঃ লোমকপের ভিতর</p>
+<p>(Anopheles) কহে। এই এনোফিলিস দিয়া শরীর মধ্যে প্রবেশ করে; পরে রক্ত' ও</p>
+<p>মশকের দেহে ম্যালেরিয়া-জীবাণু পরিপৃষ্ট হইয়া</p>
+<p>ইহার মুখাভ্যস্তরে লালা-নিঃসরণকারী প্রছিতে হ্নায়মগুলীর উপর বিষক্রিয়া প্রকাশ করিয়া</p>
+<p>অবস্থিতি করে। এই মশকের দংশনে মালে- অর উৎপর করে। hup. 3948</p>
+<p>BARB HOBE det. 31/8/09 4131641 - 41/21-1</p>
+<p>িদম বর্ষ, ১ম সংখ্যা</p>
+<p>ম্যায়সমা, গ্যাস ৰা বাম্প বিশেষ নহে--ইহা রিরা জর উৎপন্ন হইরা থাকে। অপর জাতীয়</p>
+<p>की रख की छान्। यह माल तिशा- बीब बना- এ সম্বন্ধে সম্পূর্ণরূপে নির্দ্ধোষ ; উভয় জাতির</p>
+<p>ভমিতে অবস্থিতি করে না, তাহাদিগের মধ্যে প্রভেদ এই বে, কিউলেক্স দেওয়ালে</p>
+<p>বাহকসমূহই এই স্থানে বাস করে। এনোফেলিস বসিলে ভাছার দেছের সহিত দেওয়ালের</p>
+<p>মশককুলই যে ম্যালেরিয়া বিষের মূলস্বরূপ সমান্তরাল রেখা সংস্থাপন করে : কিন্ত এনো-</p>
+<p>সে বিষয়ে কোন সন্দেহ নাই। কিলিস দেওয়ালে বসিলে দেহের সম্মুথ ভাগ নিম ও পশ্চাৱাগ উন্নত হইরা থাকে ; ইহা-</p>
+<p>ম্যালেরিয়া জুর পাঁচ প্রকার। দিগকে ছির জলাভূমি ও তল্লিকটবর্ত্তী স্থানে</p>
+<p>· ইণ্টারমিটেণ্ট, এগু (Ague) বা স্বিরাম ৰাস করিতে দেখা বায় এবং তথায় ইহারা বংশ বৃদ্ধি করে। প্রার্থনি জান প্রাণ করিব</p>
+<p>হটবার ভিন সপ্তাহ মধ্যে জর উৎপন্ন করিয়া</p>
+<p>থাকে: কিন্তু বিষ প্রবল হাইলে এক বা ছাই এনোফিলিন।</p>
+<p>কিউলেক্স।</p>
+<p>ছিনের মধ্যে জর আক্রমণ করিতে পারে.</p>
+<p>ব্যক্তিবিশেষের দৈহিক অবস্থার ভারভন্য</p>
+<p>অন্দারে পূর্বারপের বা প্রচ্ছিন্ন অবস্থার</p>
+<p>বৈলক্ষণ্য ঘটিয়া থাকে ; এই সময়ে অত্মজ্জুলাতা</p>
+<p>অবসাদ, কোন কর্ম্ম করিতে অনিচ্ছা, প্রান্তি-</p>
+<p>বোধ, কুধামান্দ্য ও পিরংপীড়া উপস্থিত হয় গত ১৯০৮ সালে ফেব্ৰুয়ারী মাসে বোছাই</p>
+<p>তৎপরে শৈত্যাবস্থায় পরিণত হয়। আক্রাস্ত নগাৰে মেডিকেল কংগ্ৰেসে প্ৰফে সায় রোনাল্ড</p>
+<p>ব্যক্তি প্রথমে হস্ত পদাদিতে, পরে সমস্ত শরীরে রস বাহা বলিয়াছেন তাহা নিয়ে উচ্ত</p>
+<p>মত্যন্ত শীতবোধ করে ও কাঁপিতে থাকে. করিলাম :---</p>
+<p>শরীর বিবর্ণ হয়, এবং এই সময়ে দেহের Malaria is due to miasma given</p>
+<p>বাহ্মিক উত্তাপ বৃদ্ধি অমুভত না হইলেও গুতু- off by marsh; but the maisma</p>
+<p>(मर्म थार्म्याभिष्ठांत मिला &gt; • १ वा &gt; • ७ फिली is not a gas or vapour-it is a liv-</p>
+<p>উত্তাপ লক্ষিত হয়। কটিদেশ, মস্তক ও ing insect. The germs of malaria</p>
+<p>সর্বাঙ্গে বেদনা অন্তুভত হয় ; কুধা কিছুই do not live in the marsh; It is</p>
+<p>থাকে না, পিপাগা অত্যস্ত অধিক ও পেটভার. carriers of the germs which live</p>
+<p>জিহ্বা ঠাণ্ডা ও ভিজা থাকে ও আয় বিবৰ্ণ there. The anophelines them.</p>
+<p>হয় : এতন্থাতীত অন্ত কোন লোষ লক্ষিত হয় selves are the malarial miasma.</p>
+<p>না; বমনেচ্ছা হয় অথবা বমি হয়, খাস প্রখাস অৰ্থাৎ জলাভূমি হইতে উত্থিত ম্যায়সমাই</p>
+<p>অতি ক্রন্ত চলিতে থাকে, নাড়ীর গতি ক্রন্ত</p>
+<p>কঠিন ও বিষম হইয়া থাকে; এ অবস্থা দশ ম্যালেরিয়ার কারণ, (ম্যায়স্মা শব্দের অর্থ ৰায়তে ভাগমান সংক্রামক বিষ ); কিন্তু এই</p>
+<p>বা পনর মিনিট হইতে এক ঘন্টাকাল।</p>
+<p>गरात्वविद्यां। ৮ম বর্ষ, ১ম সংখ্যা ]</p>
+<p>(mag উত্তৰ অবন্থা-এখন</p>
+<p>সবিরাম জ্বরের প্রকার ভেদ- কমিয়া জাসে, কিন্তু প্রাত্রের উত্তাপ ১০২</p>
+<p>()) কোটাডিয়েন (Quoti- হুইতে ৪ ডিগ্রী হয়। খক ঈষৎ রক্তাত, dian) অন্তেচক জর। অহোেরাত্রে একবার মুখমগুল ও চকু লাল হইয়া থাকে; পিপাসা</p>
+<p>জর আক্রমণ করে, মধ্যাফের পূর্ব্বেই প্রায় অত্যস্ত বুদ্ধি, মুখ গুড় ও জিহবা খেতবর্ণ হয়,</p>
+<p>আসিতে দেখা যায়; শৈত্য অবস্থা অলকণ কথা থাকে না, বমনেচ্ছা হয় বা বমি হয়।</p>
+<p>কিন্দ্র উত্তপ্র অবস্থা অধিককাল স্থায়ী ইয়। খাস প্রখাসের বেগ পর্বাপেক্ষা কমিয়া আসে;</p>
+<p>কখন কখন এক অহোরাত্রের মধ্যে তুইবার হৃৎপিত ও প্রধান প্রধান ধমনীসমূহ ধড় কড়</p>
+<p>জর আক্রমণ করিতে দেখা যায়; ইহাকে করে; বার বার মুত্রত্যাগেচ্ছা হয়, নাড়ী</p>
+<p>বৈকালিক Double Quotidian কঠিন, পূর্ণ ও ভার বলিয়া বোধ হয়, মন্তকে</p>
+<p>জর কহে। (तलना बोटक, मन, मन, करता। (कह (कह</p>
+<p>২ টাবিহাৰ Tertain বা ভূল বৰিন্না থাকে, এ অবস্থা অৰ্দ্ধ হইতে তিন</p>
+<p>ততীৱক জর, এক দিন অস্তর অর আসে, ৱা চারি ঘণ্টাকাল।</p>
+<p>আক্রমণের কোন নিদিষ্ট সময় নাই। হার্মাবন্থা-প্রথমে কপালে তৎপরে</p>
+<p>আর এক প্রকার জর প্রতাহ হইতে দেখা সকাশরীর হইতে ঘশ্ব নির্গত হয়; কোন</p>
+<p>যায়, ইহাতে প্রথম দিনের জরের সহিত তৃতীয় কোন রোগী এন্ত ঘামে যে বিছানা পর্য্যস্ত</p>
+<p>দিনের এবং দিতীয় দিনের অরের সহিত চতুর্থ ভিজিয়া যায় এবং এক প্রকার হর্গর (জোরো</p>
+<p>দিনের জরের সৌসাদ্বশ্র থাকে; অর্থাৎ বদি গন্ধ) বহিগত হয়। অর ক্রমণ: ত্যাগ হইতে</p>
+<p>কাহারও সোমবারে বেলা এগারটার সময় থাকে, পূর্ব্বোক্ত উপদ্রব সমূহ থাকে না, রোগী</p>
+<p>প্রথম জর হয় এবং ৰতক্ষণ বর্তমান থাকে, স্থস্থ বোধ করে এবং নিদ্রা যায়; কেহ কেহ</p>
+<p>বধবারে ঠিক ঐ সময়ে জর আসে এবং ঐ এসময়ে অধিক পরিমাণে তরল মল মৃত্র ত্যাগ</p>
+<p>প্রকারই অরভোগকাল হয় এবং বুহস্পতি-</p>
+<p>বারের জর মঙ্গলবারের আরের জার চইয়া</p>
+<p>থাকে। কোন কোন তৃতীয়ক অন্নে প্রথম বিরাম অবন্থা—অর্থাৎ একবার</p>
+<p>দিনে হুইবার এবং তৃতীর দিনে ছুইবার অর অর ত্যাগের পর পুণরাক্রমণের পুর্ববাল</p>
+<p>হয়, মধ্য দিনে জর হয় না এবং রোগী বেশ পর্যাস্ত অরমুক্ত অবস্থাকে বিরাম অবস্থা কহে। প্রথম অর ভ্যাগের পর শরীর বেশ স্বস্থ ও</p>
+<p>স্বাচ্ছল্য অনুভব করে, এই হুই প্রকার জরকে चल्कन (वांध हय, क्रुधा-निजा-वन खांग भूर्यात</p>
+<p>बिबाहिक Double Tertain करह। স্তামই থাকে; কিন্তু পুনরাক্রমণের পর শরীর</p>
+<p>() (कांडार्डान (Quarrtan) दा জমশঃ ছর্বল, বিবর্ণ, ও রক্তহীন হয়, যরুৎ ও</p>
+<p>চাতুর্থক জর, প্রত্যেক তৃতীয় দিবসে অর্থাৎ প্লীহা বন্ধিত হইতে থাকে; নানারপ বেদনা,</p>
+<p>দুই দিন অন্তর জর আক্রমণ করে, ইহা অবসাদ ও অগ্নিমান্দ্য উপস্থিত হয়।</p>
+<p>कत्राहि९ (तथा यात्र।</p>
+<p>আয়ুর্কেন-আশ্বিন।</p>
+<p>্রিম বর্ষ ১ম সংখ্যা ২। রেমিটেন্ট ফিফার।</p>
+<p>সঙ্গে পুনরাক্রমণ হয় এবং পৃর্ব লক্ষণ সমূহ</p>
+<p>অধিকতর বুদ্ধি প্রাপ্ত হয়। প্রায়ই প্রাতঃকালে (Remittent fever) সঙ্গবিরাম</p>
+<p>একটু জ্বরের বিরাম দেখা যার, মধ্যাহে পুন: বা সন্তত জর।-এই জর প্রায়</p>
+<p>প্রকোপ হয় এবং অর্দ্ধ রাত্রি হইতে জব সমস্ত গ্রীষ্মপ্রধান দেশে দেখিতে পাওয়া যায়। ইহার রুদ্ধি বা হ্রাস অনিয়মিতরপে হইয়া</p>
+<p>ৰ্ষমিতে থাকে; কোন কোন স্থলে মধ্যরাত্রে</p>
+<p>জর রুদ্ধি প্রাপ্ত হইয়া প্রাতঃকাল পর্যাস্ত থাকে, বিরাম অল্প ও প্রাবন্য অধিককাল</p>
+<p>বৰ্ত্তমান থাকে। প্ৰবল জনে ছইবার (মধ্যাহে স্থায়ী হয়; অর প্রবল হটলে বিরাম অবস্থা</p>
+<p>ও মধ্যরাত্রে) প্রকোপ অন্যুভত হয়। যুকৃৎ, প্রায় ব্যিকে পারা যায় না। জর প্রকাশ</p>
+<p>প্রীহা বেদনাযুক্ত ও বন্ধিত হয়, এই জর হওয়ার পুর্ব্বে উপর পেটে বেদনা, অবসাদ,</p>
+<p>কিছুকাল স্থায়ী হইলে চক্ষু ও ত্বক হরিদ্রাবর্ণ অহস্থতা ইত্যাদি অমূভত হয়। কাহার</p>
+<p>হয়, ইহার ভোগ কাল পাঁচদিন হইতে প্রায় কাহার সন্দি হয়, তৎপরে নীতবোধ হয় এবং</p>
+<p>চৌদ্দদিন পর্ব্যস্ত। ইহার পরিণাম—(১) কম্প আসে। এই শৈত্য অবস্থা অৱকণ</p>
+<p>সচরাচর অধিক ঘর্মা হইয়া জর ত্যাগ হয়. ধাকিয়া উত্তপ্ত অবস্থায় পরিণত হয়; শীঘ</p>
+<p>কোনও কোনও স্থলে অল্ল ঘন্দ্র হইয়া ক্রমশঃ দৈছিক উন্তাপের বুদ্ধি হয়। মুথমগুল ও চক্ষু</p>
+<p>জ্বর ত্যাগ হয়, (২) অধিকাংশ স্থলে পুরাতন ঈষৎ রক্ষাভ হয়, দেহের জড়তা, অন্থিরতা,</p>
+<p>জ্বরে পরিণত হয়, ( ১ ) অত্যধিক চুর্বাল ও অনিদ্রা, বমনেচ্ছা, প্রলাপ, শির:পীড়া ইত্যাদি</p>
+<p>রক্ত বিষাক্ত হইয়া কতিপন্ন রোগী মৃত্যুমুখে উপসর্গ লক্ষিত হয়। রোগী প্রথমে ভুক্তদ্রব্য</p>
+<p>পতিত হয়৷ সমূহ, তৎপরে জলবৎ এবং সর্ববেশেবে পিন্তাদি</p>
+<p>৩। পারিবস (Pernicicus) ৰমন করে। যে সকল রোগীর রুষ্ণ বা ধুসরবর্শের বমি হয়, তাহাদিগের এই জয়</p>
+<p>বা ভীষণ ম্যালেরিয়া জ্বর।--</p>
+<p>এই প্রকার জর অতিশয় ম্যালেরিয়া প্রশীড়িত বিগজ্জনক। পিপাসা অধিক হয়, জিহ্বা ও ওষ্ঠময় শুকাইতে থাকে, জিহ্বা থরম্পর্শ ( কাঁটা</p>
+<p>দেশে দেখিতে পাওয়া যায়, এবং ইহা অত্যস্ত কাঁটা বলিয়া বোধ ) হয় এবং পেটভার থাকে।</p>
+<p>বিপজ্জনক ৷ প্রথমে সামাত জুর হুইতে থাকে নাড়ীর গতি ক্রন্ত হয়, কোন কোন স্থলে</p>
+<p>ও মধ্যে মধ্যে কোন কোন দিন প্রবল জর</p>
+<p>হয়। প্রত্যেক পক্ষে, মাসে কিন্তা পত প্রবল বেগবিশিষ্ট বা ক্ষীণ হয়। দৈহিক উত্তাপ ১০৫ বা ৬ ছিগ্রী পর্যান্ত হটতে পারে।</p>
+<p>পরিবর্তনের সময় জর হইয়া থাকে এবং ইহার এই সকল লক্ষণ প্রায় চয়ঘণ্টা হইতে ব্যারঘণ্টা</p>
+<p>শৈত্য, উত্তাপাদি অবস্থা ভালমপে বুঝিতে পৰ্যন্ত থাকিয়া কমিয়া যায়; কিন্তু অধিকাংশ</p>
+<p>পারা যায় না ; কোনও কোনও স্থলে বিশেষ- স্থলে এক, ছই, তিন বা অধিক দিন পৰ্য্যস্ত</p>
+<p>রাপে বুঝিতে পারা যায়। এই জ্বর কথন বৰ্তমান থাকে। অল্প ঘাম হইলে বুঝিতে</p>
+<p>কখন আক্রমণের প্রথম হইতে হয় ৷ পারা ৰায় যে, জর ক্রমশ: লগু হইয়া</p>
+<p>ইহার প্রকার ভেদ--- আসিতেছে। বিরাম অবস্থা অত্যরকণ, সঙ্গে</p>
+<p>(&gt;) ATSTA (Nervous) a ৮ম বর্ষ, ১ম সংখ্যা ]</p>
+<p>भर्ताटलतियां । আহাতিক-এই ৰুর সায়মঙলীর উপর</p>
+<p>চয়, এমন কি কোন কোন রোগীর লোমকৃশ</p>
+<p>দিয়া রক্তপ্রাব হইতে দেখা যায়, এ পীড়া বিশেষ ক্রিয়া প্রকাশ করে, এবং এ দেশে</p>
+<p>সান্বান্তিক। হিমোগোবিনিউরিক (Hæmo- সচরাচর দেখিতে পাওয়া বায়। রোগী globinuric Fever ) for air saibia মত্যস্ত তল বকে, গাত্র ধর্মহীন, শুক্ষবৎ এবং</p>
+<p>( Black watet Feves an al aten অধিক উত্তপ্ত হয়, কথন কথন আক্ষেপ, ধহুইস্থার ইত্যাদি উপদ্রব দৃষ্ট হয় : রোগী</p>
+<p>জর অস্মদেশে আসাম, টেরাই প্রভৃতি স্থানে</p>
+<p>দেখিতে পাওয়া যায়। সাধারণ জরের ভায হুঠাৎ পডিয়া যাইতে পারে এবং সাধারণতঃ অজ্ঞান চইয়া থাকে। এরপ অবস্থায় বার</p>
+<p>ইহার আক্রমণ, দৈহিক উত্তাপ ক্রমশ: বুদ্ধি</p>
+<p>প্রাপ্ত হয় : সঙ্গে সঙ্গে কম্প আসে এবং বমির ঘণ্টা হইতে চব্বিশ ঘণ্টাকাল পৰ্য্যস্ত থাকিতে</p>
+<p>সহিত পির নির্গত হয় ও পিত্তমিশ্রিত ভরণ পারে; যদি প্রচর পরিমাণে ঘন্দ্র ও তৎসঙ্গে চৈতন্তলাভ হয়, তাহা হইলে জীবনের আশা</p>
+<p>মলভেদ হয়, বারম্বার মত্র ত্যাগেচ্ছা হয় এবং করিতে পারা যায়, কিন্তু পুনরাক্রমণে সে</p>
+<p>তাহা রুষ্ণ রক্তাত হয়, এবং মৃত্রযন্ত্রের প্রদাহ আশা থাকে না।</p>
+<p>বশত: কোমরে বেদনা হয়। যরৎ ও রীহা হ্যালজিড ( Algid )-এই জনে</p>
+<p>বুদ্ধি প্রাপ্ত, এবং চক্ষু ও ত্বক অল হরিস্রাত পাকাশর ও অভ্র সমহের অর্থাৎ পেটের দোষ</p>
+<p>হয়। অরত্যাগ হইলে এ সকল লক্ষণ দেখা ঘটিয়া থাকে : প্রথম হইতে বমি, পেটে বেদনা,</p>
+<p>যায় না, কিন্তু পুনরাক্রমণে আবার দেখা তরল মলভেদ, কথন কথন আমাশয় রোগ</p>
+<p>ছঃসাধ্য রোগে মুত্রাবরোধ,</p>
+<p>যায়। এই হয়। অত্যধিক তর্বনতাবশতঃ রোগী শয্যা-</p>
+<p>আক্ষেপ অথবা সংজ্ঞানাশ ইইলে রোগী শাষী চটষা পড়ে। এই জরে রোগী অত্যস্ত</p>
+<p>প্রাণত্যাগ করে। শীতবোধ করে এবং গাত্রের উত্তাপ স্বাভাবিক</p>
+<p>৪। মাক্ষভ ইণ্টারমিটেণ্ট বা তদপেক্ষা, হ্রাস হয়; কিন্তু মলাশয়ের</p>
+<p>Masked Intermittent -at ateria উত্তাপাধিক্য হয়, নাড়ী ক্ষীণ ও সামান্তরণ</p>
+<p>জর অতি প্রক্পরভাবে বর্ত্তমান থাকে, জর অরুভুত হয়; খাস প্রখাস দ্রুত হয়; মুত্র</p>
+<p>বুঝিতে পারা যায় না, তৎপরিবর্ত্তে অন্ত লক্ষণ অৱ পরিমাণে হয় অথবা বন্ধ হইরা যায়;</p>
+<p>সমূহ প্রকাশিত হয়। ইহা অধিককাল স্থায়ী এরপ অৰন্থা কতিপয় দিন পৰ্য্যন্ত থাকে:</p>
+<p>ম্যালেরিয়া রোগ হইতে উৎপন্ন হয় : রোগা- এ সময় জর বুদ্ধি হয়; কথন কথন কামলা</p>
+<p>ক্ষান্ত ব্যক্তি সময়ে সময়ে অবচ্চলতা ও হালে ( ভাৰা) অৰ্থাৎ চক্ষু ও ত্বক হরিস্তাবর্ণ হয়,</p>
+<p>হানে বাতিক বেদনা অন্থভৰ করে, বিশেষতঃ উদরাময় ও বায়ুযিকার প্রভৃতি উপসর্গ দেখা</p>
+<p>চক্ষুর উপরিভাগে ও জভ্যাদেশে chiatica</p>
+<p>চন্মরোগে বিশেষতঃ হাপীজ Herpes রোগ ৰায়, অবশেষে মৃত্যু ঘটিয়া থাকে। (0) fecari ( Ham-</p>
+<p>উৎপন্ন হইতে দেখা যার। উদ্বামর প্রভৃতি orrhagic )- এ প্রকার জরে নাসা ও মন-</p>
+<p>খাসরোগে, দৃষ্টিশক্তির দোষ অথবা দৃষ্টিলোপ’ ষার হইতে, এবং প্রস্রাবের সহিত রক্ত নির্গত</p>
+<p>रेशवाक विक्रीत आगंह, मत्या भरथा तजन</p>
+<p>आंग्रद्यम - आश्विन।</p>
+<p>িদম বর্ষ, ১ম সংখ্যা নির্গমন, পক্ষাবাত, আক্ষেপাদি উপদর্গ দৃষ্টি</p>
+<p>তরভাবে আক্রান্ত হয়, অবের প্রথম অবস্থায় ত্তীয়া থাকে।</p>
+<p>সামান্ত বা বিশেষরপে বড় হইতে দেখা যায়। ও। ম্যালেরিয়েল ক্যাকে-</p>
+<p>স্বিরাম জরে, জরত্যাগ কালে, ইহার আয়তন 주[সবা ( Malarial Cachexia )-</p>
+<p>কমিয়া যায়, কিন্তু পুনরাক্রমণে আবায় বৃদ্ধি অধিক দিন পুন: পুন: স্বিরাম বা অলবিরাম</p>
+<p>প্রাপ্ত হয়। যথন প্লীহার অভিবৃদ্ধি হয়, তথন</p>
+<p>আকারে বৃহৎ ও কোমল হয়, এইরপ শীহা জরে ভগিলে ম্যালেরিয়েল ক্যাকেকসিয়াতে পরিণত হয়; স্নতরাং ইহা পুরাতন বোগে র</p>
+<p>সামান্ত আঘাতে ফাটিরা যাইতে পারে। এই এক প্রকার জবস্থান্তর মাত্র, ও অত্যস্ত</p>
+<p>স্থবহৎ প্লীহা নিয়মিতরপ হুচিকিৎসায় স্বান্তা- ম্যাবেরিয়াপ্রপীড়িত দেশে দেখা যায়;</p>
+<p>বিৰু অবস্থা প্ৰাপ্ত হইতে পারে; কিন্তু পুন: ইহার প্রধান লক্ষণ রক্তহীন্তা, ত্বকের রুঞ্চ</p>
+<p>পুনঃ জুর আক্রমণে ও অধিককাল ম্যালেরিয়া হরিদ্রাভ বর্ণ ( হলীমক), প্রীহার কাঠিক ও</p>
+<p>প্রগীড়িত দেশে বাসহেতু ইহা চিরস্থায়ী ভাবে সঙ্গে সঙ্গে কিয়ৎ পরিমাণে বড় হয় এবং রক্ত-</p>
+<p>বৃহৎ ও কঠিন হইয়া যায়। হীনতাবশত: পদৰ্বের গাঁইট ছইটা ফুলিয়া</p>
+<p>( ৩) ব্যক্তত। – গ্লীহার সঙ্গে সঙ্গে থাকে এবং সচরাচর অনিয়মিত রূপে জর</p>
+<p>যুক্ত বুদ্ধি প্রাপ্ত হয়, কিছ তাদৃশ নহে। হইতে দেখা যায়।</p>
+<p>সাধারণতঃ স্বিরাম জ্বে প্রথমে কোন্রপ</p>
+<p>যান্ত্রিক বৈলক্ষণ্য ঘটে না ; কিন্তু পার্ণিয়স জ্বের</p>
+<p>ম্যালেরিয়া জরে অন্যান্য</p>
+<p>স্থবৃহৎ এবং পৈশিক শিরা সমূহ বর্ণ্যন্তব্য</p>
+<p>দৈহিক পরিবর্ত্তন-</p>
+<p>সংযুক্ত রক্ত কোষ সমূহের ছারা পরিপূর্ণ (&gt;) ব্ৰক্ত I— ম্যালেরিয়া জীবাগু কর্তৃক</p>
+<p>হয়। পুরাতন রোগে যুকুৎ চিরস্থায়ী ভাবে রক্ত শীঘ্ৰ দুষিত হুইয়া থাকে, অথবা বছদিন এই</p>
+<p>বৃদ্ধি প্ৰাপ্ত, অত্যস্ত কঠিন ও বৰ্ণ্যস্তব্য সংযুক্ত জর ভোগ করিলে রক্ত দুষিত হয়। এ অব-</p>
+<p>হয়, ইহার কারণ এই স্কল বর্ণ্যন্তব্য স্থায় রক্তে জলীয় পদার্থ অধিক, রক্তের লাল-</p>
+<p>(pigment) প্রদাহ উপস্থিত করিয়া ইহাকে क्लिका नहे, धवः वर्ग्रज्य ( Pigment )</p>
+<p>সঙ্গোচক পরিবর্ত্তনে (cirrhosis) আনয়ন প্রস্কৃত হওয়ায় রক্তহীনতা বা পাণ্ডরোগ<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup></p>
+<p>ম্যালেরিয়া। ৮ম বর্ষ, ১ম সংখ্যা ] মুএষলের প্রদাহ হইয়। থাকে, কিন্তু সামাত</p>
+<p>সমতল ভূমি যদি তাহার নিয়ে মৃত্তিকান্তর আরে কলাচিৎ হয়। পার্ণিয়ন ম্যালেরিয়াতে</p>
+<p>থাকে ( ৬) যে সকল স্থান কৃষিক্ষেত্রে যে রক্ত প্রজ্ঞাব হয়, তাহা মূত্রবন্ত্র চইতে নিগঁত</p>
+<p>পরিণত করিবার নিমিত্ত বনজঙ্গলাদি ছেমন</p>
+<p>করিয়া উহা গুপীক্বত করা হয় ও পচিতে THIS STATE OF THE PARTY OF (৫) হচুস্ ফুস্ ৷--খাসনগীর</p>
+<p>থাকে। ( ٩) যে হানে থাল ( canal )</p>
+<p>কাটান হয় কিন্ধা রেলওয়ের মাটীর কাজ হয়। সামান্ত প্রালাহ হয়, সে কারণ সন্দি, কান এই</p>
+<p>(৮) গ্রীমপ্রধান দেশস্থ ব্বীপ সমূহ-- মথা জনের প্রারন্তে দেখিতে পাওয়া যায়;</p>
+<p>গঙ্গার বন্ধীপ ( Gangetic Delta ) ৷ চিকিৎসাবিশারদগণ বলিয়া থাকেন যে, নিউমোনিরা নুতন ও পুরাতন ম্যালেরিয়ার</p>
+<p>গ্রীম্মের অবসানে ও বর্ষার প্রারন্তে এই</p>
+<p>রোগের প্রকোপ অন্তুত হয় এবং হেমস্তকাল সহিত প্রায়ই দেখা যায়, সে কারণ এই প্রকার নিউমোনিয়াকে ম্যালেরিয়া-ছষ্ট বলিয়া</p>
+<p>পথ্যন্ত পৃণভাবে বর্তমান থাকে. ( আর্থাৎ বিশেষ শ্রেণীভক্ত করিয়া থাকেন। আবার</p>
+<p>শ্রাবণ হইতে অগ্রহায়ণ পর্যাস্ত ); শীতকালে</p>
+<p>ইহার প্রকোপ কমিয়া যায়। প্রচর পরিমাথে কেছ কেছ বলেন যে, ইহা ম্যালেরিয়ার উপসর্গ</p>
+<p>বিশেষত: ম্যালেরিয়া প্রপীড়িত</p>
+<p>वृष्टि म्रारगतिया-निय मम्रान मम्ब. कांतन देहा মাত্র. দেশবাদী হঠাৎ শীত পধান দেশে আদিলে</p>
+<p>বিষ শোষণ করিয়া লয় : সে কারণ অতিরিক্ত</p>
+<p>রষ্টি কিম। প্রবল বক্তা হইলে ম্যালেরিয়ার প্রায়ই নিউমোনিয়া রোগাক্রান্ত হইতে দেখা</p>
+<p>প্রকোপ জনেকাংশে কম হয়। ৰায়।</p>
+<p>নিমলিখিত নিয়মগুলি প্রতিপালন করিলে ম্যালেরিরা সম্বন্ধে সংজ্ঞোগে অধিকাশ বিষয় বর্ণিত হইল ; এখন কোন কোন স্থানে</p>
+<p>অনেকাংশে ম্যালেরিয়া হইতে রক্ষা পাওয়া এই রোগের প্রকোপ হইতে পারে, তাহার</p>
+<p>यांत्र :-- উল্লেখ করা যাইতেছে ---(১) যে সকল</p>
+<p>মপক-</p>
+<p>সকাৰে জলাভুমি সর্বনা জলে প্লাবিত থাকে না;</p>
+<p>দংশন হইতে শৱীৱকে</p>
+<p>ৰক্ষা করিবেন। দেহ সর্বালা (২) গ্রীষ্ম প্রধান দেশস্থ, তুণ, গুলা, বুক্ষাদি</p>
+<p>বস্ত্রাচ্ছাদিত রাথা এবং রাত্রিকালে মশারি বছল উপত্যকা. পর্বতশ্রেণীর নিমদেশ সমূহ এবং নদীখাত ও যে সকল নদীতট বতায়</p>
+<p>খাটাইয়া শয়ন কণ্ঠব্য। রুষক ও কুলী নীত পশিমাটী ও বালুকারাশির দ্বারা পরিপূর্ণ</p>
+<p>মজুবগণকে ( বিশেষতঃ মাঠে কাৰ্য্য করিতে</p>
+<p>ষাইবার পুর্বে) বিশুদ্ধ সর্যপ তৈন মাথিতে থাকে এবং কথনও কথনও বহায় প্লাবিত</p>
+<p>উপদেশ দিবেন। যেথানে এই প্রকার হয়. ( ৩) তুণ পর্ণাদি সঙ্কুল তুমি যাহা কথন</p>
+<p>ঠৈলের অভাব, তথায় তার্পিন দৈল ( এক कथन बङ्घांघ वा दृष्टित करन छुन्त्रि यांघ धवः</p>
+<p>তোলার ত্রিশ ফোটা তার্পিন) গর্বপটেতলের জল নিৰ্গত হইলেও আদ্র থাকে; ( 8 ) যে</p>
+<p>সহিত মিশ্রিত করিয়া ব্যবহার করিলে চলিতে স্থান দিয়া পুষ্করিণী বা হদের জল বহির্গত হয়; ( ৫) জেবপদার্থবিশিষ্ট বালু সাময</p>
+<p>পারে। কেরাসিন কিম্বা তার্পিনতৈল মণক</p>
+<p>্রিম বর্ষ ১ম সংখ্যা 500 महे छात्म किइएकन धर्मन कडिल म्यालितिया-</p>
+<p>বাষ্প দ্বারা আচ্চর থাকে, এবং ইহা</p>
+<p>চন্দ্রালোকে স্থন্দররূপে দৃষ্টিগোচর হয়; ইহা বিষ নষ্ট কইতে পারে ৷</p>
+<p>ম্যালেরিয়া বিষপুর্ণ বাল্পরাশি। এই সম্প্রতি বোম্বাই নগবের</p>
+<p>বান্সরালি অধিক উদ্ধে প্রসারিত হটতে পারে মেডিকেল কংগ্রেস, ম্যালে</p>
+<p>না এবং বায় কণ্ঠক ইতন্তভঃ নঞ্চালিত হইয়া বিহা দমনাহে এই মধ্যে উপদেশ</p>
+<p>থাকে। ইহার মধ্যদিরা গমন কালে দিগাছন (১) মশককলের সংখ্যাহ্রাসকরণ;</p>
+<p>নাসাপথ ছারা শরীরের মধ্যে বিষ প্রবেশ ( ২ মন্তব্যদেহত জীৰাণু কুইনাইন * সেবন</p>
+<p>করিতে পারে: স্নতরাং এই সমর নাগিকা দ্বারা ধ্বংসকরণ: (৩) অন্যায় উপায়</p>
+<p>ও মথ বস্তাবত করিয়া গমনাগমন কর্ত্তব্য। অবশস্বর, যথা সন্দ্রতার নির্শ্বিত জাল ছারা</p>
+<p>দ্বিতল গৃহে শয়ন করিলে ম্যালেরিয়া বিষপুর্ণ গহপথান্দি আচ্চাদন, রোগীকে পথক করণ,</p>
+<p>ব জ হইতে অনেকাংশে রক্ষা করা যাইতে সাধারণ লোকের ম্যালেরিয়া বিষয়ক জ্ঞান</p>
+<p>পারেন কর্মান বার দিল্লা কর্মা ইজ্যাদি। পয়: প্রশালী ছারা আবদ্ধ জল সমহ</p>
+<p>৩। পানীয় জলের প্রতি বিশেষ লক্ষা বছিন্নত করিয়া দিলে, মশককুলের সংখ্যা</p>
+<p>রাথিবেন। স্যালেরিয়া প্রকোপ কালে অনেকাংশে কম হইতে পারে; কিন্তু ইহা</p>
+<p>পরিব্রুত জল ব্যবহার একান্ত আবস্তুক। বাহুসাধা, সে কারণ সচর অঞ্চলেই এ</p>
+<p>অতি সহজ উপায়ে জল পরিব্রুত করা যাইতে সকল বাবস্থা চলিতে পারে : গ্রাম্যলোকদিগের</p>
+<p>পারে, ষথা - কলসী বা হাঁডি কিঞ্চিৎ বাবধানে মধ্যে কুইনাইন বিতরণ বাতীত অভ কোন</p>
+<p>রাথিয়া উপর উপর সংরক্ষিত করিতে হয় উপায় নাই।</p>
+<p>সর্বোপরি পাত্রে ত চীয়চতর্থাংশ কাষ্ঠের করলা ২। রাত্রিকালে মাালেরিয়া বিষের</p>
+<p>দ্বারা পূর্ণ ও তন্মিম পাত্র ঐ রূপে বালি দ্বারাপূর্ণ প্রকোপ অধিক পরিমাণে বুদ্ধি প্রাপ্ত হয়,</p>
+<p>করিতে হয় এবং সর্বনিম পাত্রের মুথকাপড় এই সময় গৃহ হইতে বহিৰ্গমন ও অনাবৃত</p>
+<p>দারা আচ্ছাদিত রাখিতে হয়, প্রথম হুইটা অবস্থায় থাকা উচিত নয় এবং লঘু ও স্থপাচ্য</p>
+<p>পাত্রের নিমে হল্প ছিন্ত থাকিবে। প্রথমে কয়- আহার কর্ত্র্ব্য। অনেকে দেখিয়া থাকিবেন</p>
+<p>লার পাত্রে ফুটিভ গরম জল ঢালিয়া দিবেন. যে, বর্ষা শেষে, শরৎ ও চেমন্ত কালে সন্ধ্যার</p>
+<p>এ জন ক্রমশঃ চোঁয়াইয়া বালির পাত্রে পড়িরে, পর হইতে প্রাতঃকাল পর্যান্ত ভূমির দশ বা</p>
+<p>এবং তাহা হটতে, তৃতীয় পাত্রে সঞ্চিত চইয়া বার ফিট উর্দেশ, কয়াসার ভায় এক প্রকার</p>
+<p>থাকিবে: এই ততীয় পাত্রের জলই পরিস্রত জায়কেদের মতে কিন্তু কুইনাইন</p>
+<p>জল, টহা নিশ্মল ও নির্দ্ধোয়। কলেরার আপেকা হরিতাল ঘটিত ঔষধ কম নতে,</p>
+<p>প্রকোপ কালে এই প্রকার জল ব্যবহার এজন্ত এরপ অবস্থায় আমরা হরিতাল ঘটিত</p>
+<p>করা উচিত। থাঁহারা এইরূপ কার্য্যে আয়াস ত্রষধ ব্যবহারেরই পরামর্শ দিতেছি।</p>
+<p>বোধ করেন, তাঁহারা ফুটিত গরম জল মোটা</p>
+<p>-- আt मः</p>
+<p>কাপড়ে ছাঁকিয়া লইবেন ; এই জল বার ঘণ্টা भ्य वर्ष, २म मःथा।</p>
+<p>মালেরিয়া ।</p>
+<p>লান, কাপড় খৌতবরণ ইত্যাদি উচিত নহে কাল ব্যবহার করা বাইতে পাবে, ইহার পর</p>
+<p>কেবল এল ডলিয়া ব্যবহার করা হইবে ৷ দুষিত হয়। অবস্থাপন বান্তিগণ একটা</p>
+<p>৪। পদ্মীগ্রামে প্রত্যেক গৃহন্বের থিড়- ফিল্টার দ্বারা অনায়াসেই এই কার্য্য সম্পন্ন</p>
+<p>কীতে প্রায়ই একটা পচা পরুর বা ডোবা করিতে পারেন।</p>
+<p>দেখিতে পাওরা যায়, সেই গুলির সংস্কার বা শ্রোতস্বতী নদীতে, পরিষার জলে অথবা</p>
+<p>ভবাট করা একাস্ত কর্ত্তব্য : কারণ সেই গরম জল শীতল করিয়া সান করা উচিত</p>
+<p>সকলট মালেরিয়া উৎপত্তির প্রধান স্থান যে স্থানে বিশুদ্ধ জলের অভাব, গৃহস্থ মাত্রেই</p>
+<p>যাঁচারা এই সকল ভরটি করিত স্বার্থের হানি কৃপ থনন করাইয়া তাহার জলে পান পান ও রক্ষন ক্রিয়া সম্পন্ন করিবেন: কারণ ইহার</p>
+<p>বিবেচনা করেন, তাঁহারা ইহাতে অধিক</p>
+<p>পরিমাণে উরুল ( “তে-চোখো” বা “পাঁচ- জল বাহিরের সংক্রামক দোষ হইতে সম্পূর্ণ</p>
+<p>No stra 281 1</p>
+<p>চোখো'') এবং চেলামাচ অন্মাইতে পাবে- নিরাপর।</p>
+<p>তাহার বন্দোবস্ত করিবেন। কুপখনন ও হান নির্বাচন সম্বর্জ</p>
+<p>Bengal Fisheries, -Commissio- উপদেশ।--( &gt; ) সমতল স্থান অপেক্ষা একট উচ্চত্থান: (২) পাইখান' বা নৰ্দ্দমা নিকটে ner's Report-These fish ( three- না থাকে; (৩) বুক্ষাদির তলদেশে না হয়1 eyed or five-eyed ) cat up the প্রত্যেক কপ লোহারা পাটের ( অর্থাৎ বড় larve both of culex and anopheles পাটের মধ্যে চোট পাট বস্ইয়া নির্মাণ করা mosoitoes with great avidity and if উচিত ; এবং এই ছই পাটের ব্যবধান, ।কেবল proper attention b: giveh to them মাটী দিয়া ভরাট না করিয়া ঘুটিঙ ও বালি they may serve the same purpose মিশ্রিত করিয়া ভরাট করিলে জল অভি here for both cul-x and anopheles. নিশ্বল হয়।</p>
+<p>অবস্থাপর ব্যক্তিগণ, পুরুরিণী বা দীঘি</p>
+<p>সরকারী মৎস্ত বিভাগীয় কমিসনারের খনন বা সংস্কার করাইবেন এবং ইচার জল</p>
+<p>মন্তব্য :- এই সকল ( ভেচোথো ও পাঁচ, কোন প্রকারে দুষিত না হয়, সে বিষয়ে</p>
+<p>চোখো) মংস্ত এনোফিলিস ও কিউলেকস বিশেষ দৃষ্টি রাখিবেন। ইহার চতুষ্পার্শ্ব এরপ</p>
+<p>জাতীয় মণক সমূহের সন্থা প্রস্ত দিগকে ভাবে স্থরক্ষিত করা আবশ্রক-যেন বাহিরের</p>
+<p>অত্যন্ত আগ্রহের সহিত ভক্ষণ করে, এবং ময়লাজল প্রবেশ ব্রিতে না পারে। সলি</p>
+<p>যগুপি ইহাদিগের বংশবুদ্ধি সম্বন্ধে একট কটন্থ বুহ্ণাদি ছেদন করা উচিত, কারণ</p>
+<p>মনোযোগ দেওয়া হয়, তাহা হইলে অনেকাংশে ইহাদের পত্রাদি জলে পড়িয়া পচিতে পারে;</p>
+<p>ম্যালেরিয়া-বাহক মণকদিপের সংখ্যা স্থাস</p>
+<p>করা যাইতে পারে। নচেৎ পুষ্করিণী জাল দ্বারা আচ্ছাদিত করিবেন। প্রত্যেক গ্রামে, অস্ততঃ একটা স্বতন্ত্র পুদ্ধরিণী</p>
+<p>৫। গ্রাম ও তরিকটবত্তী স্থানে বৃষ্টি পানীয় জলের নিমিত্ত রাখা কর্ত্তবা, তাহাতে</p>
+<p>কিমা বতার জল শীঘ্র বহিগত হটয়া যায়</p>
+<p>िम्ब वर्ष, )ब'मःथा।</p>
+<p>আয়ক্রেন-আশ্বিন। ভবিষয়ে চেষ্টা করিবেন, এই জল অবরুদ্ধ</p>
+<p>নিশ্বাণ করিয়া বাস করিবেন। গৃহ মধ্যে बांकिल माालिश्चि खाकालित महायुका करता।</p>
+<p>রীতিমত আলোক ও বায় আগমনের পথ सना छमि धवः (य मकन जात्मत्र सन दहि and the state of the</p>
+<p>রাখিবেন। ম্বরণের উপায় না থাকে, সেই জলে</p>
+<p>৭। শারীরিক প্রপ্রেম বা ব্যায়াম কেরোসিন তৈল নিক্ষেপ করিয়া ম্যালেরিয়া-</p>
+<p>প্রত্যহ করা উচিত, বলিষ্ঠ ব্যক্তিগণ শীঘ ৰীজ ধ্বংস করিতে সক্ষম হইবেন, কিন্তু</p>
+<p>ম্যালেরিয়ার আক্রান্ত হয় না।</p>
+<p>৮। বাঁহারা ম্যালেরিয়া প্রণীড়িত দেশে সাৰধান থাকিবেন-যেন কোন গৃহপালিত পথাদি ইহা পান করিতে না পারে।</p>
+<p>নৃতন আগমন করেন, স্থানীয় লোক অপেক্ষা ৬। গৃহাদি সমতল অপেকা কিয়ৎ</p>
+<p>তাঁহাদিগের বিশেষ সাবধান হওয়া উচিত কারণ পরিমাণে উচ্চন্থানে নির্মাণ করিতে পারিলে</p>
+<p>স্থানীয় লোকদিগের জল বায় এক প্রকার</p>
+<p>সঞ্চ আছে, আগস্কক ব্যক্তিগণ ম্যালেরিয়ায় ভাগ হয়: এবং চতুপার্শ্বস্থ ভূমি গুড় থাকে ৰা জন লাডাইতে না পারে-এ বিষয়ে লক্ষ্য</p>
+<p>আক্রান্ত হইলে বিশেষরূপে দীর্ঘকাল ব্যাপিয়া রাশিবেন। অবস্থাপর ব্যক্তিগণ দ্বিতল গৃহ</p>
+<p>ন্তগিয়া থাকেন। and the second second ndi i কালাজের।</p>
+<p>[ কবিরাজ শ্রীশচীন্দ্রনাথ বিছাভূষণ ] ne ferte de la composition de la composition de la composition de la composition de la composition de la composition de la composition de la composition de la composition de la composition de la composition de la compositi পুর্বে Malarian তুল্য লক্ষণ বিশিষ্ট</p>
+<p>ডাক্তারগণ বর্ত্ত অভিহিত হইতেছে। এখন</p>
+<p>তাঁহাদের মতে ইহা Malaria হইতে একটা अयर हेहांबरे व्यवशाखतराज्य (य व्यव Malarial cachexia বলিয়া অভিচিত চইত ও</p>
+<p>স্বতন্ন ব্যাধি। Malaria রোগে যে জাতীয় মাহাতে উপযুক্ত মাত্রায় কুইনাইন প্রযোগ</p>
+<p>বীজাণু রক্তে পরিদৃষ্ট হয়, এই জবে एজ্জাতীয় করিয়াও কোন ফল না পাওয়ায় তাৎকালীন</p>
+<p>বীজাণু দেখা যায় না। ইহার বীজাণু স্বতন্ত্র ৰহুনাথ নুৰোপাধ্যায়, হুৰ্য্যকুমার ঘোষ প্রভৃতি</p>
+<p>এবং তাহাকে Laishman Donovan প্রধান প্রস্থান ডাক্তারগণ নিভেদের দেশীয় bodies বলে ৷ কুইনাইন এই সকল Parasitesএর উপর কোন কার্য্য করে না। কোন ঔষধের প্রতি কোন লক্ষ্য না করিয়া অধিক</p>
+<p>কোন ক্ষেত্রে প্রথম হইতেই এই জয় উৎপর মাত্রায় কুইনাইন প্রয়োগের উপদেশ দিতেন, en, for aftaiter wie Malarian -সেই জন আৰু আবান Malaria হইতে</p>
+<p>পুরাতন অবস্থায় ঐ বীজাণুগুলি শরীরেয় পূর্ব রোগ বলিয়া দেশের প্রধান প্রধান- ৮ম বর্ষ, ১ম সংখ্যা ]</p>
+<p>কলাজর। ভিতর প্রবেশ করিয়া বংশ বিস্তার করে;</p>
+<p>Azar a Bata Injection ditata afaco</p>
+<p>আরম্ভ করেন এবং সেই সংবাদ অবগত হইয়া তথন Malarias বীজাণুগুলি নষ্ট হইয়া যায</p>
+<p>জনাই মানে Sir Leonard Rodgers रनिहा (महे Malaria এই জরে পরিণত হয়।</p>
+<p>কলিকাতা মেডিক্যাল কলেকে, অক্টোবর আবার অনেক ক্ষেত্র দেখা যায় যে, Mala</p>
+<p>মাসে কলিকাতার School of Tropical ria এবং কালাম্বরে উভয় জাতীয় বীজাপুই</p>
+<p>Medi ine a E. Muir age saze a: ara (side by side) खरहान करता</p>
+<p>আৰের জলাই মাসে শিলংন্তিত Pasteur as sars Statal Black Fever</p>
+<p>Institutea Knowles कई क कानावत्वक करकन। Black Fever कथांगे वारना</p>
+<p>রোগীর উপর এই ঔষধের Intravenous "কালাজরের" ইংরাজী অন্তবাদ।</p>
+<p>Injection পরীক্ষিত হয়। সেই হইতে ‘‘কালাজর” কথাটা উদ্দ ---- কালা</p>
+<p>আজ পর্যান্ত পরম্পরাক্রমে এই Injection (deadly) এবং আজর (পীড়া) হইতে</p>
+<p>চলিয়া আসিতেছে। উৎপন্ন : কিন্ধা এই রোগে রোগীর বর্ণ কাল</p>
+<p>ডাক্তারগণ বলেন যে, কালাজরে রোগীর হয় বলিয়া কালা (Black) এবং আজর</p>
+<p>অঙ্গুলির রক্ত পরীক্ষা করিলে রোগ অনেক (পাড়া) কছে Leishman সাহেৰ এই</p>
+<p>সময় সম্যক নির্দ্ধারিত হয় না। প্রীহা কিন্ধা যুক্ত রোগ আবিষ্কার কয়িাচেন বলিয়া ইহার অপর</p>
+<p>Puncture कतिश तुक लहेश भुतीका कतिएक ata 'Leishmaniasis'</p>
+<p>হয়। কিন্তু প্রীহা বিদ্ধ করিয়া রক্ত পরীক্ষা অতি এই রোগের চিকিৎসায় এ কাল পর্যাস্ত</p>
+<p>বিপজ্জনক এবং অনেক সময় চিকিৎসারজের ডাক্তারেরা কিছই করিয়া উঠিতে পারিতেন</p>
+<p>পূর্ব্বেই পরীক্ষার মহিমাতেই রোগী প্রাণত্যাগ না। কারণ কুইনাইন এ ক্ষেত্রে কোনই কার্য্য করে না। ওঁ হারা কুইনাইন খাওয়াইয়া</p>
+<p>বৰ্ত্তমানে ইহাই ধৰন স্থির সিদ্ধান্ত, তথন থাওয়াইয়া রোগীর শেষ করিয়া চাডিতেন।</p>
+<p>পূর্বাবতী ডাক্তারগণ কি হুক্ত এই রোগকে</p>
+<p>পাস্চান্ত্য দেলে Antimony লইয়া যে</p>
+<p>Malarial cachexia बनिएछन अवर (कनहे পরীক্ষা চলিতেছিল, তাহার ফলে রুসিয়ার</p>
+<p>বা ইহাতে অত্যধিক মাত্রায় কুইনাইন প্রয়োগ Martin &amp; Laboeuf &gt;&gt;+ 3: 9(9</p>
+<p>করা উচিত-এবপ্রকার উপদেশ দিতেন. Try panosomiasis (3719 Tartar</p>
+<p>তাহা বুঝিয়া উঠা কঠিন; এখন আবার Emetic etata (Intravenous) कृत्रिका-</p>
+<p>তাহারাই বলিতেছেন,-Antimony salts fstan Vianna and Machado</p>
+<p>এর Injection ভির আরোগ্য হয় না। &gt;&gt;&gt; 2 बी: जाव रहे। नीरनान 'American</p>
+<p>আবার কিছুকাল পরে তাঁহারা কোন্ তথ্য Muco cutaneous Leishmaniasis'</p>
+<p>আবিস্বার করিবেন তাহা ওগবান জানেন। cates Antimony deats acar 1 sase</p>
+<p>তথনকার দিনের ডাক্তারগণ যেমন আয়ু- গ্রী: অব্দের ফেব্রুগারী মাসে caronia and</p>
+<p>ৰ্বেদের মুগু চৰ্বাণ করিতে করিতে এই রোগে Dicristina देहानीएउ Infantile Kala</p>
+<p>আয়ক্রেল--- আশ্বিন।</p>
+<p>িদম বর্ষ: ১ম সংখ্যা</p>
+<p>এদেশে আমদানী হয়, প্রধান প্রধান ডাক্তার কুইনাইনকে সারাৎসার ও পরাৎপর বলিয়া</p>
+<p>গণ হইতে সাধারণ কম্পাউগু'র পর্যাস্ত সকলেই প্রচার করিতেন, এখনকার দিনের ডাক্তারগণ আবার Antimony Injection 7</p>
+<p>তাহার দালাল। তাঁহারা নিজেদের লন্মী. সেই রকম মনে করিতেছেন।</p>
+<p>এই ভাবে পায়ে ঠেলিডেচেন, কিন্তু ইহার যে Dr. Rodgers fagt Dr. Muir-</p>
+<p>পরিণাম হি- একবারও ভাবিয়া দথেন না। ইইাদের কথা ধরিনা, কারণ বদিও তাঁহাবা</p>
+<p>তাঁহাদের এমনই পাশ্চাতা-প্রীতি যে মায়ের</p>
+<p>হুবন্ধিত অন আপেক্ষা পাশ্চাত্যের উচ্ছিষ্টে এদেশে চিকিৎসা কার্য্য করিতেছেন, তথাপি</p>
+<p>অধিকতর আশক্তি। তাহারা বিদেশী, নিজেদের চিকিৎসা বিজ্ঞান পরিত্যাগ করিয়া এ দেশীয় চিকিৎসাশাস্ত---</p>
+<p>১৮৫৭ খ্রীষ্টাব্বে ভারতবর্ষে বিশ্ববিষ্ঠালয় আযুর্ব্বেদের ঔষধ সমূহ যে পরীক্ষা করিবেন;</p>
+<p>প্রবর্ত্তিত হইবার সঙ্গে সঙ্গে পাশ্চাত্য চিকিৎসা ইহা কথনও আশা করা যায় না। কিন্ত</p>
+<p>শিক্ষার প্রচলন হয়। কিন্তু কই আজ এ দেশীয় লোক যাহারা চিকিৎসা বিজ্ঞান</p>
+<p>পৰ্য্যস্ত এমন কোন চিকিৎসকের আবির্ভাব অধ্যয়ন করিয়াছেন, তাঁহাদের নিজেদের আয়-</p>
+<p>হইল না-- যিনি চিকিৎসা, জগতে কোন নতন</p>
+<p>তথ্য প্রদান করিয়াছেন। তাঁহাদের জীবনের কেলোক উষধ সকলের স্রফলতা উপলব্ধির ‘হিরিবার চেটা না পাওয়াবড়ই পরিতাপের</p>
+<p>উদ্দেশ্ত কেবল পাশ্চাত্য পণ্ডিতগণের বিচা ধার বিষয়। আমরা তাঁহাদের নিকট এরপ আশা</p>
+<p>করা এবং আয়ুর্ব্বেদের কুৎসা রটান। আজ-</p>
+<p>কাল কালাজরে তাঁহারা বে Antimony করিতে পারি। মাইকেলের ভাষায় আমরা তাঁহাদিগকে বলি —</p>
+<p>Salts un Intravenons Injection “ওরে বাছা, মাতৃকোষে রতনের রাজি,</p>
+<p>দিতেছেন, তাহা বড়ই বিপজ্জনক। উদাহরণ</p>
+<p>থরণ করেকটা স্থল দেখান যাইতেছে। এ ভিথারী দশা তবে কেন তোর আজি ?”</p>
+<p>&gt; Antimonya Intravenons কিন্দু তাঁহারা কি ইহা করিবেন গ</p>
+<p>Injection (Feat ate afe cotas পাশ্চাতা শিক্ষায় নিক্ষিত ডাক্তারগণ</p>
+<p>কারণে ঔষধ একটও শিরার বাহিরে লাগে. পাশ্চাত্যভাবেই মন্দগুল। যদিও ইংদের মধ্যে ২া১ জন আয়ুর্বেদে প্রতি শ্রদ্ধাসম্পর,</p>
+<p>তবে সেই স্থান পাকিয়া পুঁয় ও ক্লেদ উৎপন</p>
+<p>হর এবং রোগী অত্যস্ত যন্ত্রণা অন্তত্তর করে। তথাপি বাল্যকাল হইতে আধুনিক শিক্ষা প্রভাবে আযুর্বেদীয় ঊষধ প্রয়োগ করিতে</p>
+<p>শিরায় বায়ু প্রবেশ করিলে আরও বিপদ, সাহসী হন না। তাঁহাদের পাশ্চাত্য প্রীতি</p>
+<p>তাহাতে হৃৎযন্ত্রের ক্রিয়া বন্ধ হইয়া মৃত্যুরই এত অধিফ যে, তাঁহারা দেশীয় পথ্য পর্যান্ত</p>
+<p>সমধিক সন্তাবনা। সাধারণতঃ ডাক্তার রোগীকে ব্যবস্থা করিতে চাহেন না। দেশ-</p>
+<p>বাবুদের অসতর্কতার জন্তুই উক্ত বিপদ ঘটিয়া নায়ক, খোদার বান্দা মহম্মদ আলী একবার</p>
+<p>থাকে এবং অন্থির প্রকৃতির লোক বিশেষতঃ প্রসঙ্গক্রমে কলিয়াছিলেন যে, বৎসরে প্রায়</p>
+<p>চঞ্চণ বালকবালিকার শরীরে ইহা প্রয়োগ ৩৫ কোটি টাকার যে বিদেশী ঔষধ ও পথা</p>
+<p>করা একপ্রকার অসম্ভব। भ्य थर्थ, २म मःथा। ]</p>
+<p>কলাজর।</p>
+<p>সময় যদি রোগী ক্ষধার তাড়নায় ষদ্যজ্ঞা ু ২। রক্ত ভাহার স্বাভাবিক গতি লইয়া</p>
+<p>আহার করে, তাহা হইলে প্রবল মতীসার চলিতেতে। এরপ অবস্থায় সম্পূর্ণ অপ্রা-</p>
+<p>আইদে। কতিক পদ্ধতিতে অধিক পরিমাণে দ্রের পদার্থ শিবার ভিতর প্রাবেশ করাইলে রজের গতি</p>
+<p>৬। মাত্রা নির্দ্ধারণ ইছার আর একটা</p>
+<p>গুরুতর ব্যাপার। সামান্ত মাত্রাধিকা ঘটিলেই এবং স্বভাব ব্যাহত হয়। সুতরাং Injec-</p>
+<p>ইহার হারা শারীরিক যন্ত্রগুলি অনাবশ্রক tion us करन मंत्रीरत (य योकानि कारग,</p>
+<p>ভাবে উত্ত্বন্ধিত হইয়া থাকে ও নানা প্রকার ভাহাতে দেখা যায় যে, অধিকাংশ স্থলেই</p>
+<p>উপসর্গ আনয়ন করে। কাসিতে কাসিতে রোগীর দম বন্ধ হইয়া</p>
+<p>৭। Injection গৃইতে আরম্ভ করিলে আসিবার উপক্রম হয়, চক্ষু লোহিত বর্ণ</p>
+<p>কালাজ্বের বীজাণুগুলিকে হীনবল করিয়া ধারণ করে এবং রোগী বমন করিতে আরন্ড</p>
+<p>রক্ত হইতে সরাইয়া দেয় এবং বীষ্ণাণগুলি করে। এই সকল কারণে গর্ভিনী ও কোমল প্রকৃতি লোকের শরীরে Injection দেওয়া</p>
+<p>তথন মজ্জা প্রভতি আভায়ের ধাত আশ্রয় চলে না।</p>
+<p>করে। এই জন্ত রোগী প্রথম প্রথম কন্তকটা ৩। কালা জরে অত্যন্ত হক্তহীনতা</p>
+<p>रूइडा (बांध करता किन्द भूनः भूनः Injec- উপস্থিত হয়। সেই জন্ম রক্ত সঞ্চালনী যন্ত্র tion লইতে থাকিলে বীজাণগুলি Injection-</p>
+<p>সাত্ম্য হইয়া উঠে। কিছকাল পরে হেত্বন্তর সমূহ হুর্বল হইয়া পড়ে। Antimony Salfsus weit us bei Blood Pressure</p>
+<p>সেবন জন্ত কিন্ধা কালপ্রভাবে লরবল হইয়া কমাইয়া দেয়, স্থতরাং লেখানে Blood</p>
+<p>পুনবায় রক্তাদি ধাতুকে আশ্রয় করিয়া Pressure কমিয়া আইসে, সে স্থলে ইহা</p>
+<p>প্রবলবেগে রোগের পুনরাক্রমণ আনমন প্রয়োগে বিশেষ অপকার সাধিত হইয়া</p>
+<p>करता जयन Injection दाता</p>
+<p>কোনও থাকে। দীর্ঘকাল ব্যাপিয়া ইহার Injec-</p>
+<p>ফল পাওয়া যায় না। tion नहेए बाकिल Fatty Degenera-</p>
+<p>৮। আজকাল অনেক কেত্রে দেখা tion of the Heart হইয়া থাকে।</p>
+<p>যায় যে নীৰ্ঘকাল কালাজ্বে ভুগিয়া ভূগিয়া ৪। ইহা দুসফুস, খাসনলী এবং</p>
+<p>রোগীর বুকের প্রদাহ (Inflammation পাকস্থলীর উগ্রতাসাধক ( Irrifant ) বলিয়া of Kidneys) উপস্থিত হয়। অনেকে যেখানে কালাজবের উপদ্রবরূপে Pnen-</p>
+<p>বলেন ইহা Antmony Injection এর monia, Bronchitis, Broncho Pneu-</p>
+<p>ফল। এই সকল কারণে এই Injection monia, আম অতীসার (Dysentry)</p>
+<p>হৰ্বন এবং কোমল প্ৰকৃতি ভারতবাসীর পক্ষ এবং অতিসার বিশ্বমান থাকে, সে স্থলে ইহা</p>
+<p>সম্পূর্ণ অন্থপযোগী। ডাক্তারগণ বলেন, প্রযোগ করা চলে না।</p>
+<p>Antimony Injection কালাজরের বিশিষ্ট</p>
+<p>৫। ইহার Injection লইলে রোগীর</p>
+<p>ঔষণ ( Specifie ), যদি তাহারই হর তবে প্রথম প্রথম অত্যস্ত কুধা বৃদ্ধি হয়। সেই</p>
+<p>রোগীর আরোগ্য লাভ করিতে এত বিলম্ব</p>
+<p>আয়র্কেন – আখিন।</p>
+<p>া ৮ম বর্ষ, ১ম'সংখ্যা इस त्रम ? अर्जे Injection पत्र करम phor of oline oil ) # Intramuscular কোনই ফল হয় না- ইচাই ভাঁচাদের অভিমত</p>
+<p>Intramuscular Injection an distan অধিকন্ত প্রাহা প্রভতি কমাইবার অন্ত T. C.</p>
+<p>हब्र (कस ? C. O. ( Terpentine, creosote cam-</p>
+<p>Energy ( 0744: )</p>
+<p>Par LANG</p>
+<p>2 - 19-2- Anton Street</p>
+<p>বিবিধ প্রসঙ্গ। STATISTIC STATIS বাঙ্গালার স্বাস্থ্য। - কলিকাতা এবং মফ:-</p>
+<p>উৎসবে মাতিবে কেমন করিয়া। রোগের স্বল-বান্ধালার সকল স্থানের স্বাস্থ্যই এবার</p>
+<p>জালা, শোকের জালা, সর্ববেক্ষা অর্থের অনেকটা ভাল বলিতে পারা যায়। এসময়</p>
+<p>জালাই বালালালীর এখন যে প্রবল, শরৎকালে জগন্মাতার আগমনের সময় মফঃ-</p>
+<p>বালালীর জগরে বল আসিবে কোথা স্বল বাসী মালেরিয়া-রাক্ষসীর প্রশীডনে</p>
+<p>হইতে! জনয়ের বল না থাকিলে মনের স্বস্তি যে উৎকৃষ্ঠিত হাঁয়া থাকেন. এবার অনেক</p>
+<p>অসন্তব। লাও মা হুগতি হারিণী ক্ষরপূর্ণা স্থানেই তাহার কথা গুনা যাইতেছে না।</p>
+<p>জননী আমার। বাঙ্গালীর সকল দৈত্ত অপ- তবে বলা যায় না ইহার পর কি হইবে।</p>
+<p>নোদন করিয়া ভাহাকে ছ’বেলা ছ’মঠা পেট ডেন্থ জর।—এবার ম্যালেরিয়া কম</p>
+<p>ভরিয়া থাইতে দাও, সারা বৎসর পরে ডোমার থাকুক, ডেক্স জরটা কিন্তু বাঙ্গালা জুড়িয়া</p>
+<p>পুৰুায় ভক্তি ক্ষর্য্য প্রদানে যে আত্মহারা অপ্রতিহত ভাবে চলিতেছে। কলিকাতায়</p>
+<p>हरेरेर । देहात आकांभ अकट्टे (रमी। अहे एक खरतत</p>
+<p>পূজার বাজার। - অন্তান্ত ৰৎসর অপেক্ষা আকার এক জাতীয় ও নহে, -- নানা মৃর্তিতে</p>
+<p>এবৎসর পূজার বাজারেও খেন লোক জমি- এই জর দেশে প্রতাব বিস্তার করিয়াছে।</p>
+<p>তেছে না। ক্রেতা নাই, অনেক বিক্রেতাই ডবে এই জরে মৃত্যুর পরিমাণ কম-এই</p>
+<p>কেবল বিপণী সাজাইয়া ৰসিয়া থাকিতে য, মঙ্গল।</p>
+<p>তেছে। বড় বড় কাপড়ের দোকানে অন্তান্য</p>
+<p>TRANSFER SALES মায়েয় পূজা।--বিশ্বমাতার পূজার আয়ো-</p>
+<p>বৎসর ভিড়ের মধ্যে প্রবেশ করিয়া যেরপ জনে আগে যেরূপ দেশের সমগ্র অধিবাসীর</p>
+<p>কাণড কেনা শক্ত হইত,এবার সে গগুগোলই মনেই একটা জাগরণের সাড়া পড়িয়া যাইত,</p>
+<p>নাই। ফলে এবৎসর দারুণ অর্থ রুচ্ছ তার এবার তাহা বড় লকিত হইতেছে না। ইহার</p>
+<p>অনেক বিক্রেডাকেই বিষম চিন্তায় কাটাইতে সকপ্রধান কারণ দেশবাশীর দারণ অর্থাভাব।</p>
+<p>১ইতেছে। ওধু কাপড়ের দোকান নহে, बाकालीन कररब वन नाहे, भरन भाखि नाहे,</p>
+<p>মনোহারি দোকান, পুস্তকের দোকান- প্রাণে হথ নাই, আগের মত বাঙ্গালী পুজার</p>
+<p>সকলের অবস্থাই প্রার একরেশ। কবিরাজ শ্রীস্করেন্দ্রকুমার দাশ গুপ্ত কাব্যতীর্থ কর্ত্তক ২০৯, কর্ণওয়ালিশ ষ্ট্রীট, গোবর্দ্ধন প্রেস হইতে মুদ্রিত ও ১৭।১৯মং আমবাজার ব্রিদ্ধ রোড, হইতে মুদ্রাকর কন্তৃক প্রকাশিত।</p>
+<p><em>Scan pages 20–33 of the <a href="https://www.indianculture.gov.in/rare-books/title=আয়ুর্ব্বেদ,_৮ম_বর্ষ,_সংখ্যা_১-_২/nid=2653538">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>(Anæmia) উৎপন্ন হয় এবং ক্রমশঃ অত্য-</p>
+<p>(৪) মৃত্রবন্তা । — মূত্রয় ধরে অধিক ধিক রক্তহীন হইলে তৎসঙ্গে কামলা রোগ</p>
+<p>পরিমাণে রক্ত সঞ্চিত হইয়া থাকে এবং ( Jaundice ) বা छात्रा উৎপন্ন হইয়া থাকে।</p>
+<p>প্রবল রোগে ইহাদের কৈশিক শিরাসমূহের কোন কোন যন্ত্রের কৈশিক শিরাসমূহ এই</p>
+<p>পথ রুদ্ধ হইয়া যায় এবং পুরাতন রোগে मकन कीरानू बाता शतिराखि ७ कार क इन्न।</p>
+<p>ইহাদের আয়তন বুদ্ধি প্রাপ্ত হর এবং বর্ণ্যন্তব্য শরীরে নানাস্থান হইতে রক্ত নির্গত হইতে</p>
+<p>যুক্ত হইয়া থাকে। অন্তবীক্ষণ যন্ত্ৰ ছারা এই পারে, তাহা প্রায় সাংঘাতিক হয়।</p>
+<p>সকল বর্ণাদ্রব্য মুত্রযন্ত্রস্থ কোষ ও নল সমূহে</p>
+<p>(२) झीटा।-रेश महत्राहत या अक.</p>
+<p>দেখিতে পাওয়া যায়। প্রাবল করে সচরাচর&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. বৈত্যের কথা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. বৈত্যের কথা
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. আয়ুৰ্বেদীয় চিকিৎসা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. আয়ুৰ্বেদীয় চিকিৎসা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

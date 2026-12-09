@@ -1,0 +1,705 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2653586-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. শিশুচর্যা - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. শিশুচর্যা
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্ব্বেদ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-of-india-national-library-calcutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+GOVERNMENT OF INDIA / NATIONAL LIBRARY, CALCUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. শিশুচর্ষ্যা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. হিন্দু স্বাস্থ্য নীতি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. বনোষধি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. বিবিধ প্রসঙ্গ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. চরকের চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. শিশুচর্যা
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. শিশুচর্যা
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 শিশুচর্যা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. আয়ুর্বেদোক্ত জীবনীয়গণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. প্রাচীন চিকিৎসকের পরীক্ষিত মৃষ্টিযোগ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. পরমায় প্রসঙ্গ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. কয়েকটি বনৌষধি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. পরিভাবা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. আয়ুর্বেদে অ্যানাটমী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 শিশুচর্যা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7">Chapter 7: শিশুচর্যা<a class="headerlink" href="#chapter-7" title="Permanent link">&para;</a></h1>
+<h2 id="71">7.1 শিশুচর্যা<a class="headerlink" href="#71" title="Permanent link">&para;</a></h2>
+<p>।ম বর্ষ, ২র সংখ্যা]</p>
+<p>শিশুচর্যা ।</p>
+<p>জল মিশাইয়া থাওয়াইয়া দিলে তথনই পেটের করা উচিত। যাহাতে তাঁহাদেরও রীতিমত</p>
+<p>ব্যথা ভাল হইয়া যায়, হজমণ্ড বেশ হয়। কোষ্ঠ সরল থাকে, এরপ আহারাদি করিতে হইবে, এবং গোছগ্ব পান করিতে থাকিলে, এ</p>
+<p>আবুযদি শিশুর ভাল দান্তনা হওয়ার ছধ্বের সহিত একটু সরও বেশ করিয়া গুলিয়া</p>
+<p>জন্স, অথবা একেবারে মল বন্ধ থাকার জন্স</p>
+<p>পেট কামড়াইতে থাকে, তবে পেটে একট থাওয়ান আবশ্রক। তদ্তির সন্তঃ মল পরি-</p>
+<p>গরম সর্ধপতৈল বা ডারপিন তৈল মালিস জারের আবস্থক হইলে পানের বোঁটা অথবা</p>
+<p>করিরা দিবে এবং একটু গরম স্তাকৃড়া খুব এক টুকুরা নরম সাবান সরু বাতির মত</p>
+<p>গরম জলে ভিজ্ঞাইয়া বেশ করিরা নিঙ ড়াইয়া করিয়া কাটিয়া শিশুর মলম্বারেপ্রবেশ করাইয়া</p>
+<p>গরম গরম স্বেদ দিতে থাকিবে। দিলে অলক্ষণ মধ্যেই মল পরিষ্কার হইয়া</p>
+<p>এইরপ থাকে।</p>
+<p>করিলেই সব ডাল হইগা যাইবে। যে সকল শিশুর যক্ততের ক্রিমার দোষে</p>
+<p>অচিরজাত শিশুর মলবদ্ধের জন্ম পেট কোষ্ঠকাঠিন্স হয়, তাহাদিগকে প্রত্যহ প্রাতে</p>
+<p>কামড়াইতে থাকিলে, একটা “মুক্তাবৰীর” দশ পনের ফোঁটা করিয়া ‘কালমেঘের’ রস</p>
+<p>পাতা রগড়াইয়া বালকের মলম্বারে প্রবেশ অথবা শিউলী পাতার রস, ফোঁটা কত মধুর</p>
+<p>করাইয়া দিবে, অথবা পানের বোঁটায় একটু সহিত মিশাইয়া ধাওয়াইলে বিশেষ উপকার</p>
+<p>রেডির তৈল লাগাইয়া শিশুর মলম্বারে প্রবেশ হইয়া থাকে।</p>
+<p>করাইয়া দিবে-তথনই দান্ত পরিষ্কার হইয়া</p>
+<p>শিশুর পেট-কামডান।</p>
+<p>যাইবে; পেট ব্যথাও ভাল হইয়া যাইবে।</p>
+<p>সাবানের সরু বাতি দিয়া দাস্ত পরিষ্কারের অনিয়মিত আহার বা অতিভোজন</p>
+<p>ৰুথাও পূৰ্ব্বে বলা হইয়াছে। কিম্বা অধিক পরিমাণে হগ্ধ বা দূষিত মাতৃস্তত</p>
+<p>ডাক্তারেরা পান করিলে, অথবা পেটের মধ্যে কৃমি</p>
+<p>এরপ স্থলে গিসিরিনের পিচকারী দিয়া জন্মিলে কিম্বা রীতিমত মল পরিষ্কার না</p>
+<p>'বাজে' করাইয়া থাকেন। হইলে শিশুদিগের পেটে শুল বেদনা অর্থাৎ</p>
+<p>আর যদি পেটফাঁপার জন্স পেট কামড়াইতে</p>
+<p>থাকে, তবে শিশুর নাভির গর্তটকু বাদ পেট কামডাইতে থাকে। পেটে ব্যথা আরম্ভ হইলে শিশু পেটটাকে শক্ত করে ও</p>
+<p>দিয়া উহার চারিদিকে একটু চুণ লাগাইয়া</p>
+<p>দিবে : দেখিবে অল্প সময়ের মধ্যেই শিশু সম্পূর্ণ হাঁট গুটাইয়া পেটের উপর চাপ দিতে চেষ্টা</p>
+<p>স্বন্থ হইয়াছে, পেটের ফাঁপ চলিয়া গিয়াঁছে। করে, কখনও বা যন্ত্রণায় অস্থির হইয়া কাঁদিতে থাকে।</p>
+<p>শিশুর উদরাময়। আহারের অনিয়মে পেটব্যথা আরম্ভ হইলে গোটাকত যোয়ান, একটা গোলমরিচ</p>
+<p>শিশু সকল জন্মাবার পর হইতেই চুই</p>
+<p>হইতে পাঁচ ছয় বার পর্যন্ত মলত্যাগ করে. ও অতি সামান্য একটু সৈদ্ধৰ লবণ বেশ</p>
+<p>উহা তাহাদের স্বাভাবিক। বেশী বেশী দাস্ত করিয়া বাঁটিয়া জলে গুলিয়া খাঁওয়াইয়া দিলে</p>
+<p>হইতে থাকিলে অস্থখ বলিয়া জানিবে। অথবা ফোঁটা চার পাঁচ যোয়ানের আরক</p>
+<p>আয়ুর্ব্বেদ-কার্ত্তিক।</p>
+<p>ি পম বর্ষ, হয় সংখ্যা</p>
+<p>আধপোয়া আন্দাজ অবশিষ্ট থাকিবে, তথন সকল শিশুরই ছেলেবেলায় পেটের অস্থ</p>
+<p>নামাইয়া একটু একটু করিয়া শিশুকে হটরা থাকে। পেটের অরুধ হইলে তত্সদাত্রী</p>
+<p>গাঁওয়াইতে থাকিবে এবং প্রতিবারে চু'চার জননী বা ধাত্তীকে বিশেষ নিয়মে ধাবিতে</p>
+<p>ফোঁটা করিয়া চুণের ভল ভাহার সহিত হয়। পেটের অস্তর্থে যে সকল আহারাদি</p>
+<p>মিশাইয়া দিবে; কিছা বালি সিদ্ধ করিবার নিষিষ্ক, সে সকল দ্রব্য জননীকে সম্পূর্ণরূপে</p>
+<p>সময় সামান্স ড’টী যোয়ান একট পরিষ্ঠার পরিত্যাগ করিতে হইবে এবং যাহাতে মন</p>
+<p>ন্তাকডায় বাঁধিয়া, যখন বালি সিদ্ধ করিবে, সর্বদা প্রফুল থাকে, সে বিষয়েও লক্ষ্য রাখিতে</p>
+<p>তথন উহাতে ছাড়িয়া দিবে এবং বালি হইবে। কেন না জননীর মানসিক উত্তেজনা</p>
+<p>হইয়া গেলে এ যোয়ানের পুঁটল টা উড়াইয়া ৰা অবসাদ ও অনেক সময় শিশুর উদরাময়ের কারণ হইয়া থাকে।</p>
+<p>লইবে। ইহাতে বালকের খান্স শীঘ্র পরি-</p>
+<p>পাক হইবে এবং পেটের অন্থখেরও বিশেষ হুস্থ শিশ্তগণ যে মলত্যাগ করে, তাহার</p>
+<p>উপকার হইবে। রং হলদে এব: তাহাতে কোন দুর্গন্ধ থাকে</p>
+<p>State LAND IN</p>
+<p>যেসকল শিশু বিলাতি উপায়ে বোতলের না। যদি মল খব তরল ও মলের বর্ণ সাদা,</p>
+<p>দুগ্ধ পান করিয়া থাকে, তাহাদের প্রায়ই কাল, সবুজ বা চানা চানা মত, কিম্বা ডিম</p>
+<p>পেটের অস্থগ হইতে দেখা যায়। কেন না দিম মন্ত হয়, তবে তাহাতে হুৰ্গন্ধ থাকে.</p>
+<p>বোতল ভাল করিয়া না ধইয়া সেই বোতলে পেট কাপে, বমি করে ও শিশু খুব চটফট</p>
+<p>পুনরায় গরম ডুধ পুবিলেই ডুধ নট্ট হুইয়া করে বা স্থান হইয়া যায়, তবে তাহার পেটের</p>
+<p>যায়। ঐ বিরুত ডগ্ন পানে অচিরে বালকের অন্থথ বলিয়া জানিবে এবং শীঘ্রই তাহার</p>
+<p>পেট ফাঁপা. বমি ও অজীর্ণদোষ প্রভৃতি দেখা প্রতীকারের চেষ্টা করিবে।</p>
+<p>যায়। স্নতরাং বালককে প্রথম হইতেই তর্জপায়ী শিশুর পেটের অস্থখ চইলেই</p>
+<p>বোডলের দুগ্ধ পান করাইতে অভ্যাস করান ন্থন দেওয়া বন্ধ করিয়া দিবে ও অনতয়</p>
+<p>উচিত নয়। তদ্তির শিশুদিগের জন্ম যে পরীক্ষা করিয়া দেখিবে তাহাতে কোন প্রকার দোষ আছে কি না। যদি কিছ</p>
+<p>সকল বিলাতী হুগ্ন বা থান্ত এদেশে বিক্রয়ার্থ লোৰ থাকে, তবে (১) পৰ্ব্বকথিত উপায়</p>
+<p>আসিয়া থাকে, সে সকল যে অবিকৃত</p>
+<p>অবস্থায় থাকে, একথাও দৃঢ়ভাবে বলিতে দারা তাহার প্রতীকার করিবে এবং শিশুর</p>
+<p>পারা যায় না। এ সকল ক্রিম শিশুখাছা আহারের জন্ম পরিছদ্ধ শটীচর্ণ (২) অথব</p>
+<p>বিরুত বা নষ্ট হইয়াছে কি না, তাহাও শ্বৰ ভাল একতোলা বালি একসের আন্দাজ</p>
+<p>সাধারণের বঝিবার উপায় নাই। যখন জলে গুলিয়া সিদ্ধ করিতে থাকিবে: যখন</p>
+<p>সচরাচর দেখা যায় যে, আহারের দোষেই ( ) ন্তরুছাই-প্রতীকার প্রকরণে স্রষ্টব্য। (২) ‘শটীফড’ বাজারে কিনিতে পাওয়া</p>
+<p>শিশুদিগের উদরাময় ঘটিয়া থাকে, তখন ষায়। পশ্চিম প্রদেশে পরিশুদ্ধ শটীচুর্ণ</p>
+<p>ভাল করিয়া পরীক্ষা না করিয়া বিলাতী ‘তীখুর’ নামে পরিচিত।</p>
+<p>থান্থ বা হগ্ধ শিশুদিগের আহারের জন্ম</p>
+<p>শিশুচর্য্যা। नम नर्य, २ म मध्या ]</p>
+<p>করিতে হইবে। যে সকল শিশু গোছয প্রদান করা বৃদ্ধিয়ানের কর্ম্ম নহে। আনেকেই</p>
+<p>পান করে, তাহাদের গোর্ড বন্ধ করিয়া 'বিলাতি ফুড' নাম ভনিলেই আনন্দে অধীর</p>
+<p>শটী বা বালি প্রভুতি দিতে হইবে, এবং হটয়া পডেন এবং ভালমন্দ বিচার না</p>
+<p>শিশুকে অত্যস্ত তুর্বল বিরেচনা করিলে কবিয়াই শিশুদের ব্যবহার করিতে দিয়া</p>
+<p>বালি বা শটীর সহিত অল্প পরিমাণে হুধ থাকেন। আমাদের মতে এ সকল কুত্রিম নিশুখান্য শিশুর স্বাস্থ্যের পক্ষে প্রায়ই অমুকুল</p>
+<p>মিশাইয়া দিতে পারা যায়।</p>
+<p>অতঃপর আমরা উদরাময়ে আয়র্কেদীয় হয় না। সেজন্ত বিলাভী থাতভোজী শিশু-</p>
+<p>চিকিৎসার অব্যর্থ মৃষ্টিযোগ সকল প্রকাশ গণের যুকুতের দোষ, উদরাময় ও অকাল</p>
+<p>করিতেছি। মৃত্যু পৰ্য্যস্ত যত অধিক দেখা যায়, তত</p>
+<p>উদরাময়। রোগের বাহুল্য বা অকালমৃত্য এদেশীয়</p>
+<p>সন্ত্রাজাত শিশু প্রথমে মায়ের স্তনচন্ধ গোড়স্কপায়ী শিশুগণের দেখা যায় না।</p>
+<p>খাইয়া যে দিনে চার পাঁচ বার কি ভয়বার ধান্তের কল্রিমতার জন্স সহবের শিশুর</p>
+<p>পর্যায় মলতাগি করে তাহাকে সাধারণত: মৃত্যসংখ্যাও পল্লীশিশুর মৃত্যসংখ্যা অপেকা</p>
+<p>পেটের অস্থ বলা হয় না। কেন না তথন অনেক অধিক বলিয়া আমাদের ধারণা।</p>
+<p>পাঁচ চয় বার মলত্যাগই স্বাভাবিক। যদি এখনও পলীগ্রামে মাতৃতনে চুপ্লের অল্লতা</p>
+<p>তাহার বেশী মল হয়, পেট কামডায়, সে জন্স হইলে গহস্তগণ স্থনদুষ্কের বুষ্কির জন্য</p>
+<p>শিশু প্রায়ই কাঁদিতে থাকে অথবা পেট ফাঁপে, নানাবিধ উপায় অবলম্বন কবিয়া থাকেন।</p>
+<p>কখন কখন বা জুধ খাইয়াই চানা চানা' বমি কিন্তু সহরে মাতন্তনে প্রভন্ত ডগ্ধ থাকিলেও</p>
+<p>কবিয়া ফেলে। শাদা শাদা কিংবা সবজ যখন সে ডপ্লের পরিবর্ত্তে বিলাতী বিশুষ্ক</p>
+<p>দ্বজ অথবা নানা রপ্তের বছবার মন্ত্রাগ কুত্রিম চন্ধ ভূমিষ্ট হইবামাত্রই শিশুকে পান</p>
+<p>করে ও শিশুর মুখ চোক বসিয়া যায় বা করান হইয়া থাকে, তথন চথ্যের অভাব</p>
+<p>য়ান হয়, তবেই শিশুর উদরাময় হইয়াছে হইলে তো কথাই নাই।</p>
+<p>বলিয়া জানিবে।</p>
+<p>পর্বেট</p>
+<p>বলা</p>
+<p>হইয়াছে. – আহারের</p>
+<p>উদরাময় চইলেই শিশুর আহারের দিকে দোষেই সাধারণত: শিশুদিগের পেটের</p>
+<p>সবিশেষ লক্ষ্য রাখিবে। যেহেত আহারের অস্তথ চইয়া থাকে। স্ততরাং শিশুদিগের</p>
+<p>দোষেই সাধারণতঃ শিশুদিগের পেটের অন্তথ আহার সম্বন্ধে জননী বা ধারীকে সর্বনা</p>
+<p>হইয়া থাকে। এজন্য ন্তন্ত্রপায়ী শিশুর পের্টের সতক থাকিতে হইবে। যতদিন পর্যান্ত সন্থান ন্তনচন্ধ পান করিবে, ততদিন জননী বা</p>
+<p>অস্তথ হইলেই স্তত্মদাত্রী জননী অথবা ধাত্রীর</p>
+<p>আহার সম্বন্ধে কঠোর নিয়ম পালন করিতে ধাত্রীর অন্তুচিত আহার প্রভৃতি পরিত্যাগ করা একাস্ত কর্ত্তব্য এবং স্তনপায়ী শিশুর</p>
+<p>বলিবে, এবং যাহাতে তাঁহাদের মানসিক অজীৰ্ণ বা উদরাময় দেখা দিলে জননীকেও</p>
+<p>কোনও প্রকার অশান্তি বা চিন্তা প্রভৃতি না আহারাদি সম্বন্ধে কঠোর নিয়ম প্রতিপালন</p>
+<p>জাগে, সে বিষয়েও দষ্টি রাখিবে।</p>
+<p>আয়ুর্কেন-কার্ত্তিক।</p>
+<p>ি পম বর্ষ, হয় সংখ্যা চিন্তা, রাত্রিজাগরণ, দিবানিন্তা, শোক,</p>
+<p>দুর্গ্ধটা নামাইয়া লইয়া বেলন্ত ও যোয়ান গুৰুপাৰু দ্বব্য ভোজন, ভক্তদ্ৰব্য জীৰ্ণ না</p>
+<p>তাহা হইতে তুলিয়া ফেলিয়া দিৰে। সেই হইতেই পুনরায় ভোজন প্রভৃতি নানাবিধ</p>
+<p>তথ একট বার্লি, সাগু বা শটীর পালোর অহিতকর আচরণের দ্বারা জননীগণের</p>
+<p>সহিত মিশাইয়া বাবে বেশী ও মাত্রায় কম সাভাবিক স্বাস্থ্যের বিকৃতি ঘটিয়া থাকে এবং</p>
+<p>করিয়া থাইতে দিলেই আহারের জন্ম আর সেম্বন্স তাঁহাদের স্তনচুগ্ধও বিরুত হইয়া</p>
+<p>শিশুর কোন প্রকার পেটের অন্তথ হইবার থাকে। সেই বিকৃত তথ্বপান করিলে শিশুরও</p>
+<p>ভয় থাকিবে না 1 উদ্যাময় প্রভৃতি নানাবিধ ব্যাধির উৎপত্তি</p>
+<p>উদরাময়ের চিকিৎসা। হয়। স্নতরাং শিশুর স্বাস্থাভয় হইলেও সর্বপ্রথমে ন্তন্সদাত্রী জননী বা ধাত্রীর স্বাস্থ্য</p>
+<p>বিকৃত মাতৃত্ব পান করাতে যে সকল</p>
+<p>শিশুর পের্টের অন্তথ দেখা দেয় এবং পরীরও কিরপ আছে দেখিতে হইবে এবং আবগুক মত তাঁহাদের আহারাদির বিশেষ পরিবর্ত্তন</p>
+<p>একট জুর জুর বলিয়া মনে করিয়া দিতে হইবে।</p>
+<p>তাহাদিগকে,---</p>
+<p>১। হরিতা, দারুহরিতা, যষ্টিমধু, কণ্ট- যে সকল সন্তান বেশীর ভাগ গোত্থ অথবা বিলাতী থাছের উপর নির্ভর করিয়া</p>
+<p>কারী ও ইস্তর্যব, এই সকল দ্রব্যের প্রত্যেকটী</p>
+<p>প৽ ছই আনা পরিমাণে লইয়া বেশ পরিষ্কার জীবন ধারণ করে, তাহাদের যদি পেটের</p>
+<p>করিয়া ধুইয়া শীলে ছেঁচিবে এবং একটা অন্তথ দেখা যায়, তাহা হইতে তৎক্ষণাৎ গোছম্ব বা বিলাভী ছম্ব বন্ধ করিয়া দিতে</p>
+<p>মাটির পাত্রে আধপোয়া জল দিয়া কাঠের হইবে। অনেক সময়ে বিলাভী থান্ত বা</p>
+<p>জালে সিদ্ধ করিবে। যখন জল মরিয়া টিনের ডগ্ধ বন্ধ করিয়া দিডেই শিশুর উদরা-</p>
+<p>ষ্মাধচটাক আন্দাজ অৰশিষ্ট থাকিবে, তথন ময়ের নিরন্তি হইতে দেখা গিয়াছে। বিলাতী</p>
+<p>উহা নামাইয়া ছাঁকিয়া একবারে অথবা তুই</p>
+<p>তিন বারে শিশুকে পান করাইয়া দিবে। থান্ন বা দগা সব সময়েই যে অবিকৃত অবস্থায় এদেশে আসিয়া থাকে, এমন তো মনে</p>
+<p>অথবা.-</p>
+<p>হরিন্ডা, দেরদারু, সরলকাষ্ঠ, গজপিপুল হয়না।</p>
+<p>রহতী, কন্টকারী চাকুলে ও গুলুজা এই যে সকল বালকের গোত্গ ব্যতিরেকে</p>
+<p>সকলের চর্ণ সমান পরিমাণে লইয়া উত্তমরূপে অন্ত প্রকার থান্ত প্রাপ্তির সন্তাবনা নাই.</p>
+<p>মিশাইবে এবং তিন রতি হইতে চয় রতি তাহাদিগের পেটের অন্তথ হইলে, গোদ্ধধের</p>
+<p>মাত্রায় দিনে তিন বার মধু দিয়া বালককে দিন্তন জল ও হন্ধ এবং তাহাতে একটুক্রা</p>
+<p>খাওয়াইবে। যে সকল শিশু বহুদিন হইতে বেলগুঠ ( কচিবেল খণ্ড খণ্ড করিয়া শুকাইয়া</p>
+<p>পেটের অন্তর্থে কষ্ট পাইতেছে, শরীর খুব লইলেই বেলশ্ঠ হয়) আর গোটাকত</p>
+<p>ছৰ্বাল ও কিছুই খাইতে চায় না, তাহাদিগের যোয়ান ক্লাকডাত্তে বাঁখিয়া সবগুলি সিদ্ধ</p>
+<p>পক্ষে ইহা রিশেষ উপকারী। করিতে দিবে এবং খানিকটা জল থাকিতেই</p>
+<p>শিশুচর্ষ্যা। १म वर्ष, २म्र मःथा]</p>
+<p>না, কিন্তু ছুঃখের বিষয় এ হেন অমৃল্য ১৩। খাস। বায়ু বা বাত শ্লেমার</p>
+<p>চিকিৎসা এখন লুপ্তপ্রায়। ভারতবাসীর দ্বর্মল প্রকোপ। a service and</p>
+<p>ইন্দ্রিয়,অকাল বার্দ্ধক্য ও অকাল মৃত্যু চরকের ১৪। মৃত্রাঘাত। বায় জন্য।</p>
+<p>চিকিৎসারই লুপ্ত ভাবের জন্ত,—ডাক্তার ১৫। আগান। বায় জন্ত।</p>
+<p>ওয়াইজ এবং আমেরিকাবাসী ইংরাজেরা ১৬। তন্ত্রা। বায়ু বা বাত শ্লেমা জন্ত।</p>
+<p>পশ্বান্ত এ কথা বলিতে কুন্ঠিত হয়েন নাই। এজন্স স্থির করা যাইতে পারে, এই রোগ</p>
+<p>আমাদের ত্রভাগ্য তাই আমরাএ কথা বাত শ্লেমাৰণ ও ক্ষীণ-পিত্ত সন্নিপাত। অত-</p>
+<p>বুৰিতেছি না, তাই আমরা মহামূল্য রত্ন অমে এব তাপ ও স্বেদাদি এবং দশমূলাদি উহার</p>
+<p>আৰু কাচের আদর করিতে শিথিয়াছি। শ্বিষধ। সকল রোগের চিকিৎসাই এই</p>
+<p>এক কথায় আমাদের তুর্গতি – আমাদের রূপ লক্ষণ মিলাইয়া করা যাইতে পারে।</p>
+<p>মরণের পথ আমরাই যে পরিষ্কার করিয়া ফল কথা চরকের চিকিৎসা অপুর্ব্ব চিকিৎসা। এ চিকিৎসার তুলনা নাই। জগতের কোনো</p>
+<p>তুলিয়াছি -- ইহাই থাঁটি সত্য কথা।</p>
+<p>ইহার প্রতিকুলে বলিবার কিছুই নাই। চিকিৎসা শাস্ত্রই চরকের সমকক্ষ হইতে পারে</p>
+<p>A-5-511</p>
+<p>( পুর্বান্থবৃত্তি )</p>
+<p>িকবিরাজ শ্রীরাখাল দাস সেনগুপ্ত কাব্যতীর্থ ]</p>
+<p>100</p>
+<p>Kan See. V.</p>
+<p>1. 52.11</p>
+<p>অনেক স্থলে রমণীর কুচরিত্র স্বামীসহ-</p>
+<p>চোক উঠা।</p>
+<p>বাসে বিষমেহ ( গণোরিয়া ) প্রভৃতি, চুষ্টরোগ প্রসবের পরেই অথবা কিছুদিন পরে</p>
+<p>হুইতে দেখা যায়। যদি ঐ দুষ্ট রোগের জন্ম ঠান্তা বা ধোঁয়া প্রভৃতি লাগিয়া অনেক</p>
+<p>প্রসবকালে শোণিত-পুযাদি আব বর্ত্তমান</p>
+<p>থাকে, তাহা হইলে ঐ দূষিত দ্রব্য সংযোগে শিন্তর চোক উঠিতে দেখা যায়। চোক উঠিলে, চোক ফোলে,লাল হয়, পিচুটী কাটে,</p>
+<p>চোক উঠার মত হইয়া থাকে। তাহাতে জল পড়ে, চোক জুড়িয়া যায়। সেজন্ত শিশুর</p>
+<p>বিশেষ যত্ন করিয়া বিশেষজ্ঞ চিকিৎসক দ্বারা অত্যস্ত কষ্ট হয়, চোকের যন্ত্রণায় সর্বনা</p>
+<p>চিকিৎসা না করাইলে বালকের চোক একে- কাঁদিতে থাকে ও আলোর দিকে তাকাইতে</p>
+<p>বারে নষ্ট হইয়া যাইবার বিশেষ সম্ভাবনা।</p>
+<p>তন্তিয়,-- পারে না।</p>
+<p>্ ৭ম বর্ষ, ২য় সংখ্যা</p>
+<p>আয়ুক্ষেদ-</p>
+<p>-কার্ত্তিক।</p>
+<p>না করিলে অথবা ফোঁটা ফোঁটা প্রস্রাব সাধারণ চোক উঠা হইলে, – আমলা,</p>
+<p>করিতে থাকিলে, তাহাকে রোগ বলিয়া হরীতকী ও বহেড়া থানিকটা জলে ভিদ্বাইয়া</p>
+<p>জানিবে। (* FT का 154 160 - রাখিবে: পরে উহা বেশ করিয়া ছই তিন</p>
+<p>যদি শিশুর প্রস্রাব বন্ধ হইয়া যায়, তাহা পুরু কাপডে ছাকিয়া সেই জল দ্বারা বলিকের</p>
+<p>হইলে পেট ফুলিয়া উঠে এবং তলপেটে মুত্রা- চোক হ'টা ভাল করিয়া আন্তে আন্তে ধুইয়া দিবে এবং ঐ ত্রিফলার জল এক ছটাক</p>
+<p>শয়ে চাপ দিলে অত্যস্ত যন্ত্রণা বোধ করে। আন্দাজ লইয়া তাহাতে একরতি আন্দাজ</p>
+<p>তা’ ছাড়া, প্ৰস্ৰাব আটকাইয়া যাওয়াতে শিশু ফিটকিরি মিশাইয়া একটা শিশিতে রাখিবে,</p>
+<p>অত্যস্ত অস্থির হয়, পা হুইটা গুটাইয়া পেটের এবং মাঝে মাঝে এ জল 'তিন চা'র যোঁটা</p>
+<p>কাছে রাখে ও সর্বদা কাঁদিতে থাকে,ঘুমাইতে বালকের চোকের ভিতর দিবে। আর</p>
+<p>পারে না, কেবল কোঁথায় এবং সেজন্য কথন মনসাসিজের পাতায় কাজল করিগ্না বালককে</p>
+<p>কখনও শিশুর জরভাব হইতেও দেখা যায়। কাজল পরাইয়া দিবে, এবং রক্তচন্দন ঘ্যিয়া</p>
+<p>যদি দেখা যায় বালকের মুত্রাশয়ে মুত্র বালকের চোকের উপর চারিদিকে প্রলেপ</p>
+<p>জমিয়া রহিয়াছে অথচ প্রস্রাব হইতেছে না,</p>
+<p>তাহা হইলে, এক টুকুড়া কাপড় (গরম দিবে। অথবা,-দারুহরিদ্রা, মৃতা ও গেরিমাটি ছাগলের হথে বেশ চন্দনের মত</p>
+<p>কাপড়ের হইলেই ভাল হয়) গরম জলে ভিজা- করিয়া ঘষিয়া চোকের উপর প্রলেপ দিবে।</p>
+<p>ইয়া নিঙ ড়াইয়া লইয়া তলপেটে মুত্রাশয়ের আর যদি চোক বেশী বেশী ফোলা বলিয়া</p>
+<p>উপর সেক দিতে থাকিবে। এইরপ কিছুক্ষণ মনে হয়, তবে একখানা আলতা স্তনের তথে</p>
+<p>করিলেই প্রস্রাব হইয়া যাইবে। অথবা,--- ভিজাইয়া প্রদীপের শিখায় গরম করিয়া ধীরে</p>
+<p>একটা গামলায় বালকের সহামত অল্প গরম ধীরে চোকের উপরে স্বেদ দিবে। এইরপ</p>
+<p>জলে বালকের কোমর পর্যস্ত ডুবাইয়া দিনকতক করিলেই চোক উঠা সারিয়া</p>
+<p>বসাইয়া দিবে তাহাতে প্রস্রাব হইবে। যাইবে। আর যদি এই কল ব্যবস্থায়</p>
+<p>শিশুর কোষ্ঠকাঠিন্য। বিশেষ কোন ফল না হয়, দিন দিন চোকের</p>
+<p>সভোজাত শিশুর দিনে পাঁচ ছয়বার দাস্ত অবস্থা থারাপ হয়, তাহা হইলে উপযুক্ত</p>
+<p>হওয়া স্বাভাবিক। কিন্তু তাহা না হইয়া চিকিৎসক দিয়া চিকিৎসা করাইবে; নচেৎ</p>
+<p>যদি শিশু দিনান্তে একবার কি ছুইবার অথবা পরিণামে বালকের চক্ষু ছুইটা জন্মের মত নষ্ট হইয়া যাইতে পারে। অতএব এ বিষয়ে</p>
+<p>একদিন অন্তর শক্ত শক্ত বাহ্ছে যায়, তাহা</p>
+<p>হুইলে উহার প্রতিকার করা উচিত। নচেৎ বিশেষ সাবধান হইবে।</p>
+<p>নানাবিধ রোগ জুলিয়া শিশুর স্বাস্থ্য হানি</p>
+<p>🕨 শিশুর মৃত্রকৃষ্ণ্রতা।</p>
+<p>করিয়া থাকে। । একেনার লালনার জ্যালাল</p>
+<p>প্রথমতঃ শিশুর জননী বা ধাত্রীর</p>
+<p>সভোজাত শিশুর ঘন ঘন প্রস্রাব করা মাভাবিক। মতএব শিশু একেবারে প্রস্রাব</p>
+<p>আহারাদি সম্বন্ধে বিশেষ নিয়ম অবলম্বন ৭ম বর্ষ, ২য় সংখ্যা ]</p>
+<p>শিশুচর্যা।</p>
+<p>হইয়াছে, তাঁহাদিগকে যদি ঐ পীড়িত</p>
+<p>ধাইফল, বেলশুঠ, ধনে, লোধ, ইব্রুয়ব ও বালা, এই সকল দ্রব্যের চুর্ণ সমান</p>
+<p>সন্তানকে স্তনত্ব পান করাইতে হয়, তাহা</p>
+<p>হইলে তাঁহারা নিম্নলিখিত পথ্যাপথ্য সম্বৰে ভাগে লইয়া মিশাইবে এবং আধ আনা হইতে</p>
+<p>বিশেষ লক্ষ্য রাথিবেন-</p>
+<p>পথ্য-প্রাতে দেড় প্রহরের মধ্যে অর্থাৎ হইলে হুই আনা পথ্যন্ত মাত্রায় দিনে তিন বার মধু দিয়া চাটাইয়া খাওয়াইয়া দিবে।</p>
+<p>দশটা আন্দাজ সময়ের মধ্যে,--পুরাতন</p>
+<p>চালের বেশ স্থাসন্ধ ভাত, মন্থরীরদাল অথবা ইহাতেও বালকের পেটের অন্থ, বমি ও জর প্রভৃতির বিশেষ উপকার হয়। শিশুর জর</p>
+<p>কৈ-মাগুর মাছের ঝোল এবং পটোল কচি-</p>
+<p>বেগুন, কাঁচকলা, ডুমুর ও মোচা প্রভৃতির না থাকিলেও এই ঔষধ দিতে পারা যায়।</p>
+<p>তরকারী খাইতে পারিবেন। মাছের ঝোলের অথবা,-</p>
+<p>সন্ধে গোটাকতক গন্ধভাত্বের পাতা বাটিয়া ৩। মুথা, পিপুল, আতইচ ও কাঁকড়া-</p>
+<p>দিয়া তৈয়ারী করিয়া লইতে পারিলে বিশেষ শুলী, ইহাদের প্রত্যেকের চুর্ণ সমভাগে লইয়া</p>
+<p>উপকার হইতে পারে। এতদ্বির ইচ্ছা করিলে মিশাইবে এবং এক আনা মাত্রায়, দিনে তিন</p>
+<p>ভাতের সঙ্গে ঘোলও থাইতে পারেন। আর বার মধুর সহিত মিশাইয়া শিশুকে লেহন</p>
+<p>রাত্রিতে,—শটার পালো, বালি, যবের মণ্ড করাইবে। ইহাতে জরাতিসার অর্থাৎ জরের</p>
+<p>কিংবা পানিফলের পালো খাইবেন। জলখা- সহিত পেটের অস্থধ বমি ও কাসি প্রভৃতি</p>
+<p>বারের মধ্যে, --সকালে মিছরীর গুঁড়া দিয়া অচিরে আরোগ্য হয়। অথবা-</p>
+<p>বেলপোড়া অথবা দাড়িম, কেন্তুর ও পানিফল</p>
+<p>৪। আমড়ার ছাল, আমছাল ও জাম- ছাল, ইহাদের চুর্ণ সমভাগে মিশাইয়া এক</p>
+<p>এবং বৈকালে বেলের মোরব্বা। আনা মাত্রায় দিনে তিনবার অথবা হুইবার</p>
+<p>অপথ্য-ঘৃতপৰু ও গুৰুপাৰুদ্ৰব্য, লঙ্কার মধু দিয়া বালককে সেবন করাইলে শিশুদের</p>
+<p>ঝাল অধিক জলপান, গম, মায়কলায়, শাক,</p>
+<p>আকের গুড়, নারিকেল অধিক লবণাক্তদ্রব্য, পেটের অস্থথ ভাল হইয়া থাকে। অথবা --</p>
+<p>৫। যে সকল শিশু অনবরত ভেদ ও</p>
+<p>গায়ে বেশী করিয়া তেল মাখা, রাত্রিজাগরণ</p>
+<p>'পিটে' ও ভাজা পোড়া দ্বব্য, দ্বই বেলা স্থান বমিতে বিশেষ কাতর হইয়। থাকে,</p>
+<p>বা গা ধোয়া প্রভৃতি। তাহাদিগকে,-</p>
+<p>San Salar</p>
+<p>থাহারা সন্তানের স্থদীর্ঘজাবন ও অস্থর</p>
+<p>কুল, আমরুল, কাকমাচী ও কয়েদবেল,-</p>
+<p>স্বাস্থ্য কামনা করেন, তাঁহারা ছেলের অন্তথে ইহাদের পাতা বাটিয়া মাথায় প্রলেপ দিলে অচিরে আরোগ্য লাভ করিয়া থাকে।</p>
+<p>নিজেদের কর্ত্তবোর প্রতি বিশেষ দৃষ্টি</p>
+<p>রাখিবেন। কেহ যেন চিকিৎসক ও ধাত্রীর শিশুর উদরাময়ের জননার পথ্যাপথ্য</p>
+<p>উপর শিশুর ভার দিয়া মাতৃকর্ত্বব্য হইতে</p>
+<p>নিশ্চিন্ত না হয়েন।</p>
+<p>य जरुन जननोत म्हान्ति (भारते जस्व</p>
+<p>[ ৭ম বর্ষ, ২য় সংখ্যা</p>
+<p>আয়ুৰ্বেনদ — কাৰ্ত্তিক।</p>
+<p>আয়ুর্বেদোক্ত জীবনীয়গণ।</p>
+<p>[ ডাঃ শ্রীশরৎকুমার দত্ত এল, এম, এস ]</p>
+<p>যে সকল দুযিত দ্রব্য ভক্ষণ করি, সেই রস</p>
+<p>মেদা ও মহামেদা।</p>
+<p>তৎসমুদায় বিনষ্ট করে i "মহামেদাভিধ: কন্দো মোরলাদৌ প্রজায়তে। महारमनावत्नो त्मना छानिजुाखः मूनीचरेतः ।</p>
+<p>মহামেদা (Liver)।</p>
+<p>আমাদের</p>
+<p>শরীরে যরুৎ একটি অতি প্রয়োজনীয় যন্ত্র। জ্বাদ্রকনিত: কন্দো লতা-জাত: স্থপা-ভূব: । মহামেদাভিধো জেয়ো মেদা লক্ষণমূচ্যতে "</p>
+<p>তদ্বারা অনেক প্রকার কার্য্য হইয়া থাকে। তক্লকলোনমচ্ছেতো মেদোধাতুমিব অবেৎ।</p>
+<p>আমরা যে সমন্ত দ্রব্য আহার করি, তাহার যা স মেদিতি বিজেয়া জিজাসা তৎ পরৈজনৈ:</p>
+<p>সারাংশ প্রথমত: রসরপে শরীরে প্রবেশ</p>
+<p>করে। সেই রস যক্ততের ভিতর দিয়া শ্বরপর্ণী মণিচ্ছিন্তা মেদা মেদোভবাধ্ববা। মহামেদা বহুচ্ছিত্রা ত্রিদন্তী দেবতা-মণি: ॥</p>
+<p>প্রবাহিত রক্তরপে হৃৎপিণ্ডে যায়। এই যমই মেদাযুগা গুরুম্বাহু বৃষ্ণু স্তম্তকফাবহম।</p>
+<p>রক্তের লাল কণিকা প্রস্তুতের সাহায্য গাঁরী।</p>
+<p>এই যৱ হইতে Urea প্রস্তুত হইয়া থাকে সংহণং শীতলং পিত্ত-রক্ত বাতজর প্রণ, ।</p>
+<p>এবং এই ureaই বাতজরের প্রধান কারণ। ত্তণত আময়িক প্রয়োগ। মেদা ও মহামেদা ভক্ত আছ, তক্রজনক, জনচুগ্ধ-বর্ষক,কফকারক,</p>
+<p>পর্কাশয়ে (Intestines) আমাদের ভুক্ত পুষ্টিকর, শীতল এবং রক্ত-পিত্ত ও বাতজর</p>
+<p>দ্রব্যের উপরি যে ক্রিয়া আরম্ভ হয়, সেই ক্রিয়া</p>
+<p>যক্তত শেষ হয়। স্থতরাং Intestines ও বিনাশক ৷</p>
+<p>মেদা (Intestines) শবের অর্থ (Fat)</p>
+<p>Liver উভয়েই অনেকটা এক প্রকার ক্রিয়া ও মহামেদা শব্দও প্রায় একার্থ বোধক</p>
+<p>সম্পাদন করে তাহা সহজেই অন্নমিত হয়। আমাদের শরীরে Intestines হইতে চর্কি</p>
+<p>পর্কাশয়ের রস (Succus Entericus) রজের মধ্যে প্রবেশ করে। Intestines</p>
+<p>যেরপ অনেক বিযাক্ত দ্রব্য নষ্ট করে, পিত্ত এ যে সকল Villi আছে, তথারা চর্বি</p>
+<p>ও তদ্ধপ অনেক দুষিত জিনিস নষ্ট করিয়া</p>
+<p><em>Scan pages 48–54 of the <a href="https://www.indianculture.gov.in/rare-books/title=আয়ুর্ব্বেদ:_আর্য_চিকিৎসা_বিজ্ঞান_ও_স্বাস্থ্যরক্.../nid=2653586">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. চরকের চিকিৎসা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. চরকের চিকিৎসা
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. আয়ুর্বেদোক্ত জীবনীয়গণ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. আয়ুর্বেদোক্ত জীবনীয়গণ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,985 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2677622-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. বিবিধ তত্ত্ব - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. বিবিধ তত্ত্ব
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভিষক- দর্পণ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক্-দর্পণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+দ্বাবিৎশ খণ্ড ভিষকৃ-দর্পণের স্থচীপত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. কতিপয় রোগীর বিবরণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. বেরি বেরি বা এপিডেমিক্ ড্প্সি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. প্রসবের পূর্ব্বে রক্তন্সাব ও চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. বিবিধ তত্ত্ব
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. বিবিধ তত্ত্ব
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 বিবিধ তত্ত্ব
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. কেবল মাত্র আইওডিন দ্রব দ্বারা সদ্য ক্ষত চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. কলের
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সংক্ৰাৰক শোষ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ক্যান্বেল হস্পিটালের ব্যবস্থাপত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. মংক্ৰামক শোধ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. কুনুকুন্সীয় টিউবারকুলোসিন্ / প্রারন্তাবস্থায় নির্ণয়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ফুস্ফুসীয় টিউবারকুলোসিস্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. স্থাল্ভারশন্–-উপদংশ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ভেক্সিন চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. মনোবিজ্ঞান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. প্রদব কার্য্যে ধারীর সতর্কতা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. আয়ুর্বেদে ম্যালেরিয়া প্রবন্ধের সমালোচনা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. শিশুর দৌকালীন বিষম জ্বর
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ক্যান্দ্রেল হস্পিটালের ব্যবস্থাপত্র
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 বিবিধ তত্ত্ব
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: বিবিধ তত্ত্ব<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 বিবিধ তত্ত্ব<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>bloody an operation for private</p>
+<p>ভেষাইনাগ সিসাইরিয়ান সেক্সন কেহ practice)" (शानको खिलिहाई (र शान কেহ অন্থমোদন করেন, ইহার মৃত্যু সংখ্যা</p>
+<p>জরাম্ব কন্তন করা হর ঠিক সেই হান শতকরা ১৪ জন দেখিতে পাওরা যার, এই</p>
+<p>শিৱান্দক (vascular) অংশ ৷ রক্তজাৰ ৰন্দ</p>
+<p>এবড়মিন্যাল দিসাইরিয়ান মুত্যু সংখ্যা</p>
+<p>করা ধাইতে পারে সত্য; একথা স্বীকার সেক্সনের প্রার দিশে। ইহাতে প্রসবের</p>
+<p>করিয়া লইলেও, জরায়ু কর্তন করিয়া পাঁচ ৰিয় নিৰারণ করিভে পারে না। প্রাচীন</p>
+<p>মিনিটের জন বাহির করিরা লওরাব, বোগি- লিনাইরিরান সেক্সন সম্বন্ধে যে আগতি উৰাপিত হুইতে পারে, সেই আগন্তি সন্ধোরে</p>
+<p>শীর বিশেষ কোন উপকার হটন বলিয়া</p>
+<p>ধারণা হর না ! কেবল টিকিৎসকের সময় জেলাইমাল অন্তোগচাবে উত্থাপন</p>
+<p>কৰা</p>
+<p>বাঁচিল ভিন্ন অন্য কোন উপকার দেশা ধাইতে গারে। একজন এশ্বাণ সমালোচক অতি ক্লক্ষণ ও ক্লচিবিরন্ধ ভাবে ইহার</p>
+<p>যার না।</p>
+<p>বিবিধ তত্ত্ব।</p>
+<p>সম্পাদকীয় সংগ্ৰহ।</p>
+<p>নিখাস প্রখাস জন্ত ফুসফুস বিশ ত্রিশবার</p>
+<p>ব্ৰম্ভকাইটিশ—চিকিৎসা।</p>
+<p>সঞ্চালিত হয়, সর্বাদা এইরপ সঞ্চালিত হওয়ার</p>
+<p>(Thomson)</p>
+<p>ভন্ত ভূসফুস স্থস্থির অবস্থার কখন ধাকিতে</p>
+<p>পায় না, টিউৰারকেল সঞ্চিত হওয়ার ফলে স্থ্যসমূসে টিউকারকেল সঞ্চিত হইলে</p>
+<p>ৰুসফুসে ক্ষত হইলে ফুসফুস স্থস্থির অৰন্ধায় না পরবর্ত্তী অবস্থায় তৎসহ বায়ু নালীর প্রদাহ</p>
+<p>থাকার অন্ত সেই ক্ষত সহলে গুদ্ধ হইতে পারে বৰ্দ্তমান থাকিতে দেখা যায়। কিন্তু তৎসহ</p>
+<p>না। এইরণ দৃষ্টান্ত আমরা অন্তত্তও শেষিতে ইহাও বিৰেচনা করা যাইতে পারে যে, যেমন</p>
+<p>পাই---জকের কোন ক্ষতোপরি যদি প্রতি- অন্দিমধ্যে সীমাৰত চটয়া চিউথাবকেল অব-</p>
+<p>মিনিটে বিশ ত্রিশবার ধর্ষণ করা যায় ভাগ ন্থান স্বন্ধে প্রদাহ বন্দণ অনেক স্তবে প্রকাশিত হর না, তত্রপ ফুগফুগ মধ্যেও সীমাবদ্ধ হইয়া</p>
+<p>হইলে কি সেই ক্ষত ৰখন গুৰু হইতে পাৱে6 ? টিউৰায়কেল সঞ্চিতু থাকিতে পারে।</p>
+<p>ইহার উপর ফুসফুসের আরো বিপদ আছে, ভদ্রণ ভাবে টিউধারকেল থাকিলে বায়ুনলীর</p>
+<p>পথের বনি গাঢ় ও চট্চটে হয় তাহা হইলে</p>
+<p>শ্লেশ্বা সহজে ৰহিৰ্গত হইতে পারে না, স্থ্ৰসম্বন্ প্ৰদাহ নাও থাকিতে পারে। তবে ইহাও ৰিৰেচনা করা আৰখক বে, প্রতি মিনিটে</p>
+<p>তাহা ৰহিৰ্গত করিয়া দেওয়ার মন্ত আরো</p>
+<p>রোগীর জন্য এঁমন পথ্য ব্যবস্থা করিতে হয় অবিক চেষ্টা করে, ভাহাতে সুসস্সের পরিশ্রম</p>
+<p>যে, সেই পথ্যে অৱ পরিমাণেই অপেক্ষাকৃত অধিক হয়, নিৰ্বাস প্ৰখাদের সংখ্যা অধিক হওয়াৰ ক্ষতে আৱো অধিক উত্তেজনা প্ৰাপ্ত</p>
+<p>অধিক পরিমাণে পোষক পদার্থ বর্ত্তমান হইয়া উঠে। কাসীর বেগ হওয়ার পীড়িত</p>
+<p>থাকে। মাংসাসী জন্ধরা যে ভাবে খান্য গ্রহণ হুসহুন ুন্ধারো অধিক পীড়িত হইরা পড়ে।</p>
+<p>ৰুৱে,যন্মারোগগ্রস্ত রোগীর পক্ষেও সেইভাবে</p>
+<p>ধান্য এহণ করা উচিত। তদৰন্থায় অপর প্রস্তুতির রোগ জীৰাণুসমূহ</p>
+<p>ৰন্ধাকাসীর রোগীর পক্ষে ৰায়ু মলীর ভধার দ্ব দ্ব ক্রিয়া প্রকাশ করার স্থবাগ</p>
+<p>প্রদাহ একটা বিশেষ অনিষ্টকারী উপসর্গ। প্রাপ্ত হওরার রোগীর অবস্থা---পৌড়িত ফুস-</p>
+<p>স্থত্যাং তাহার চিকিৎসাতেও বিশেষ মনো- হুসের অবন্থা আরো মন্দ হইয়া উঠে।</p>
+<p>যোগ দেওয়া উচিত। যাহাতে আৰ ত্যন হয়,</p>
+<p>উল্লিখিওঁ কারণ বশুং: যন্মা কাসীর</p>
+<p>তাহা করাই প্রধান কর্ত্তব্য। এই উদ্দেশ্র তৈল চিকিৎসা সকল ঐকায় রোগজীৰাণু বিনাশের</p>
+<p>প্ররোগ করিয়া বিশেষ স্থফল পাওয়া যায়। দর্গ প্রধান লক্ষ্য লওরা উচিত। তন্মধ্যে প্রথম বিশেষত: প্রতি বিধান জন্স আগন্তক</p>
+<p>আমরা দেখিতে পাই---লৈমিক বিলির কোন</p>
+<p>ন্থানে তৈল প্রয়াগ করিলে সেই স্থান হইতে রোগন্ধীবাণু সমূহ যাহাতে হর্বন হইতে---</p>
+<p>অধিক স্ৰাৰ নিস্তুত হইতে থাকে। নাসিকার ষাহাতে</p>
+<p>তাহাদের</p>
+<p>সংখ্যা হাস হইতে</p>
+<p>মধ্যে এক বিন্দু জলপাইয়ের তৈল প্রবোগ</p>
+<p>তাহাই প্রথম কণ্ঠব্য।</p>
+<p>ন্বিভীর পারে</p>
+<p>করিলেই তৈলের এই ক্রিয়া প্রত্যক্ষ করা কৰ্ত্তব্য---বাৰাতে রোগীর জীবনী শক্তি বৃদ্ধি</p>
+<p>ষাইতে পারে। অনেক তৈল-যেমন এরখ ----রোগের বাধা ° প্রদানের শক্তি বুদ্ধি হয়</p>
+<p>তৈল শোণিত সহ মিশ্ৰিত হইলে তাহা শরীর তাহাই শিতীয় কৰ্ম্বব্য।</p>
+<p>হইতে বহিৰ্গত হওয়ার জন্য স্নৈষ্মিক বিব্লিতে</p>
+<p>বৰ্ত্তমান সময়ের প্রচলিত সিদ্ধান্ত উন্মুক্ত</p>
+<p>উপস্থিত হয়---উদরোপরি এরগু তৈল মালিশ ৰায়ু ৰুৰ্জ্বক টিউৰারকিউলার রোগজীৰাণু এবং</p>
+<p>করিলে তাহা শোণিতমধ্যে প্রবিষ্ট হয়; তথা পুরোৎপাদক জীৰাণু---এই উভয়েই হীনতেজ</p>
+<p>হইতে বহিগত হওয়ার জন্য অন্ত্রের স্পৈল্পিক হইয়া পড়ে। অন্তান্য জন্তু অপেক্ষামনুষ্য</p>
+<p>ৰিলিতে যাইয়া তথায় অত্যধিক দ্রাৰ উপস্থিত অধিক স্ত্রময় বন্ধ বায়ুতে অবস্থান করে; এই</p>
+<p>করে, তদ্জন্য বিরেচন হর। এরও তৈল বে জন্তুই অপর সকল জন্তু অপেক্ষা মন্ত্র্য্য অধিক</p>
+<p>কেৰল অন্ত্ৰের দৈল্লিক ঝিলির স্রাব বৃদ্ধি করে সংখ্যায় টিউৰায়কেল রোগজীবাণু</p>
+<p>ষারা</p>
+<p>তাহা নহে। পরস্ত অন্যান্য লৈছিক খিল্লিরও আক্রান্ত হয়। উষ্মুক্ত বায়ুত্তে অবস্থান করিলেই ধশ্মারোগপ্রস্ত রোগী অপেক্ষাকৃত</p>
+<p>আৰ বৃদ্ধি করে। বিশেষত: অন্ত্রের দৈন্দ্বিক ভাল থাকে। বিশুদ্ধ উথুক্ত ৰায়ু স্থ্সস্থ্য</p>
+<p>বিলি হইতে জগবৎ আব অধিক নিংস্ত</p>
+<p>না হইলে অন্য দৈশ্বিক বিলিতে তদ্রপ কাৰ্য্য যত অধিক যায় যোগী ততই ভাল বোধ</p>
+<p>প্রকাশিত হয়। এইজন্য ছর্মাণ ক্ষুদ্র শিশুর ৰায়ু-</p>
+<p>এৰং তাহার জীবনী শক্তিও তত</p>
+<p>নলীর প্রদাহের প্রথম অবস্থায় এরও তৈল মারা খুক্তি হয়। উদ্বুক্ত বিশুদ্ধ বায়ুর সঙ্গে সঙ্গে</p>
+<p>ভিষক-দৰ্পণ।</p>
+<p>িজামুরারী, ১৯১২ বিরেচন করান অন্থচিত। কার্রণ তাহামের ফুস</p>
+<p>ইমলসন অলিরাইলিনি</p>
+<p>🖕 জাউন্স</p>
+<p>&gt; (214 স্থনের আৰ মহিৰ্গত করিয়া দেওয়ার শক্তি</p>
+<p>ম্ফিন সালফ অৱ. অধিক স্ৰাব হইলে তাহা আৰম্ভ থাকিয়া</p>
+<p>(Fister জনিষ্টোৎপাদন করিতে পারে।</p>
+<p>মিশ্ৰিত ৰুৱিয়া মাত্ৰা ২ ডাৰ্ম ৷ আহারের</p>
+<p>দেহের পরিপোষণ, এবং শোণিতের লোহিত কণিকা</p>
+<p>পর সেধা। বুদ্ধি করার শক্তি, লৌহ এবং তদ্রপ অপরা-</p>
+<p>ৰায়ুনলীর তরুণ প্রদাহে উত্তেজক ঔষধ পর অনেক ঔষধ অপেক্ষা কডলিভার তৈলের</p>
+<p>সহ কফ নিঃসারক ঔষধ মিশ্রিত মিশ্র ব্যবস্থা</p>
+<p>করা হয়। সেই চেষ্টা যে নিক্ষল হয়। তাহা অধিক আছে, তাহার কোন সন্দেহ নাই।</p>
+<p>আমরা আঁৰবিহীন কফদায়ক কাশী এবং পরম্ভ তৈলে ফুসমুদের শ্লৈত্মিকঝিল্লির আৰ</p>
+<p>ফুসফুসের সিবিগান্টরালস শব্ধ হারা সহবেই</p>
+<p>করে তাহাও</p>
+<p>সতা; ডৰে</p>
+<p>ভৱগ কডলিন্ডার তৈলের এই শেবোক্ত শক্তি</p>
+<p>বুঝিতে পারি। তদবস্থার কোরাল মর্কিনসহ তিসির তৈলের ঐ শক্তি অপ্রেক্ষা অনেক</p>
+<p>উক্ত তৈল মণ্ড প্রয়োগ কয়িয়া স্থকল পাওয় আরে। এবং এই শক্তির জন্য তিসির তৈল</p>
+<p>যাইতে পারে। এইরপ অবস্থার ডাব্রুার</p>
+<p>টমসন কথন পুরাতন ব্যবস্থা—এমোনিয়া ৰায়নলীর প্রদাহের তঙ্গণ এবং</p>
+<p>পুরাতন</p>
+<p>ক্লোরাইড, সিলা প্রভৃতি ব্যবস্থা করেন অৰস্তায় প্ৰয়োগ করিয়া স্থফল</p>
+<p>গাওয়া</p>
+<p>তিসির তৈলমণ্ড প্রয়োগ করিয়া 813 )</p>
+<p>নান ডিসির তৈল প্রয়োগ করার পক্ষে প্রধান</p>
+<p>হাঁপানীযুক্ত কাসের স্রুফল হয়। এযন্মাকাসের</p>
+<p>সঙ্গে যথন বায়ুনলীর প্রদাহ হওয়ায় কাসীর অস্থৰিধা এই যে, ইহা ঘারা স্থাত মণ্ড</p>
+<p>জন্য রোগীর অত্যস্ত কট হইতে থাকে. প্রস্তুত করা যায় না। কেৰল মন্থন যন্ত্র</p>
+<p>তখন প্রথমে তৈলমণ্ড সেবন করাইয়া কাসির দ্বারাই ইহার মণ্ড প্রস্তুত করা যাইতে</p>
+<p>উপদ্ৰৰ হ্ৰাস হইলে মূল পীড়ার যথা প্রয়ো- পারে। ডাক্তার টমশন মহাশয় নিয়লিখিত</p>
+<p>জন চিকিৎসা কব্লিত হয়। ঔষধ হারা ইহার মণ্ড</p>
+<p>প্রস্থত করিতে ৰলেন---</p>
+<p>টন্সিলাইটিস-চিকিৎস।</p>
+<p>৯ ৰাউন্স অইল</p>
+<p>লিনসিড—</p>
+<p>৮০ মিনিম</p>
+<p>গলপেরিয়া</p>
+<p>(Telley)</p>
+<p>সিনামোমাই</p>
+<p>৮০ মিমিম</p>
+<p>গলকোষের ক্ষতের প্রধান স্থান টদ্দিল। এসিড হাইড্রোসিয়ানিকডিল</p>
+<p>৮০ মিনিম</p>
+<p>প্রদাহ হইলে সর্ব প্রথমেই</p>
+<p>টন্সিলে</p>
+<p>১৯০ মিনিম</p>
+<p>রোগীকে শাস্ত স্থস্থির অবস্থায় গ্রিসিরণ</p>
+<p>শ্বগীয়</p>
+<p>শায়িত রাখিতে হয়। অন্ত্র পরিষারের জ্বন্ত্র</p>
+<p>😽 আউন্স সিরাগ মিউসিলেজ কণ্ডাই সমষ্টিতে</p>
+<p>ছুই তিন গ্রেণ ক্যানমেল সেবন করাইয়া</p>
+<p>০২ আউন্স</p>
+<p>পরে লাৰণিক বিরেচক দেওয়া আৰম্ভক। মিশ্রিত করিয়া মণ্ড। মাত্রা ১-৪ ড্ াম</p>
+<p>শীড়ার প্রহুতি অন্থগারে বিভিন্ন প্রকার ৰায়ুনলীর তঙ্গণ প্রদাহে- জান্দুরারী, ১৯১২]</p>
+<p>হর। এই পিচকারীর মুখ নল সরল। রোগীর চিকিৎসা অবসমন করা আৰখ্যক। তদ্মধ্যে</p>
+<p>মুখের নিয়ে কোন পাত্র "রাখিরা রোগী মুখ সাধারণভাবে স্থানিক এবং যাহা ভাল তাহাই উল্লেখ কৰা যাইতেছে ।</p>
+<p>ৰ্যাদন করিলে উক্ত পিচকারীর মুখ গল-</p>
+<p>ছোট ছোঁট বালক বালিকাদিগের টন্-</p>
+<p>কোষের সন্নিকটবন্ত্রী করিয়া ঔষধ পূর্ণ সিলাইটিনু হইলে স্যালিসিসেট প্রয়োগ</p>
+<p>রবারের বল সঞ্চাপিত করিলেই দ্রব উপযুক্ত করিয়া বেশ স্থফল পাওরা যার।</p>
+<p>ন্থানে প্রক্ষিপ্ত হইতে পারে। যে পর্যস্ত</p>
+<p>এবং ঔষধ ৰেশ সহাও হয়, এই পীড়া অনেক</p>
+<p>পিচকারীর সমস্ত জল ৰহির্গত না হয় সে সময়ে ৰাত ৰাতৃগ্ৰস্ত বালক বালিকাদিগের</p>
+<p>পর্যাস্ত ক্রমে ক্রমে প্রয়োগ করিতে হয়। এই হইতে দেখা যায়, তদস্থায় যে স্যালিসিলেট</p>
+<p>প্রণালীতে গলার মধ্যস্থিত চট্চটে শ্লেমা বিশেষ উপকারী তাহার কোনই সন্দেহ</p>
+<p>ইত্যাদি ৰথেষ্ট ৰহিৰ্গত হুইয়া যাওয়ায় রোগী নাই। জ্বরের উত্তীপ অধিক থাকিলে ঘর্ম</p>
+<p>তৎক্ষণাৎ উপশম বোধ করে। অল্ল বয়ন্ধ রা হঁওয়া পর্যান্ত সালিসিলেট সহ টিংচার</p>
+<p>শিশুদিগকে এই প্রণালীতে ঔষধ প্রয়োগ একোনাইট প্রয়োগ করিয়া স্নফল পাওয়ার</p>
+<p>করিয়া তৎক্ষণাৎ উপশম হইতে দেখা যায়। ৰিশেষ সন্ধাৰনা। উত্তাপ হাস হইলেই আর</p>
+<p>আৰ ও এমন কি ডিফ্থিরিয়া পাঁড়া জাত ঔষধ প্রয়োগ কুরা উচিত নহে। ফরমালিন</p>
+<p>ন্রাৰ এই উপায়ে পরিষ্কার করা হয়। ডাব্রুার রোগ জীবাণু নাশক ও তাহা ক্ষীর শর্করণর</p>
+<p>টেলী মহাশয় ৰহু দিবস যাবত এই প্ৰণালী নহিত মিশ্রিত করিয়া প্রয়োগ করা যাইতে</p>
+<p>অৰলম্বন করিয়া আসিতেছেন। কখন মন্দ</p>
+<p>ফল হইতে দেখেন নাই। প্রত্যাবর্ত্তক ক্রিয়া Alta I</p>
+<p>ক্ষার্গরু উষ্ণ জল স্থানিক প্রয়োগ</p>
+<p>ফলে কোমল তালু সঙ্কুচিত হয় জন্ত ঔষধীয় করিলে তৎক্ষণাৎ</p>
+<p>উপশম</p>
+<p>বোধ হয়।</p>
+<p>দ্রব টিম্পানাম প্রভৃতি হলে প্রবেশ করিতে ক্ষারাক্ত উষ্ণ জলে চট্চটে শ্লেমা তরল</p>
+<p>পাৱে না । হওয়ার তাহা হানচ্যত হওয়া সহজ হয়।</p>
+<p>ৰালকদিগের পক্ষে শ্র্পে ৰারা ঔষধ প্রায়াগ উষ্ণ জল পুলটিশের অন্থরণ কার্য্য করে।</p>
+<p>করিয়া বিশেষ কোন স্বফল পাওয়া যায় না। তৰে উষ্ণ পিচকারী দ্বারা যথোপযুক্তভাবে</p>
+<p>ৰয়স্কদিগের পক্ষিও প্রায় তথৈৰচ। গলার প্রয়োন্দিত হওরা আৰশ্রক। ডাব্র্ণার টেলীর</p>
+<p>ব্দভাস্তরের তরুণ প্রদাহে কুল্যরপে ঔষধ</p>
+<p>নিমলিখিত প্রণালীতে</p>
+<p>পিচকারী</p>
+<p>প্রয়োগ করিয়াও আশামুরপ স্থফল হয় না। মতে প্রােগ করা উচিত।</p>
+<p>ডাক্তার টেলী মহাশয় টনসিলের নানা অক গেলাশ উষ্ণ জল মধ্যে আদে ডাম</p>
+<p>প্রকার প্রদাহে পূর্ণ মাত্রার টিংচার ফেরি ৰাই কাৰ্বনেট অফ্ সোডা এবং ঐ পরিমাণ</p>
+<p>পারক্লোরাইড প্রয়োগ করিতে ভাল বাসেন।</p>
+<p>বাত পীড়ার সহ টনসিলের সাধারণ লবণ দ্রৰ করিয়া লইয়া তাহার</p>
+<p>প্রদাহ কতক অংশ তিন আউন্স ধরে এমন একটা</p>
+<p>কলসিকম ৰিশেষ</p>
+<p>থাকিলে</p>
+<p>উপৰায়ী। রবারের বলযুক্ত পিচকারী মধ্যে পুর্ণ করিতে বিদ নার প্রাবল্য থাকিলে এস্পাইরিন দশ প্রেণ মাত্রার প্রয়োগ করিয়া ভাষণ পাওয়া</p>
+<p>ৰসাইলেও আশহায় কোন কারণ নাই।</p>
+<p>ছুরী ৰছির্গত করার সময়ে নিম্ন ও অত্যস্তর যায়। গলার বেদনার অস্ত ইহা গলাধঃ-</p>
+<p>দিক দিয়া লইয়া আসিলেই উত্তম কণ্ডন করণে অক্ষম হইলে বাহু কর্ণ রন্ধে র সন্মুখস্থ</p>
+<p>হইবে এবং সমস্ত পুত্ৰ ৰহিৰ্গত ইইশা বাইৰে। উপান্থি (Tragus) ভালরণে সঞ্চাপিত</p>
+<p>ছুৱী ৰহিৰ্গত করিয়া লইণে ৰদি পুনু বহিৰ্গত করিয়া ধরিয়া ঔষধ গিলিতে চেষ্টা করিলে</p>
+<p>না হয় তাহা হইলে কর্ততনের মধ্যে উপযুক্ত কষ্টের লাম্বৰ হইবে। কেন হয় 🕈 ডাক্তার</p>
+<p>করদেপস প্রবেশ করাইয়া একটু ওদিক টেলী তাহা উল্লেখ করেন নাই। টনসিলাই</p>
+<p>ওদিক ঘুরাইয়া ফাঁক করিলেই পুয় ৰহির্গত টিস রোগগ্রস্ত রোগীর পক্ষে এইটা পরীক্ষা</p>
+<p>হয়। অতি সাৰধানে ফরসেপস্ ঘুগাইতে করিয়া দেখা বিশেষ কর্ত্তবা।</p>
+<p>ফিরাইতে হয়। পুয়োৎপত্তি হইয়া থাকিলে</p>
+<p>প্রদাহ হইরা টন্সিলের বহির্দেশে পুরোৎ-</p>
+<p>এইরূপ অস্ত্রোপচারে ৬হিা বহির্গত হইরা পশ্তি হইলে অবিলম্বে পুয় ৰহিৰ্গত কািয়া দেওয়া কর্ত্তব্য। কর্ত্তন করিতে সাবধান</p>
+<p>যায় । হটতে হয়, তাহা সকলেই অবগত আছেন।</p>
+<p>ঐ রপ স্পোটকের জন্ত টনসিল কর্ত্তন</p>
+<p>করার আবশ্রক করে না। এই স্থানের কর্তনে সাধারণত: তরুণ প্রদাহে পঞ্চম দিনে পুর</p>
+<p>ক্যারটিড ধমনী কর্স্তিত হইতে পারে--এই জন্ম। টনসিলের উপরে এবং ৰহির্দ্ধেশেই</p>
+<p>রণ আশঙ্ধার কথা প্রচলিত আছে। কিন্তু পুর সঞ্চিত হওয়া সাধারণ নিয়ম। ওজ্জন্ত</p>
+<p>বে স্থানে কর্ত্তন করিতে হয়. উক্ত ধমনী কোমলর তালুর নিকটে কর্ত্তন করিতে হয়।</p>
+<p>তৎস্থান হইতে অনেক ৰাহ দিকে অৰুস্থান টনসিলেব পুন্ন কণ্ঠেন করিয়া বহিগত করিয়া</p>
+<p>করে। টন্সিলের মধ্যে কর্ত্তন করিলে রোগীর দিতে হইলে কণ্ঠন সম্বন্ধে একটু সাবধান হইতে হয়। কারণ এই স্থানে বৃহৎশোণিত</p>
+<p>বিশেষ ষত্ৰণা হয়। অনেকে ৰলেন---ষত্ৰণা</p>
+<p>হয় সত্য কিন্তু কন্তক শোপিত নিৰ্গত হইয়া ষহা ইত্যাদি গুরুতর গঠন সমূহ বর্ত্তমান</p>
+<p>যাওয়ায় রোগীর শত্রণার উপশম হয়। কিন্তু থাকে। আলজিহ্বার মূল দেশ হইতে একটা অন্তগ্রস্থ রেখা করনা করিয়া লইয়া বহিন্দ্র্বে</p>
+<p>ডাক্তার টেলী মহাশয় তাহা স্বীকার করেন টানিয়া লইয়া যাইতে হইবে. টনসিলের</p>
+<p>না। কারণ ঐরপ অস্কোপচারের পর</p>
+<p>রোগীকে অধিক ছর্বাল ৰলিয়া বোধ অভ্যস্তর পার্শ হইতে অপর একটা অমুলম্ব রেখার করনা করিয়া লইতে হটবে। এই</p>
+<p>হর ৷</p>
+<p>টন্সিলাইটিদ হইলে রোগী অন্তার উভন্ন রেখার সন্মিগন স্থলে ছই পার্শ্বে ছইটা</p>
+<p>হুৰ্বল হয়। এইজন্য রোগান্তে দৌৰীল্যে সমকোণ উৎপন্ন ছইবে। তাহার মধ্যে ৰহিন্দিকের যে কোণটী উৎপন্ন হইবে সেই</p>
+<p>সমুদ্রতীরবন্ঠী স্থানে প্রেরণ করিলে স্থফন</p>
+<p>হুইতে দেখা ৰায়। রোগীর আর্থিক অৰন্থা হানে ছুরীর ডগ প্রবেশ করানই নিরাপদ।</p>
+<p>তাহার প্রতিকুণ হইলে বলকারক পথ্যের ইহাই ডাব্ডার টেলীর মত। এই স্থানে টনসি-</p>
+<p>প্রতি দৃষ্টি রাখা কর্ত্ব্য। লের মধ্যে চুরীর ডগ আর্ছ ইঞ্চ পরিমাণ</p>
+<p>কারণ প্রদাহ কয়েক দিবসের মধ্যে আরোগ্য</p>
+<p>আত্রিক জর, ফুনুফুন প্রদাহ প্রভৃতি</p>
+<p>হইয়া যায়। স্ফোটক হইলে তাহা কণ্ঠন শীড়া---বিশেষ বিশেষ রোগজীবাণু যারা</p>
+<p>ক্রিয়া পুর ৰহির্গত করিয়া দিয়া যথারীতি শোশিত দুষিত হয় অর্থাৎ উক্ত জীবাণু</p>
+<p>চিকিৎসা কবিতে হয়। ভিন্ন ভিন্ন স্থানে স্পেটক শোণিত সহ পরিচালিত হইয়া</p>
+<p>সমস্ত</p>
+<p>উৎপাদন করা যাইতে পারে। তারপিন শরীরে পরিব্যাপ্ত হয়।</p>
+<p>শরীরের রোগ</p>
+<p>তৈলের রোগ জীৰাণু নাশক শব্জি আছে, প্রতিবোধক শক্তি হ্রাস হইয়া আসিলে</p>
+<p>এইরপে উৎপন্ন স্ফোটকের পুয়ে পরে এরপ জীবাণু যদি হৃদপিও হইতে</p>
+<p>এইৰস্য</p>
+<p>বিশেষ কোন দোষ থাকে না। স্ফোটক দুরবন্তী স্থানে পরিচালিত হয় তাহা হইলে তথায় উক্ত জীবাণু আবদ্ধ হওয়ায় তথায়</p>
+<p>আপন হইতে আরোগ্য হইয়া গেলেও অস্ত পুরোৎপত্তি হইয়া সীমাৰদ্ধ স্ফোটকেব উৎপত্তি</p>
+<p>অপর স্ফোটক উৎপাদন করা</p>
+<p>ন্থানে হইতে দেখা যায় য আমরা বর্ত্তমান সময়</p>
+<p>কৰ্ত্মৰা। পর্যান্ত এমন কোন ঔষধ ক্লাত হইতে পাবি</p>
+<p>ব্রাণাঘাট মিশন হস্পিটালের স্থযোগ্য নাই ষে, তদ্ধারা শোণিত ঐরপ রোগ</p>
+<p>চিকিৎসক শ্রীযুক্ত লক্ষ্মীকাস্ত ডাক্তার মহাশয় জীবাণু বিনষ্ট কবিতে</p>
+<p>ইতি পুৰ্ব্বে ভিষক দৰ্পণে দৌকালীন জ্বরের</p>
+<p>পারে। তজ্জন্য পুর্ব্বোক্ত স্বাভাবিক নিয়মের অষ্ট্রসরণ করিয়া</p>
+<p>চিকিৎসায় তারপিন তৈলের দ্বারা স্ফোটক যদি হাতে বা বা পায়ে ঐরূপ স্ফোটক</p>
+<p>উৎপাদন করিয়া স্থফল হওয়ার দুষ্টান্ত প্রদর্শন</p>
+<p>করিয়াছেন। কিন্তু তিনি পদে স্ফোটক উৎ- উৎপন্ন করিতে পারি তাহা হইলে হয়তো পীচ্চা আরোগ্য • হইতে পারে—শোণিতের</p>
+<p>পাদন না করিয়া যক্তৎ এবং প্লীহাব স্থানে দোষ নষ্ট হইতে পারে। রোগ জীবাণু এরপ</p>
+<p>পুনঃ পুনঃ স্ফোটক উৎপাদন</p>
+<p>করিয়া স্থানে সমাগত হইলে তাহা ৰহিৰ্গত হইয়া</p>
+<p>থাকেন। এবং ওাঁহারই অনুকরণে অন্তান্ত ষাওয়া সহজ হইতে পারে।</p>
+<p>অনেক চিকিৎসক উক্ত চিকিৎসা প্রণালী</p>
+<p>পরস্ত এইরপ</p>
+<p>অবলম্বন করিতেছেন। এই চিকিৎসার পরি- প্রক্রিয়ার ফলে তথায় শোনিতের খেত কণিকার শত্রু বিনাশ করার শক্তি বুদ্ধি হয়</p>
+<p>ণাম কি. তাহা ক্রমে জানা যাইবে।</p>
+<p>প্লীহাদাগান-চিকিৎসা প্রণালী এই এবং শ্বেণিতের রোগ জীবাণু নাশক শক্তিও</p>
+<p>দেশে নুতন নহে ৷ আমরা সচরাচর এমন যথেষ্টি বুদ্ধি হয়।</p>
+<p>এই সমন্ত কলনা সিদ্ধান্ত স্থির সিদ্ধান্তে</p>
+<p>বহু লোক দেখিতে পাই যে, তাহার প্লীহা</p>
+<p>ৰা যক্ততের উপর গোলাকার বহু সংখ্যক ক্ষত পরিণত করার উদ্দেশ্রে ডাব্রুগর চারলস্ মহাশয় পদে তারপিন তৈলের অধস্থাচিক</p>
+<p>শুষ্কের দাগ। শ্লীহা আরোগ্য করার জন্ত প্রক্রিয়া</p>
+<p>বিশেষ ছারা ক্ষত উৎপাদন করার জন্যই যে প্ররোগের বারা সীমাবদ্ধ স্ফোটক উৎপাদন (Fixation abscess) করিতে পরামর্শ</p>
+<p>ঐরপ দাগের উৎপত্তি হইরাছে। stete:</p>
+<p>প্রবল প্রদাহ হইয়া</p>
+<p>নিসন্দেহে অবগত হওয়া যায়। অৰ্দ্ধ শতান্ধী</p>
+<p>আরোগ্য দেন ৷ হইলে পুন: পুন: প্রয়োগ করিতে হয়।</p>
+<p>কাল এই চিকিৎসা প্রণালী এদেশে প্রচলিত</p>
+<p>ভিষক-দর্পণ।</p>
+<p>জিলুয়ারী, ১৯১২</p>
+<p>ছিল, সেই</p>
+<p>সময়ে প্রাতন রহিরাছে। কিন্তু কোন সমরে, কি সিদ্ধান্ত</p>
+<p>প্রচলিত অন্ধুসারে এই চিকিৎসা প্রণালী প্রচলিত</p>
+<p>শোণিত হুষ্ট পীড়ায়--ৰাতাদি পীড়ায়---হৃদ</p>
+<p>পিও হ'চতে দুরবর্ত্তী স্থানে যা কুরা হয়--হন্তে হইল, তাহা বলা যায় না; তবে অধ্যাপক লিন্তনার্ড রম্ভারন মহাশর যে, ইহারই প্রতি-</p>
+<p>ৰা পদে গুল ৰসান হইত। কোন স্থানে ক্ষত</p>
+<p>কবিয়া সেই ক্ষত যাহাতে গুড কেতে না ধ্বনি করিয়াছেন, ভাহা বোধ হয়।</p>
+<p>আম্বা</p>
+<p>পারে সেইজন্স ক্ষত মধ্যে একখণ্ড কাঠ স্থাপন যখন কোন বিষয়ে সফলতা লাভে অক্লত-</p>
+<p>করা হইত। এবং ক্ষত যাহাতে দু্যিত না কাৰ্য্য হই, তথন যে যাহা বলে, তাহাই</p>
+<p>হইতে পারে সেইজন্স অন্ত কাষ্ঠ না দিয়া নিম অবলম্বন করিয়া ক্লুডকার্য্য হওয়ার জন্স যতু</p>
+<p>কাঠ দেওয়া হইত। নিম রোগজীবাণু নাশক। করিয়া থাকি। কালাজর সম্বন্ধে তাহাই</p>
+<p>প্রত্যহ ছইবার বিশেষরূপে পরিষ্ঠার করা হইতেছে।</p>
+<p>এইরপে এক সময়ে যে রত-</p>
+<p>হইড। কাৰ্য্য হইব, তাহাৰও কোন সন্দেহ নাই। কেহ কেহ বলেন-ক্যানক্রমণ্ডরিশের ফল---</p>
+<p>এই প্রণালীতে কার্যা হওয়ায় শোণিতের ম্বভাৰের অন্থকরণে প্রীহার উপর ঘা কবা</p>
+<p>খেত কণিকার আগস্তুক রোগস্কীবাণুর সহিত</p>
+<p>যুদ্ধ করার শক্তি বুদ্ধি এবং শোণিত রসেরও</p>
+<p>রোগজীবাণু নাশ করার শক্তি বুদ্ধি হয়।</p>
+<p>গুল কিন্তু পূর্ববর্ণীত ফিক্সেমন এব- দেন আর শীহার উপর মা-করক্ ঠিক যে এক</p>
+<p>স্থৃতরাং Fixation Abscessus কার্য্য ৰিষয় কি মা. সে বিষয়ে সন্দেহ আছে। কারণ</p>
+<p>এবং গুলের কার্য্য প্রায় একট প্রণালীভে যে সময়ে এদেশে প্রীহার উপর ঘা করার প্রথা । হইয়া থাকে।</p>
+<p>সংবাদ। বঙ্গীয় সব এসিফ্টান্ট সার্জ্জন শ্রেণীর</p>
+<p>সিনিয়র। দ্বিতীয় শ্রেণীর সব এসিষ্টান্ট নিয়োগ, বদলী এবং বিদায় আদি।</p>
+<p>সার্ব্জন শ্রীযুক্ত মার্টিন সানুত্রা কটক ছেলার</p>
+<p>১৯১১—ডিসেম্বর।</p>
+<p>অন্তর্গত ধরমশালা ডিস্পেন্সারীর</p>
+<p>কাৰ্য্য</p>
+<p>তৃতীয় শ্রেণীর্র সব এসিষ্টাণ্ট সার্ব্জন</p>
+<p>হইতে কটকে ন্থঃ ডিঃ করার আদেশ ধীযুক্ত জন্মেঞ্বয় মহান্তী সম্বলপুর জেলার ত্বঃ</p>
+<p>পাইলেন। ডিঃ হইতে কটক জেলার অন্তর্গত ধরমশালা</p>
+<p>দিতীয় শ্রেণীর সব এসিষ্টান্ট সার্জন ভিনপেনসারীর কার্য্যে নিযুক্ত হইলেন।</p>
+<p>গ্রীযুক্ত নৃত্যগোপাল চট্টোপাধ্যায় গয়া জেলার স্থ: ডি: হইতে সারণে প্লেগ ডিউটা করিতে</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টাণ্ট সার্ব্জন শ্রীযুক্ত</p>
+<p>মহাদেব রথ ছমকা পুলিশ হস্পিটালের তাঁহার আদেশ পাইলেন।</p>
+<p>সিনিম্বর দ্বিতীয় শ্রেণীর সব এসিষ্টাণ্ট</p>
+<p>নিজ কাৰ্য্য সহ তথাকার জেল হস্পিটালের সার্জন শ্রীযুক্ত শশীমোহন দাস দারজিলিং</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টাণ্ট সার্ব্বন শ্রীযুক্ত জেলার অন্তর্গত ধরসং ডিন্পেনসারীর কার্য্য</p>
+<p>মনোরঞ্জন গঙ্গোপাধ্যায় বিভাগীয় পরীক্ষা হুইতে দারজিলিংএর ভিক্টোরিয়া মেমোরিয়াল</p>
+<p>দানের জন্য অন্থপস্থিতি সমন্নে তাঁহার কার্য্য এবং পুলিশ হস্পিটালের কার্য্যে অন্থায়ী ভাবে</p>
+<p>করিতে আদেশ পাইলেন।</p>
+<p>চতুর্থ শ্রেণীর সৰ এসিষ্টাণ্ট সার্ব্বন শ্রীযুক্ত নিযুক্ত হইলেন।</p>
+<p>সেখ মহমদ জহর উদ্দীন হাইদার গরা জেলার</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টাণ্ট সার্ব্জন শ্রীযুক্ত</p>
+<p>কলেরা ডিউটী শেষ করার পর তথাকার নবেলনাথ সেনগুল দারজিলিংএর পাহার- তলীর সৰ এসি হার্ফু সার্ব্বনের কার্য্য হইতে</p>
+<p>পিলগ্রিম হস্পিটালে স্থ: ডি: করিতে আদেশ শেরসং ডিনৃপেনমারীর কার্য্যে অন্থায়ী ভাবে</p>
+<p>গাইলেন ।</p>
+<p>তৃতীয় 'শ্ৰেণীয় সৰ এসিষ্টাণ্ট সাৰ্জ্বন নিযুক্ত হইলেন।</p>
+<p>চতুৰ্থ শ্ৰৈণীর সৰ এসিষ্টাণ্ট সাৰ্চ্ছন শ্রীযুক্ত</p>
+<p>শ্ৰীযুক্ত</p>
+<p>মনীন্দ্রনাথ বন্দ্যোপাধ্যায়</p>
+<p>গযা লেম সিং তাঁহার নিজ কার্য্য দারজিলিংএর</p>
+<p>জেলার কলেরা ডিউটা শেষ হওয়ার পর পরিভ্রমণ কাঁর্য্যসহ তথাকার পাহারতলীর</p>
+<p>ক্যাম্বেল হস্পিটালে স্থ: ডিঃ করিতে আদেশ সব এসিষ্টাণ্ট সাৰ্জ্জনের কার্য্য অস্থায়ী ভাঁবে</p>
+<p>পাইলেন। সম্পন্ন করিতে অ্যাদেশ পাইলেন।</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টাণ্ট সার্চ্চন</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টাণ্ট সার্জ্বন শ্রীযুক্ত</p>
+<p>শ্রীযুক্ত শ্র্যামস্থলর দাস কটকের স্থ: ডি: মনোরঞ্জন গল্পোধ্যায় ত্রমকা জেল হস্পি-</p>
+<p>হইতে তথাকার পুলিশ হস্পিটালের কার্য্যে</p>
+<p>অস্থায়ী ভাবে নিযুক্ত হইলেন। টালের নিজ কার্য্যসহ তথাকার সদর ডিস্</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টাণ্ট সার্জ্বন পেনসারীর কার্য্য অস্থায়ী ভাবে সম্পন্ন করিতে</p>
+<p>শ্রীযুক্ত কৈলাশচন্দ্র রাও কটক মেডিকেল আন্নেশ পাইলেন।</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টাণ্ট সার্ব্দন শ্রীযুক্ত</p>
+<p>স্থলের চিকিৎসা-তত্ত্ব ও পীড়িত-ৰিধান তত্ত্বের জৈন উদ্ধীন মুন্ধেরের স্থ: ডিঃ হইতে চম্পারণে</p>
+<p>ব্যাখ্যাকারকের নিজ কার্য্যসহ ভৈষজ্ঞা তত্ত্ব ও P. W. D. ৰিভাগে অন্থায়ী ভাবে কাৰ্য্য</p>
+<p>ঔষধ প্রকরণ তত্ত্বের উপদেশ দেওয়ার কার্য্য</p>
+<p>করিতে আদেশ পাঁইলেন। করিতে আদেশ পাইলেন।</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টান্ট সার্ব্বন চতুর্থ শ্রেণীর সব এসিষ্টাণ্ট সাব্দন শ্রীযুক্ত রমেশচন্দ্র চক্রবর্ত্তী রুষ্ণনগর হস্পিটালের স্থঃ</p>
+<p>শ্রীযুক্ত ক্ষীরোদচন্দ্র দে মারজিলিং ভিক্টোরিয়া ডি: হইতে পূর্ববঙ্গ রেলওয়ের দামুকদিয়া</p>
+<p>মেমোরিয়াল হন্দিটালের স্ব: ডি: হইতে ষ্টেশনের টাবলিং সব এসিষ্টাণ্ট সার্জনের</p>
+<p>আংগুল জেলার পুলিশ হস্পিটালের কার্য্যে কার্ব্যে অস্থায়ী ভাবে নিযুক্ত হইলেন।</p>
+<p>নিযুক্ত হইলেন।</p>
+<p>ভিষক-দর্পণ।</p>
+<p>[ জান্যুয়ারী, ১৯১২</p>
+<p>ক্যান্থেগ হস্পিটালে স্থঃ ডিঃ করিতে আন্দেশ</p>
+<p>দিতীয় শ্রেণীয় সব এসিষ্টাণ্ট সার্জ্বন শীযুক্ত নৃত্যগোপাল চট্টোপাধ্যায় গরার হু:</p>
+<p>পাইলেন । ডিঃ হইতে সারণে প্লেগ ডিউটী করিতে</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টান্ট সার্ব্বন</p>
+<p>শীযুক্ত কৈলানচন্দ্র রাও কটক মেডিকেল আদেশ পাইলেন। ইনি লোহারভাগা ডিস্-</p>
+<p>স্থুলের চিকিৎসা তত্ত্ব ও পীড়িত বিধান তত্ত্বের পেনসারীর তৃতীয় শ্রেণীর সব এসিষ্টাণ্ট সার্বন শ্রীযুক্ত ভোলানাথ মুখোপাধ্যায়ের</p>
+<p>শিক্ষা কার্য্য বিগত নবেম্বর মাসের ১৩ই অহুগন্থিত সময়ে—বিগত আগষ্ট মাদের</p>
+<p>তারিথ পর্যান্ত করিয়াছেন।</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টাণ্ট সার্জ্বন জীযুক্ত সংই তারিধ হইতে সেপ্টেম্বর মাসেব ৪ঠা</p>
+<p>হুরেন্দ্র প্রদাদ দাদ কটকের হু: ডি: হইতে পর্যান্ত তাঁহার কার্য্য সম্পন্ন করিয়াছেন।</p>
+<p>কটক মেডিকেল স্কুলের চিকিৎসা তত্ত্বের এবং তৃতীয় শ্রেণীর সব এসিষ্টান্ট সাজ্জন শ্রীযুক্ত</p>
+<p>পীড়িত-বিধান তত্ত্বের উপদেশ কার্য্য বিগত যোগেন্দ্রনাথ পাল বাঁকুরা পুলিশ হস্পিটালের</p>
+<p>নবেম্বর মাসেব ১৪ই তারিখ হইতে আঁরর্জ্ত কাৰ্য্য হইতে সম্বলপুর জেলার</p>
+<p>অন্তৰ্গত</p>
+<p>ডিস্পেন্সাবীৰ</p>
+<p>কাৰ্য্যে বদলী</p>
+<p>করিতে আদেশ পাইয়াচেন। পদমপুর</p>
+<p>দ্বিতীয় শ্রেণীর সব এসিষ্টাণ্ট সার্জ্জন হইলেন ।</p>
+<p>প্রথম শ্রেণীর সব এসিষ্টাণ্ট</p>
+<p>শ্রীযুক্ত রাখাল দাস হাজরা ক্যাদ্বেল হস্পিটা-</p>
+<p>সাৰ্জন শ্রীযুক্ত বেহারীলাল বদাক সম্বলপুর জেলার</p>
+<p>লের স্থা ডিঃ হইতে মন্ত্রাফরপুরের রেলওয়ে অন্তর্গত পদমপুব ডিল্পেন্সাবীর কার্য্য</p>
+<p>হস্পিটালের কার্য্যে নিযুক্ত হইলেন। হইতে বাঁকুড়৷ পুলিশ হস্পিটালের কার্য্যে</p>
+<p>দিনিয়ব প্রথম শ্রেণীর সবএসিষ্টান্ট বদলী হইলেন।</p>
+<p>সার্জ্জন এীযুক্ত গোপাল চন্দ্র দাস মলাফরপুর তৃতীয় শ্ৰেণীর সৰ এসিষ্টাণ্ট সাৰ্জ্জন</p>
+<p>রেলওয়ে হস্পিটালের কার্য্য হইতে নবেশ্বর শ্রীষুক্ত নিবারণচন্দ্র দে মারভালা</p>
+<p>মাসের ২৬শে তারিথ হইতে পেনশন গ্রহণ</p>
+<p>পুলিশ হস্পিটালের কার্য্য হইতে শন্মা জেলান অস্ত-</p>
+<p>করার অন্নমতি পাইয়াচেন।</p>
+<p>প্রথম শ্রেণীর সব এসিষ্টাণ্ট সার্চ্জন র্গত টিকারিরাজ হস্পিটালের কার্য্যে নিযুক্ত হইলেন।</p>
+<p>গ্রীযুক্ত শরৎচন্দ্র সেন হাজারীবাগু হস্পি- সিনিরর। বিতীয় শ্রেণীর সম এসিষ্টান্ট</p>
+<p>টালের তাঁহাব নিজ কার্য্য সহ তথাকার সদর সার্জন শ্রীযুক্ত মহাবীর প্রসাদ গয়া জেলাব</p>
+<p>হস্পিটালের কার্য্য বিগত জুন মাদের ২৬শে অন্তর্গত টিকারিরাজ হস্পিটালের কার্য্য হইতে</p>
+<p>হইতে জুলাই মাসের ৪ঠা পর্য্যন্ত সম্পন্ন সাঁওতাল পরগণার অন্তর্গত গোড়ো মহকুমার</p>
+<p>ক্ষরিয়াছেন।</p>
+<p>চতুর্থ শ্রেণীৰ সব এসিষ্টান্ট সার্ব্ধন প্রীযুক্ত কার্য্যে নিযুক্ত হইলের। তৃতীয় শ্ৰেণীর সৰ এসিষ্টাণ্ট সাৰ্জ্জন</p>
+<p>রুষ্ণ চন্দ্র মিশ্র বাঁকুরা ভিনপেনসারীর অস্থায়ী শ্রীবুক্ত উমেশচন্দ্র মজুমদাব সাঁওতাল পরগণার</p>
+<p>কার্য্য শেষ হওয়ার পর কটক জেনেরাল</p>
+<p>হস্পিটালে স্থঃ ডিঃ করার আদেশ শাইলৈম। অন্তর্গত গোড়া মহাত্রালান্যা হইতে জান্থুরারী, ১৯১২ ]</p>
+<p>সংবাদ।</p>
+<p>তৃতীয় শ্ৰেণীয় সৰ এসিষ্টাণ্ট</p>
+<p>পুলিশ হস্পিটালের কার্য্য অস্থারী ভাবে সম্পন্ন</p>
+<p>সাৰ্জন শ্রীযুক্ত উমেশ চন্দ্র মজুমদার পূর্ব্বে ক্যাৰেল</p>
+<p>করিতে আদেশ পাইলেন। হম্পিটালে স্থ: ডিঃ করার আদেশ পাইয়া পরে</p>
+<p>চঁতুর্থ শ্রেণীর সৰএসিষ্টাণ্ট সার্ক্ষন শ্রীযুক্ত গোড্ডা ডিপুঁপেনসারীতে স্থ: ডি: করার</p>
+<p>আবন্তল সমেত মহম্মদ গরা জেলার অন্তর্গত আদেশ পাইলেন।</p>
+<p>দাউদ নগর ডিসপেনসারীর কার্য্য হইতে উক্ত</p>
+<p>জেলায় প্লেগ ডিউটা</p>
+<p>সিনিয়র। ছিতীয় শ্রেণীর সব এসিষ্টাণ্ট</p>
+<p>করিত্তে</p>
+<p>আদেশ সার্বন শ্রীযুক্ত গোপালচন্দ্র বর্মণ ঝরিয়ার</p>
+<p>পাইলেন । প্লেগ ডিউটী হইতে গোবিন্দপুর ধানবাঁধে</p>
+<p>চতুর্থ শ্রেণীর সবএসিটান্ট সার্জ্জন জীযুক্ত</p>
+<p>দৈয়দ মহমদ সাফিক গরা জেল হস্পিটালের প্লেগ ডিউটা করিতে আদেশ পাইলেন।</p>
+<p>কার্য্য হইতে দাউদ নগর ডিস্পেনসারীর</p>
+<p>সিনিয়ব"। দ্বিতীয় শ্ৰেণীৰ সৰ এসিষ্টাণ্ট</p>
+<p>কার্য্যে অস্থায়ী ভাবে নিযুক্ত হইলেন। সার্ব্বন শ্রীযুক্ত মার্টিম সানুত্রা কটক জেনেরাল</p>
+<p>সিনিয়র। দ্বিতীয় শ্রেণীর সবএসিষ্টান্ট হস্পিটালের স্ব: ডি:</p>
+<p>হুইত্তে</p>
+<p>জাগলপুর সেণ্ট্রাল জেল হস্পিটালের প্রথম সৰ এসিষ্টান্ট</p>
+<p>সার্জন শ্রীযুক্ত মহমদ সাদিক গরা পুরিশ</p>
+<p>হস্পিটালের নিজ কার্য। সহ তথাকাঁর জেল সার্জনের কার্য্যে নিযুক্ত হইলেন।</p>
+<p>হম্পিটালের কার্য্য অস্থায়ী ভাবে সম্পন্ন করিতে</p>
+<p>তৃতীয় শ্রেণীর সব এসিষ্টান্ট সার্জ্জন</p>
+<p>আদেশ পাইলেন । ভীযুক্ত যমুনাপ্রসাদ স্বকুল ভাগলপুর সেট্টাল</p>
+<p>চতুর্থ শ্রেণীর সবএসিষ্টাণ্ট সার্জ্জন শ্রীযুক্ত (कल टोन्लिटेश्टलव क्षथम जब अजिहोके जार्क्डालव</p>
+<p>নরেন্দ্রনাথ সেনগুপ্থ</p>
+<p>দারজিলিং</p>
+<p>জেলার কার্য। হটতে বিদায়ে আছেন। বিদায় অন্তে</p>
+<p>অন্তর্গত খরসং ডিনুপেনসারার অন্তায়ী কার্য্য ক্যাম্বেলক্স্পিটালে স্থ: ডি: করিতে আদেশ</p>
+<p>হইতে দারজিলিং পাহারতলীর সবএসিষ্টান্ট পাইলেন ৷</p>
+<p>শার্জনের কার্য্যে অস্থায়ী ভাবে নিযুক্ত হইলেন। দিতীয় শ্রেণীর সবএসিষ্টাণ্ট সার্জ্জন শ্রীযুক্ত</p>
+<p>চতুৰ্থ শ্ৰেণীর সৰএসিষ্টাণ্ট সাৰ্জ্বন শ্রীযুক্ত ষতনাথ দে কটক জেনেরাল হস্পিটালের স্থঃ</p>
+<p>লেম সিং দারজিলিংএর ভ্রমণকারী সবএসি- ডিঃ হইতে মুর্শিদাবাদে কলেরা ডিউটী করিতে</p>
+<p>ষ্ঠাণ্ট সার্জ্জনের কার্য্য হইতে খরসং ডিস্পেন- আদেশ গ্লাইলেন।</p>
+<p>সারীর কার্য্যে অস্থায়ী ভাবে নিযুক্ত হইলেন।</p>
+<p>তৃতীয় শ্রেণীর সবএসিষ্টান্ট সার্ব্জন শ্রীযুক্ত</p>
+<p>চতুর্থ শ্রেণীর সবএসিষ্টান্ট সার্জ্জন শ্রীযুক্ত বিমলাচরণ ঘোষ ছগলী মিলিটারী পুলিশ হস্পিটালের কার্য্য হইতে শ্রীরামপুর ডিস্-</p>
+<p>ন্থরেন্দ্রনাথ মুথোপাধ্যায় কটক জেনেরাল পেনসারীর কার্য্যে অস্থায়ী ভাবে নিযুক্ত</p>
+<p>হস্পিটালের স্থ: ডি: হইতে আঙ্গুল জেলার হইলেন।</p>
+<p>টীকার সৰ ইনসুপেন্টারিব্ব কার্য্যে অস্থায়ী ভাবে</p>
+<p>সিনিয়র। ছিতীয় শ্রেণীর সবএসিষ্টান্ট</p>
+<p>নিযুক্ত হইলেন। যাৰ্চ্ছন শ্ৰীযুক্ত উপেন্ত্ৰ নাথ রায় ছগলী পুলিশ</p>
+<p>চতুর্থ শ্রেণীর সবএসিষ্টাণ্ট সাঞ্জন শ্রীযুক্ত হস্পিটালের কার্ষ্য সহ ভথাকার মিলিটারী</p>
+<p>স্থ্যেন্দ্রপ্রদাদ দাস কটক জেনেরাল হস্পিটালের</p>
+<p>ভিষক-দর্শণ।</p>
+<p>[ জান্যুরারী, ১৯১২ স্থ: ডিঃ হইতে কটক মেডিকেল স্থুলের ছাত্র-</p>
+<p>তৎপর উক্ত - মহকুমার</p>
+<p>ছিলেন ৷</p>
+<p>কাৰ্ব্য</p>
+<p>অন্থায়ীভাবে সম্পন্ন করিতে আদেশ পাইলেন । দিগকে অস্থায়ী ভাবে ভৈষষ্য তম্ব শিক্ষা দৈতে</p>
+<p>তৃতীয় শ্রেণীর সব এসিষ্টান্ট সার্বন আদেশ পাইলেন।</p>
+<p>শ্রীযুক্ত অদৈতপ্রদাদ</p>
+<p>মহান্তী• উড়িয়ার তৃতীয় শ্রেণীর সবএসিষ্টান্ট সার্জ্বন</p>
+<p>পলিটিকেল এজেন্টের ক্যান্সের শ্বেডিকেল শ্রীযুক্ত ক্রন্ধমোহন কেশ কটক জেনেরাল</p>
+<p>অফিসারের কার্য্য হইতে ষশোহর জেল হস্পি- হস্পিটালের স্থ: ডিঃ হুইতে পদ্মার সেতৃনির্দ্মাণ</p>
+<p>ডিস্পেনসারীর</p>
+<p>টালের কার্য্যে নিযুক্ত হইলেন। উপলক্ষে রেইটার নুতন কাৰ্য্যে নিযুক্ত হইলেন।</p>
+<p>চতুর্থ শ্রেণীর সব এসিষ্টান্ট সার্ব্বন</p>
+<p>সবএসিষ্টাণ্ট সাৰ্ব্জন</p>
+<p>এীযুক প্রমোথচন্দ্র কর দিল্লী দরবারের জীযুক্ত তৃহীয় শ্রেণীর</p>
+<p>ছোট লাটের ক্যাম্পের কার্য্য হইয়ত বহুরমপুর শ্রীযুক্ত গিরীন্দ্র নাথ দে দিল্লীর করনেশন ক্যাম্পের দ্বিতীয় মেডিকেল অফিসারের কার্ষ্য</p>
+<p>কনেষ্টবল ক্লুলের কার্য্যে ভিহুক্ত হইলেন। হুইতে রাঁচী জেলার থুস্তী মহকুমার কার্য্যে</p>
+<p>চতুর শ্রেণীর সব এসিষ্টান্ট সার্ঘদ নিযুক্ত হুইলেন।</p>
+<p>তীযুক্ত রবীন্দ্রনাথ মিত্র যশোহর জেল হস্পি- চতুৰ্থ শ্ৰেণীর সৰ এসিষ্টাণ্ট সাক্ষন শ্রীযুক্ত</p>
+<p>টালের কার্য্য হুইতে ক্যাম্বেল হস্পিটালে স্থঃ সৈয়দ জইন উদ্দীন আহমদ রাচী জেলার</p>
+<p>ডিঃ করিতে আদেশ পাইলেন। অন্তর্গত খুন্তী মহকুমার অন্থায়ী কার্য্য হইতে</p>
+<p>🖕 চতুর্থ শ্রেণীর সৰ এসিষ্টাণ্ট সার্ব্জন 🛱 যুক্ত তথায় স্থ: ডি: করিতে আদেশ পাইলেন।</p>
+<p>রমেশচন্দ্র দে হাজারীবাগ জেল, হস্পিটালের তৃতীয় শ্রেণীর সব এসিষ্টাণ্ট সার্জ্জন শ্রীযুক্ত</p>
+<p>কাৰ্য্যসহ তথাকার পুলিশ .হস্পিটালের কাৰ্বা শঙ্করপ্রসাদ কমিলা কটক মেডিকেল স্কুলের</p>
+<p>ৰৰ্ত্তমান ডিসেম্বর মাসের ১লা হইতে ৮ই পর্য্যস্ত ভৈষজ্ঞা তত্ত্বেব শিক্ষক ও পুলিশ হস্পিটালের</p>
+<p>সম্পন্ন করিয়াছেন। কাৰ্য্য হইতে বিদায়ে আছেন। বিদায় শেষ</p>
+<p>প্রথম শ্রেণীর সব এসিষ্টান্ট</p>
+<p>- সাক্ষন হওয়ার পুর্ব্বেই কার্য্য করার আদেশ পাই-</p>
+<p>শ্রীযুক্ত শরৎচন্দ্র চােজারীবাগ পুলিশ লেন এবং অবশিষ্ট বিদায় রহিত হইল।</p>
+<p>হস্পিটালের কার্য্য হইতে গিরিডী মহঁকুমার</p>
+<p>সিনিয়ার দ্বিতীয় শ্রেণীর সব এসিষ্টান্ট</p>
+<p>কাৰ্য্য বৰ্ত্তমান ডিসেম্বর মাদের ৪ঠা হইতে সার্চ্ছন এীযুক্ত উমামোহন সরকার চম্পারণ</p>
+<p>৬ই পর্য্যন্ত সম্পন্ন করিয়াছেন। ৰেলার বাগাহা ডিনৃপেন্সারীর কার্য্যে নিযুক্ত</p>
+<p>বিদায়।</p>
+<p>ইনি ভাগলপুর সেণ্ট্রাল হইতে আছেন ৷ ৰাগাহা ডিদুপেন্দারীতে আইসার জন্ত এক</p>
+<p>চতুর্থ শ্রেণীর সৰ এসিষ্টাণ্ট সাব্দন জ্রিযুক্ত দিৰন অতিরিক্ত সময় পাইলেন।</p>
+<p>রামপদ মলিক পূর্ববঙ্গ রেলওয়ের কাঁচগাড়া</p>
+<p>চতুর্থ শ্রেণীর সৰু এসিষ্টাণ্ট সার্জ্বন শ্রীযুক্ত</p>
+<p>ষ্টেশনের ট্রাবলিং সব এসিষ্টাণ্ট সার্জনের বৈরদ জইন উদ্দীন আহমদ রাচী জেলার অস্ত-</p>
+<p>কাৰ্য্য হইতে এক মান প্ৰাণ্য বিদায় প্ৰাপ্ত গত খুন্তী মহকুমার স্থ: ডিঃর আদেশ গ্লাইরা-</p>
+<p>হইলেন। कार्याझे, १२११</p>
+<p>সংবাদ।</p>
+<p>ভূতীয় শ্রেণীর সব এসিষ্টাণ্ট সার্চ্জন</p>
+<p>এসিষ্টাণ্ট সার্জনের কার্য্য হইতে তিন মাস ত্রীযুক্ত যতীন্দ্রনাথ ছোষাল পূর্ব্বক রেলওয়ের</p>
+<p>প্রাথ্য বিদ্রার প্রাপ্ত হইলেন।</p>
+<p>চতুর্থ শ্রেণীব সব এসিষ্টান্ট সার্জ্বন পোড়াদহ ঔশনের ট্াবলিং সব এসিষ্টাণ্ট সার্ব্বনের কার্য্য হইতে বিদায়ে আছেন।</p>
+<p>শ্রীযুক্ত শঙ্করপ্রসাদ কমিলা কটক মেডিকেল</p>
+<p>কুলের ভৈষজ্য তত্ত্বের শিক্ষকের এবং পুলিশ ইনি ৰিগত ২৩শে আগষ্ট হইতে আয়ো</p>
+<p>হস্পিটালের কার্য্য হইতে পীডার জন্ত একমাস আড়াই মাস ফারলো বিদায় পাইলেন।</p>
+<p>তৃতীয় শ্রেণীর সব এসিষ্টাণ্ট সার্ব্বন</p>
+<p>বিদায় পাইলেন।</p>
+<p>চতুর্থ শ্রেণীব সব এসিষ্টান্ট সার্চ্জন শ্রীযুক্ত আন্ততোষ বস্থ দারজিলিংএ স্থ: ডি:</p>
+<p>গ্রীকুজ্ঞ সত্যানন্দ সান্থ আন্থুল পুলিশ হস্পি- করার আদেশ পাওমার পর পীড়াব জন্ত</p>
+<p>টালেব কাৰ্য্য হইতে ছই মাস প্ৰাপ্য বিদায় একমাস বিদায় পুাইলেন। চতুর্থ শ্রেণীর সব এসিষ্টান্ট সাক্ষন শ্রীযুক্ত</p>
+<p>প্রাপ্ত হইলেন।</p>
+<p>চতুর্থ • শ্রেণীর সব এসিষ্টাণ্ট সার্ব্বন শ্রামস্কলর দাস খুলনা উড্বরণ হস্পিটালের</p>
+<p>তীযুক্ত হেমচন্দ্র বন্দোপান্দ্রার ব্যান্দেল হস্পি- কাৰ্য্য হইৰত বিগত সেপ্টেম্বর মাসের ৮ই</p>
+<p>টালের স্ব: ডিঃ হইতে বিগত সেপ্টেম্বর মাসের চটতে গৃষ্ঠ অক্টোবর পর্যান্ত এক মান সাত</p>
+<p>২রা হটতে ১ইট পর্যান্ত প্রাপ্য বিদায় প্রান্থ দিৰদ পীদ্ধার জন্ত বিদার পাইলেন। পূর্বে মিশ্ৰিত বিদায় আট মাস পাইয়াছেন।</p>
+<p>হইয়াছিলেন। সেই আদেশ রহিত হইল।</p>
+<p>সিনিয়র প্রথম শ্রেণীর সব এসিষ্টাণ্ট</p>
+<p>( न१ २२७8---२७-३०-১১ ) । সাৰ্চ্ছন শ্ৰীযুক্ত রার সাহেব নিৰারণচন্দ্র সেন</p>
+<p>তৃতীয় শ্রেণীর সব এসিষ্টাণ্ট সার্ব্বন দারজিলিং ভিক্টোরিয়া মেমোরিয়াল ইম্পিটাল</p>
+<p>শ্রীযুক্ত মনীন্দ্রনাথ বন্দোপাধ্যায় ক্যাম্বেল এবং পুলিশ হস্পিটালের কার্য্য হইতে তিন</p>
+<p>হম্পিটালের স্থ: ডিঃ হুইতে পীড়ার জন্ত হুই মাস প্রাপ্য বিদায় প্রাপ্ত হইলেন।</p>
+<p>মাস বিদ্যায় পাইলেন।</p>
+<p>প্রথম শ্রেণীর সব এসিষ্টাণ্ট সার্জ্জন</p>
+<p>চতুর্থ শ্রেণীর সব্ধ এসিষ্টাণ্ট সার্ব্জন গ্রীযুক্ত মনোমোহন চক্রবর্ত্তী হমকা সদর</p>
+<p>শ্রীযুক্ত যমুনাপ্রসাদ স্বকুল ভাগলপুর সেণ্ট্রাল -জিনপেন্দারির কার্য্য হইতে তিন সপ্তাহ প্রাণ্য</p>
+<p>জেল হস্পিটালের প্রথম সব এসিষ্টাণ্ট নার্লন- বিদায় প্রাপ্ত হইলেন।</p>
+<p>নের অস্থায়ী কার্য্য হইতে ছুই মাস প্রাপ্য</p>
+<p>জভীয় শ্রেণীর সব এসিষ্টান্ট সার্জন</p>
+<p>বিদায় প্রাপ্ত হইলেন। জীবুক্ত হর্ষনাথ সেন ক্যাম্বেল হস্পিটালের</p>
+<p>প্রথম শ্রেণীর সব এসিষ্টাণ্ট সার্জ্জন স্থ: ডিঃ হইডে তিন মাস প্রাণ্য বিদায় প্রাপ্ত</p>
+<p>শ্ৰীযুক্ত আমীর আলী আলীপুর পুলিশ হস্পি-</p>
+<p>টালের কার্য্য হইতে তিন মাস প্রাণ্য বিদায় হইলেন্য</p>
+<p>প্রথম শ্রেণীর সব এসিটান্ট সার্জন</p>
+<p>এক্ষণে পীড়ার জন্স</p>
+<p>প্রাপ্ত হইয়াছিলেন। গ্রীযুক্ত আসির উদ্দীন মণ্ডল পূর্ববঙ্গ রেল-</p>
+<p>তৎসহ তিন মাস ৰিদায় পাইলেন। ওয়ের দামুকদিরা টেশনের ট্াবলিং সুব</p>
+<p>প্রথম শ্রেণীর সব এসিষ্টাণ্ট সার্ব্জন</p>
+<p>ভিষক-দর্পণ।</p>
+<p>শ জান্সুয়ারী, ১৯১২ শ্ৰীযুক্ত হেনরী সিং হাজারীবাগ সেন্ট্রাল জেল</p>
+<p>তৃতীয় শ্ৰেণীর সৰ এসিষ্টান্ট সার্ব্বন হস্পিটালের প্রথম সব এসিষ্টাণ্ট সার্জ্জনের</p>
+<p>শ্রীযুক্ত রুঞ্চমোহন কেশ</p>
+<p>আঙ্গুল জেলার</p>
+<p>টিকার গর ইন্দ্পেন্ঠারের</p>
+<p>অহায়ী কাৰ্য্য কাৰ্য্য হইতে বিদায়ে আছেন। ইনি পীড়ার জ্ঞ আব্যে—বিগত ১লা আগষ্ট হইতে</p>
+<p>হইতে বিহায় পাইলেম। আগামী ফেব্রুয়ারী মাসের ২১শে পর্যান্ত</p>
+<p>তৃতীয় শ্রেণীর সৰএসিষ্টান্ট সার্জন বিদায় থাইলেন। ইহার মধ্যে চারি মাসেব</p>
+<p>ৰিমাগ্নে</p>
+<p>শ্রীযুক্ত শঙ্গরপ্রহাদ</p>
+<p>ক্ষিলা</p>
+<p>ন্নাছেন। ইনি আরো কোন বেতন পাইবেন না।</p>
+<p>এক মাস বিদায়</p>
+<p>প্রথম শ্রেণীর সঁৰ এসিষ্টাণ্ট সার্জ্জন</p>
+<p>পাইলেন । শ্রীযুক্ত অমৃতলাল মণ্ডল শ্রীরামপুর ডিস-</p>
+<p>তৃতীয় শ্রেণীর সবএসিষ্টান্ট ষ্লার্ক্তন পেন্সারির কার্য্য হইতে এক মাস প্রাপ্য</p>
+<p>শ্রীযুক্ত গিরীন্দ্র নাথ দে রাচী জেলার অন্তর্গত</p>
+<p>থুন্তী মহকুমার কার্য্য ইইঁতে আড়াই মাস বিদায় প্রাপ্ত চটলেন।</p>
+<p>দ্বিতীয় শ্রেণীর সব এসিষ্টাণ্ট সাঞ্জন</p>
+<p>প্রাণ্য বিদায় প্রাপ্ত হইলেন।</p>
+<p>তৃতীয় শ্রেণীর সবএসিষ্টান্ট সার্জ্জন তীযুক্ত নিত্যানন্দু-সরকার ক্যান্বেল হস্পি- টালের স্থা ডিঃ হইতে চয় মাস মিশ্রিত বিদায়</p>
+<p>শীযুক্ত আণ্ডতোষ বস্থ পীড়ার বুরু আরো</p>
+<p>পাঁচ মাস বিদায় পাইলেন। প্রাপ্ত হইলেন, তন্মধ্যে চুই আস যোল দিন প্রাণ্য বিদায়।</p>
+<p><em>Scan pages 34–46 of the <a href="https://www.indianculture.gov.in/rare-books/title=ভিষক-_দর্পণ,_২২_ভাগ,_সংখ্যা_১-_৬/nid=2677622">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. প্রসবের পূর্ব্বে রক্তন্সাব ও চিকিৎসা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. প্রসবের পূর্ব্বে রক্তন্সাব ও চিকিৎসা
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. কেবল মাত্র আইওডিন দ্রব দ্বারা সদ্য ক্ষত চিকিৎসা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. কেবল মাত্র আইওডিন দ্রব দ্বারা সদ্য ক্ষত চিকিৎসা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

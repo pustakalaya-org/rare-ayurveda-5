@@ -1,0 +1,744 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2653586-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্ব্বেদ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-of-india-national-library-calcutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+GOVERNMENT OF INDIA / NATIONAL LIBRARY, CALCUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. শিশুচর্ষ্যা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. হিন্দু স্বাস্থ্য নীতি
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. বনোষধি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. বিবিধ প্রসঙ্গ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. চরকের চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. শিশুচর্যা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. আয়ুর্বেদোক্ত জীবনীয়গণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. প্রাচীন চিকিৎসকের পরীক্ষিত মৃষ্টিযোগ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. পরমায় প্রসঙ্গ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. কয়েকটি বনৌষধি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. পরিভাবা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. আয়ুর্বেদে অ্যানাটমী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>MTTES gout is" a rich man's disease বিভিন্নতা দিন দিন যেরপ প্রত্যক্ষ করিতে- ছেন, তাহাতে অদুর ভবিষ্যতে তাঁহারা যে ঠিক এই কথায় প্রচলন দেখা যায়। 101 Languer BTTSP. 6575, 240 A 10-</p>
+<p>上, 「不下」, 一下, 有日, 有日, 有日, 百日, 百日, 百日, with with normalise annually five , which are started as alwaying the</p>
+<p>আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি।</p>
+<p>া দলত বৰলৈ বান এই হিৰবাহনা ?</p>
+<p>201 88 45 5 אין אין אין אין אין אין אין אין אין אין भगा के मिल के कार्य कर माहित । इसि हा के साम देखें के समय के साम ייייייייייייייייייייייייייייייייייייי many and the present the features ( কবিরাজ শ্রীনগেন্দ্রনাথ চট্টোপাধ্যায় কবিরপ্পন ) জাতীয় উন্নতি অবনতির সহিত জাতীয়</p>
+<p>প্রণয়ন করিয়াছিলেন এবং সেই গ্রন্থই শিল্প, সাহিত্য, দশন ও বিজ্ঞানাদি সর্ব্ব</p>
+<p>বৰ্ত্তমান আয়ুৰ্ব্বেদীয় চিকিৎসক সমাজকে বিষয়ের উন্নতি ও অবনতি অবশ্রস্তাবী। তাই</p>
+<p>মুত-তৈলাদি ঔষধার্থ ব্যবহারে অন্ধের মধ্যযুগের অবন্তির ফলে আজ আমরা</p>
+<p>য়াইর ন্যায় সাহায্য করিতেছে। শ্রীমিশ্রভাব ৰহ আয়ুৰ্ব্বেদীয় প্ৰাচীন গ্ৰহাদি লাভে বঞ্চিত।</p>
+<p>বিরচিত “ভাবপ্রকাশ” নামক উৎকুষ্ট বর্ত্তমানে যে সকল আয়ুর্ব্বেদীয় প্রাচীন</p>
+<p>সংগ্ৰহ গ্ৰন্থানিও বৰ্ত্তমান সময়ে চিকিৎসক গ্ৰন্থাদি এবং তাহা হইতে কিঞ্চিং আধুনিক</p>
+<p>সমাজে সমাদত হইয়া আসিতেছে। চক্রদত্ত গ্রন্থাদি দেখা যায়, তাহাতে বহুগ্রন্থের এবং</p>
+<p>ও ভাবপ্রকাশ উভয়ই বর্ত্তমানে দায়িত্বপূর্ণ গ্রন্থকারের নাম দেখিতে পাওয়া যায়, অথচ</p>
+<p>প্রামাণ্য গ্রন্থ রূপে বিরাজমান। সে সমন্ত গ্রন্থের অন্তির্ব দেখা যায়না। ঐ</p>
+<p>খাঁহারা চরক সংহিতা, স্বশ্রুত সংহিতা, সমন্ত গ্রন্থ বর্ত্তমানে লোপ পাইয়াছে। যাহা</p>
+<p>বাগ্ভট্টাচার্য্যের অষ্টাঙ্গ হৃদয় প্রভৃতি প্রাচীন হউক এ সমন্ত প্রাচীন গ্রন্থাদিতে যে সমস্ত</p>
+<p>মূল গ্রন্থ অধ্যয়ন করিয়াছেন,তাঁহারাই অবগত ম্বত, তৈল, চুর্ণ, বটাকা, মোদকাদির</p>
+<p>আছেন যে, এ সমন্ত গ্রন্থে বহু ঘুত-তৈল উল্লেখ ছিল, তন্মধ্যে যে সকল যোগ প্ৰত্যক</p>
+<p>ঔষধ রূপে ব্যবহৃত হওয়ার উপদেশ থাকা ফলপ্রদ বলিয়া প্রমাণিত হইয়াছিল, তৎসমুদয়</p>
+<p>সত্বেও শ্বত-তৈলের মুর্চ্চাবিধির কোথাও সংগ্রহ করিয়া মহামতি চক্রপাণি দত্ত</p>
+<p>উল্লেখ নাই এবং ঐ সমস্ত গ্রন্থ ও অপরাপর<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup> ৭ম বর্ষ, ১ম সংখ্যা] আয়ুর্বেদোক্ত ঘ্নত, তৈল পাকবিধি।</p>
+<p>বিধি থাকিতে পারে—যাহা অতি প্রাচীন চক্ৰদন্ত নামক সংগ্ৰহ গ্ৰন্থে প্ৰয়োজনাত্মারে বিক্ষিপ্ত পরিভাষার সহিত বহু মত-তৈলাদির</p>
+<p>লপ্ত গ্ৰন্থে ছিল এবং উহা আধুনিক উল্লেখ আছে, কিন্তু তাহাদের মুর্চ্চাবিধির</p>
+<p>গ্রন্থে উক্ত হইয়াছে, ভাব প্রকাশ, কোধাও উল্লেখ নাই। এমন কি, চক্রদন্ত</p>
+<p>চক্ৰদন্ত প্ৰভুতি গ্ৰন্থে উল্লেখ নাই বলিয়া প্রণীত হওয়ার বহু পরে শিবদাস সেন উক্ত</p>
+<p>যে পুৰ্বেষ মুৰ্চ্ছা বিধি ছিল না তাহাৱ গ্রন্থের বিস্তৃত টাকা করিয়া যেখানে যেখানে</p>
+<p>প্রমাণ কি ? প্রশ্নের উত্তরে বক্তব্য এই "ভাব পরিভাষার প্রয়োজন-সেই সেই স্থানেই</p>
+<p>প্রকাশে" পরিভাষার জন্ম পৃথক ভাবে একটা উপযুক্ত পরিভাষার সমাবেশ করেন, কিন্তু</p>
+<p>অধ্যায় করিয়া দ্বত-তৈলাদির পাক বিধি শিবদাস সেনের টীকাতেও কোথাও ঘুত</p>
+<p>সরলভাবে লিখিত হইয়াছে, এমতাবস্থায়</p>
+<p>মুচ্ছাবিধি রূপ একটা স্থুল বিষয় প্রচলিত তৈলের মুর্চ্ছার কথা ঘুণাক্ষরেও উলিথিত হয় নাই। ভাবপ্রকাশ একথানা আধুনিক</p>
+<p>থাকিলে তাহার পরিহার কি সম্ভব ? আবার</p>
+<p>পুৰ্ব্বেই বলিয়াছি, চক্ৰদন্ত বৰ্ত্তমানে দ্বত তৈল গ্রন্থ। পাশ্চাত্য জাতি সমূহ এদেশে আসিতে আরম্ভ করিলে পর তাহাদের সংসর্গে ফিরস্ব</p>
+<p>ঔষধার্থ ব্যবহারের উপদেশ পূর্ণ একমাত্র (বর্ত্তমান সিফিলিজ) নামক সংক্রামক</p>
+<p>উৎকৃষ্ট সংগ্ৰহ গ্ৰন্থ। ইহাতে চক্ৰপাণি দত্ত ব্যাধি প্রথমে আমাদের দেশে সংক্রমিত হয়।</p>
+<p>প্রয়োজন বোধে বহু পরিভাষার সমাবেশ</p>
+<p>করিয়াছেন, কিন্তু দ্বত ও তৈলের মুচ্ছাবিধি ফিরঙ্গ রোগ এদেশে সংক্রমণের কথা ও তাহার চিকিৎসা একমাত্র “ভাবপ্রকাশ” ভিন্ন</p>
+<p>তাঁহার দময় প্রচলিত থাকিলে তাহা তিনি অত্ত কোন গ্রন্থে দেখা যায় না। স্বতরাং</p>
+<p>স্থান দিতেন না কি ? গ্রন্থে এত পরিভাষার</p>
+<p>স্থান দিয়া এমন একটা গুরুতর বিষয় তিনি ভাৱপ্রকাশ যে কোন সময়ের রচিত ইতি</p>
+<p>পরিত্যাগ করিয়াছেন - একথা কি বিশ্বাস হাসজ ব্যক্তি মাত্রেই তাহা অন্তমান করিতে</p>
+<p>বোগ্য এবং শিবদাস সেন মহাশয় চক্রদত্তের পারেন। এই গ্রন্থেও বর্ত্তমানে ব্যবহৃত বহু</p>
+<p>টীকা করিতে যাইয়া পুস্তকের প্রায় প্রতি দ্বত তৈলাদির উল্লেখ আছে এবং পরিভাষা</p>
+<p>পাতায় পাতায় বহু পারিভাষিক বিধিয় অধ্যায়ে তাহাদের পাকবিধির সরলভাবে</p>
+<p>উল্লেখ করিয়াছেন, এমন কি, প্রযোজন উল্লেখ আছে, অথচ মুৰ্চ্ছা পাক সম্বন্ধে কোন কথাই নাই। এতদ্বারা ইহাই সপ্রমাণিত</p>
+<p>বোধে এক পরিভাষার পুন: পুন: উল্লেখেরও</p>
+<p>ক্রদী করেন নাই। এমতাবস্থায় ঘুত ও হইতেছে যে, মৃত ও তৈলের মুর্চ্ছা বিধি</p>
+<p>তৈল মুর্চ্চাবিধি রূপ একটা প্রকাণ্ড বিষয়ে চরক-স্থশতাদি ও বাগভট্টাচার্য্যের সময়ে তো</p>
+<p>উল্লেখে তিনি অবহেলা করিয়াচ্চেন একথা ছিলই না, এমন কি ভাবপ্রকাশ, চক্রদন্ত</p>
+<p>কে বিশাস করিবে ? আরও এক কথা, প্রণীত হওয়ার সময়ে এবং চক্রদন্তের টাকা</p>
+<p>যাহারা চরক-স্থশতাদি প্রাচীন গ্রন্থ করার সময়েও উহা প্রচলিত ছিল না।</p>
+<p>পড়িয়াছেন, তাঁহারা যদি পরিভাষা প্রদীপোক্ত উপরোক্ত যুক্তিতে যদি কেহ এই বলিয়া</p>
+<p>মুচ্ছাবিধির ভাষার দিকে বিশেষ ভাবে লক্ষ্য আপত্তি করেন যে, এমন অনেক</p>
+<p>আয়ুর্কেন- আশ্বিন।</p>
+<p>ি ৭ম বর্ষ, ১ম সংখ্যা করেন, তবে উক্ত প্রাচীন গ্রন্থাদির ভাষার</p>
+<p>অন্থসরণ যুক্তিযুক্ত কি না ? অনেকেই হয়তো সহিত উহার ভাষাগত বহু পার্থকা লক্ষ্য</p>
+<p>বলিতে পারেন - মুর্জাবিধি আধুনিক হইলেও করিবেন এবং ভাষাতেই যেন উহার আধু-</p>
+<p>বন্ধ বৈতব্যবহারসন্মত বলিয়া চিকিৎসৰু নিকত্ব ফুটিয়া রহিয়াছে বলিয়া স্পষ্টই উপলব্ধি</p>
+<p>সমাজে আদৃত হইতেছে এবং পরিভাষা করিবেন। সমালোচনার কলেবর বৃদ্ধির</p>
+<p>প্রদীপেও সাদরে স্থান পাইয়াছে। সে কেতে আশকার মূল লোক তোলা হইল না। মৃচ্চা</p>
+<p>ৰক্তব্য,</p>
+<p>বৃদ্ধবৈগু-ব্যবহারসম্মত বলিয়াই বিধির আধুনিকত্ব সম্বন্ধে এতগুলি অকাট্য</p>
+<p>যে বিনা বিচারে যে কোন বিষয় অবনত যুক্তি থাকা সত্বেও যদি আমরা কল্পনা করিয়া</p>
+<p>মন্তকে মানিয়া লইতে হইবে -- তাহার অর্থ লই যে, প্রাচীন কোন লুপ্ত গ্রন্থে ইহা ছিল,</p>
+<p>কি ? "মুনিনাঞ্চ মতিভ্রম", কেহই বলিতে তবে বিচারে কি দাঁড়ায় দেখা যা’ক। মর্চ্চা</p>
+<p>পারেন না যে আমি অভ্রাস্ত, বদি মুর্চ্চাবিধি বিধি কোন প্রাচীন গ্রন্থে উক্ত থাকিলে ভাব-</p>
+<p>সৰ্বত নিৰ্দ্দোষ বলিয়া প্ৰমাণিত না হয়, তবে প্রকাশ, চক্রদত্ত অথবা চক্রদত্তের টীকায় উল্লেখ</p>
+<p>কেবল বন্ধ বৈগু ব্যবহারের দোহাই দিয়া না থাকার কি কারণ নির্দেশ করা যাইতে</p>
+<p>"দাদা বলেছেন ভানতে ধান, ভানতে আছি পারে ? শ্রীমিশ্রভাব, চক্রপাণি দন্ত এবং শিব</p>
+<p>ওদা ধান”--এই মতের সমর্থন করা কতদর দাস সেন মুচ্ছাবিধিকে অযৌক্তিক ভিত্তিহীন</p>
+<p>সঙ্গত তাহা বিবেচ্য। প্রথমে দেখা যাক কি এবং সমর্থনের অযোগ্য মনে করায় উহাকে</p>
+<p>কারণ প্রদর্শন করিয়া ছুত ও তৈলের মচ্চার অগ্রাহ্য করিয়া আপন আপন গ্রন্থে স্থান দেন</p>
+<p>প্রযোজনীয়তা উক্ত হইয়াচে। যুত সম্বন্ধে নাই,-ইহাই কি একমাত্র অহুলেখের কারণ</p>
+<p>উক্ত হইয়াছে, "তম্মাদামোপ দোষ: হরতি বলিয়া এক্ষেত্রে নির্দেশ করা যায় না ? যাহা</p>
+<p>ठ সকলং বौर्यायः (मोश्रामाग्नि"। अर्थाः মিশ্রভাব, চক্রপাণি প্রভৃতি ঋষিকল্প চিকিৎ-</p>
+<p>ইহাতে ম্বতের আমদোষ নষ্ট হয় এবং উহা সকগণ সমর্থন করেন নাই, তাহার সমর্থন ও</p>
+<p>বীষ্যশালী ও স্থখদায়ক হয়। সর্যপ তৈল সঙ্গজ্জ প্রচারের আমাদের কি ক্ষমতা থাকিতে</p>
+<p>উক্ত হইয়াছে, "কটু তৈলং পচেৎ তেন পারে ? যাহা হউক মুচ্ছাবিধির প্রাচীনত্বের</p>
+<p>আমলোষ হয়ং পরম্”। এখানে কেবল আম- কল্পনা নিডান্ত কষ্টকল্পনা মাত্র।</p>
+<p>দোষ নাশের জন্ত মুর্চ্চার উল্লেখ দেখা যায়। এই সমস্ত কারণ হইতে মৃত তৈলের</p>
+<p>এড়ও তৈল সম্বন্ধে কিছু উক্ত না থাকিলেও মচ্ছাবিধি যে আধুনিক ও মধ্যযুগে কোন</p>
+<p>উহার সম্বন্ধে আমদোষ নাশ ও উত্তম গন্ধ বৈছা কর্ত্তক আয়ুর্বেদে প্রক্ষিপ্ত হইয়াছে</p>
+<p>বর্ণের অন্ত মুচ্ছা পাক বুঝিতে হাইবে। আর তাহা নিঃসন্দেহ প্রমাণিত হইল।</p>
+<p>তিল তৈল সম্বন্ধ উল্লিখিত হইয়াছে, "দুৰ্গন্ধ: একণে বিচার্যা, আমাদের বর্ত্তমানে</p>
+<p>বিনিহস্তিতৈলমরণং সৌরভামারুর্বতে” বাৰহাত আয়ুৰ্ব্বেদোক্ত যুত তৈলাদি চক্ৰদত্তে</p>
+<p>অর্থাৎ মুর্চ্ছা ক্রিয়া দ্বারা তুর্গন্ধ নট হইয়া উক্ত আছে। কাজেই প্রাচীন এবং মৃচ্ছা</p>
+<p>তৈল স্থগন্ধ ও অরুণ বর্ণ হয়। বিধি আধুনিক, এমন অবস্থায় মুচ্ছা বিধির</p>
+<p>প্রথমে দেখা যাক, আমদোষটা কি। ৭ম বর্ষ, ১ম সংখ্যা] আয়ুর্বেদোক্ত দ্বত, তৈল পাকবিধি।</p>
+<p>অহভুত হয়, কিন্তু তৈল নিক্ষেপ হইলে খাছ মুত সহত্যে আমদোষ কল্পনা একটা কথাব</p>
+<p>দ্রব্যে উক্ত দোষ দাঁদায় না। তৈলে উক্ত কথা বলিয়া মনে হয়। বিশুদ্ধ গব্যযুত</p>
+<p>জলীয় ভাগের বিভ্যমানতাকেই একমাত্র জনেকে কাঁচাই গ্রম ভাতের সবে খান,</p>
+<p>আমদোষ বলিয়া ব্যাখ্যা করা যাইতে পারে: অথবা ভাল, তরকারী, মাংস, পোলাও</p>
+<p>ইহা ভিন্ন অন্ত কোনরপ দোষ তৈলে নাই। প্রভৃতিতে প্রক্ষেপ রূপে দিয়া খাইয়া থাকেন।</p>
+<p>যদি আমদোষ বলিয়া অনিষ্টকারী বা মারা- মিঠাইওয়ালাদের বহু মিঠাই ঘ্রতে পরু হয়</p>
+<p>ত্মক কোন দোষ তৈলে থাকিত তবে উক্ত এবং তাহা অতি উপাদেয় জলখাবার বলিয়া</p>
+<p>তৈলাদি খাছন্তব্যে যথেচ্ছাভাবে আবহমান সাধারণ্যে বাহুল্য রূপে ব্যবহৃত হয়। এ</p>
+<p>কাল হইতে ব্যবস্থত হইত কি ? আরও এক সুকল মৃত কিন্তু মৃচ্ছাপিত নহে। উহার</p>
+<p>কথা, পূর্ব্বেই প্রমাণিত হইয়াছে, যুচ্ছাবিধি এবস্থিধ ব্যবহারে আমদোষ প্রযুক্ত কোনরপ</p>
+<p>আধুনিক, কাজেই মুর্চ্চাবিধি প্রবন্তনের অনিষ্ট পাতের আশকা করেন কি ? পারদের</p>
+<p>পূর্ব্বে চক্রপানিদন্ত, শ্রীভাব মিশ্র,বাগভটাচার্য্য অষ্টমহাদোষ ও সপ্তক কুকাদি অথবা তায়ের</p>
+<p>প্রভৃতি যে সমস্ত ঔষধ প্রস্তুত করিতেন ভান্তি বাঙাদি দোষের ক্তায় ঘুতে কোনরপ</p>
+<p>আমদোগ প্রযুক্ত তাহাদের ঔষধ কোনরপ অনিষ্টকারী বা মারাত্মক দোষ আছে কি,</p>
+<p>অনিষ্টকারী হইত কি ? আমদোষ শব্দের যে দোষ দুর করিতে হরিদ্রা লেবুর রস,</p>
+<p>উল্লেখ করিয়া বিশুদ্ধ ঘৃত তৈলাদির দোষা- ত্রিফলা প্রভৃতির সহিত দ্বত সংস্কৃত হওয়ায় দরকার ? আম শব্দের অর্থ অপক, ঘৃত</p>
+<p>রোপ করা হইয়াছে, কিন্তু তৎপ্রযুক্ত যে কি</p>
+<p>ন্দনিষ্টপাত হইতে পারে তাহার কিছু উল্লেখ অগ্নিজালে নিক্ষেন হইলে অথবা কাথ ও</p>
+<p>নাই কেন ? স্থুল কথা মধ্যযুগে উপযুক্ত চর্চ্চা কন্ধাদির সহিত পরু হইলে মৃতের অপরুত্ব</p>
+<p>ও প্রচারের অভাবে আয়ুর্বেদ এত অল্প কোথায় যাইবে ? অগ্নিজালে মৃত নিক্ষেপ</p>
+<p>সংখ্যক চিকিৎগকের গণ্ডীর ভিতর সীমাবদ্ধ করিলে উক্ত জলীয় অংশ বাষ্পাকারে চলিয়া</p>
+<p>হইয়া পড়িয়াছিল যে তথন যে কোন বিষয় ষায় এবং তৈলের আমত্ত দূর হয়। এড়গু</p>
+<p>বিনা আপত্তিতে আয়ুর্কেদে প্রবিষ্ট করিয়া তৈল অত্যস্ত বিরেচক ও খাত্মরপে ব্যবহারের</p>
+<p>দেওয়ায় বিশেষ স্থযোগ ঘটিয়াছিল। তাই অযোগ্য বলিয়া উহা বন্ধনাদি কার্য্যে ব্যবহৃত</p>
+<p>আমার বিশ্বাস কোন পাণ্ডিত্বাভিমানী হয় না; কিছ সৰ্বপ তৈল বা তিল তৈল</p>
+<p>চিকিৎসক মধ্যযুগে বাহাতুলী লুঠিবার জন্ম রদ্ধনাদি কায্যে প্রত্যহ প্রতি গৃহে বিনা</p>
+<p>ন্থত ও তৈলে আমদোষের আরোপ করিয়। অনিষ্টপাতে ব্যবহৃত হইয়া আসিতেছে।</p>
+<p>বহু মাথ৷ ঘামাইয়৷ মুর্চ্চাবিধির স্বষ্টি করিয়া রন্ধনাদি কার্য্যে নিপুণ ব্যক্তিমাত্রেই অবগত</p>
+<p>উপকার দিয়াছেন। এই</p>
+<p>আয়র্ক্বেদকে আছেন যে কটাহে তৈল দিয়া উহা নিক্ষেন</p>
+<p>গেল আমদোষ সম্বন্ধে কথা। না হইতে যদি উহাতে বেগুণ প্রভৃতি ভাজা</p>
+<p>অতঃপর তিল তৈল মচ্ছাবিধিতে যে হয় অথবা ডাল প্রভৃতির সন্ধার দেওয়া হয়,</p>
+<p>উক্ত হইয়াছে, "মুচ্ছবিদারা হুর্গন্ধ নষ্ট হুইয়া তবে উক্ত থাছদ্রব্যে কাঁচা তৈলের গন্ধ</p>
+<p>আয়ুর্বেদ-আস্থিন। [ १য় বর্ষ, ১য় সংখ্যা</p>
+<p>উহারা ঔষধার্থ বহুলভাবে ব্যবহৃত হইতেছে। रेडल छन्नक ७ व्यक्रनवर्न रुव्र" दि महरक मर्भा-</p>
+<p>মুত ও তৈল যে জিনিযের সহিত সংস্কৃত লোচনার প্রয়োজন। তিল তৈলে কাঁচা</p>
+<p>হইবে জাহারই গুণ গ্রহণ করিবে ইহাই তিলের গন্ধ বিভয়ান। ইহা ভিন্ন এমন কোন</p>
+<p>তাহাদের খভাব। আমাদের আযুর্ব্বেলোক্ত অপ্রীতিকর বা পুতিগন্ধ ইহাতে নাই যাহাতে</p>
+<p>যুত তৈলাদির জাবের প্রতি বিশেষ ভাবে উঠার গন্ধে রোগীর বমন অরুচি অথবা</p>
+<p>লক্ষা করিলে উহাদের কাথ্যস্রব্যের এবং অন্স কোন উপদ্রব উংপাদন করিতে পারে।</p>
+<p>কন্ত দ্রব্যের উপাদান নির্ব্বাচনে এবং তাহা- অবশ্রষ্ট বর্ত্তমানে বাজ্ঞারের ঘুড় তৈলাদি নানাপ্রকার ভেজালে পরিপর্ণ কাজেই নানা-</p>
+<p>দের মাত্রা নির্দ্ধারণে বহু বিশেষত লক্ষিত হয়, প্রকার অপ্রীতিকর গন্ধধুক্ত ও ঔষধার্থ অযোগ</p>
+<p>কৰ ও কাথা দ্রব্যে উপাদান নির্ম্বাচন বিষয়ে</p>
+<p>লক্ষ্য করিলে এমন অনেক স্রব্যের ব্যবহার ন্ততরাং উহা আমাদের সমালোচনায় স্থান পায় না। যাগ হউক তৈলে কাঁচা তৈলের</p>
+<p>দেখা যায় যাহা ব্যাধি বিপরিত বলিয়া সাধা-</p>
+<p>রণের চক্ষে প্রতিভাত হয় অথবা ঐ সমস্ত গন্ধ অগ্নিজালে নিক্ষেণ হটলেই অনেকাংশে দর হয়। শান্ধোক্ত বিশেষ তৈলের কন্তদ্রবো</p>
+<p>দ্রব্য কেন দেওয়া হইল তাহা নিরুপণই করা</p>
+<p>যায় না। আমাদের আয়র্কেদোক্ত ঔষধাবলী অন্ত্রাধিক ক্রমে গন্ধস্রবোর এবং অরুণ বর্ণোৎ-</p>
+<p>আয্যঋষিদিগের যোগ দৃষ্টীপ্রস্থত। দশদিক পাদক মঞ্জিষ্ঠা, লাক্ষা, হরিদ্রা, কুস্কুম প্রভৃতির বিজমানতা ধেথা যায় উহা দ্বারাই তৈলের</p>
+<p>ঠিক রাখিয়৷ উপাদান এবং তাহাদের মাত্রা</p>
+<p>নির্দ্ধারণের ক্ষমতা একমাত্র তাহাদেরই ছিল। স্তন্দর গন্ধ ও বর্ণ সম্পাদিত হয়। (গন্ধপাক- বিধি সম্বন্ধে আলোচনায় এ বিষয়ে পরে</p>
+<p>তাহারা কোথাও এক স্রব্যের অনিষ্টকারিতা আরও স্রষ্টব্য)। স্থল কথা তামাদের আয়-</p>
+<p>অন্য স্তব্য প্রয়োগে নষ্ট করিয়া, কোথাও র্ব্বেদোক্ত তৈলাদি বিলাসের বস্তু নহে গন্ধ-</p>
+<p>প্রকৃতিসম সমন্বারা দ্বারা, আবার কোথাও বর্শের প্রতি বিশেষ ঝোক না দিয়া যাহাতে</p>
+<p>বিরুতি বিষম সমবার দ্বারা অভিষ্ট গুণ লাভ তৈলাদি শাস্ত্রোক্ত ফসপ্রদ হয় তাহারই চেষ্ট।</p>
+<p>করিতেন। এমতাবস্থায় আয়র্কেদোক্ত ঘ্নত চিকিৎসক মাত্রেরই কন্তব্য।</p>
+<p>তৈলাদির উপাদান সমূহের ও তাহাদের অতঃপর আমাদের বিচায্য. মৃচ্ছা ক্রিয়া</p>
+<p>মাত্রার পরিবর্ত্তন করা চলে না। উহাদের দ্বারা ম্বত তৈলাদির গুণহানি বা গুণ বিপর্য্যায়</p>
+<p>পরিবর্ত্তন ঘটাইলে ক্ষেত্র বিশেষে উপাদান হুইতেছে কিনা। গুণ সম্বন্ধে নিয়োক্ত সমা-</p>
+<p>বিপর্যায়ন্ধনিত দোষ এবং ক্ষেত্র বিশেষে লোচনা হইতে "মুচ্ছাক্রিয়া দ্বারা দ্বত বীধ্য-</p>
+<p>মাত্রা বিপর্য্যয়জনিত দোষ অবশ্রস্তাবী, শালী ও অর্থদায়ক হয়” এই উক্তি কতদর</p>
+<p>স্নতরাং ঔষধের গুণের পরিবর্ত্তও অপরিহার্যা। অযোঁক্তিক ও ভিত্তিহীন তাহা সহজেই প্রতি-</p>
+<p>পুর্বেই প্রমাণিত হইয়াছে, আমাদের পন্ন হইবে। দ্বত এবং তৈলের দ্রবাবিশেষের</p>
+<p>আয়ুর্বেদোক্ত মৃত, তৈলাদি প্রাচীন এবং সহিত সংস্কৃত হইয়া প্রায় সর্ববিধ ব্যাধি</p>
+<p>মুচ্ছাবিধি আধুনিক; আধুনিক মুচ্ছা যে নাশের শক্তি অর্জনের ক্ষমতা আছে বলিয়াই</p>
+<p>ঘটিভেছে না, একথা অস্বীকার করার উপায় १म नर्ष, १म मरथा। आयुत्तित्नाक घठ, ठेवन भांकविधि। নাই। অভিজ ব্যক্তিমাত্রেই অবগত আছেন,</p>
+<p>অপকারিতার অস্বীকার এবং পক্ষাস্তরে</p>
+<p>স্নেহের গুণোৎকর্ষ দেখাইতে প্রয়াসী হইতে সমান গুণ সমান গুণের বুদ্ধি করে এবং বিপরীত গুণ বিপরীত গুণের হাস করিয়া</p>
+<p>পারেন; কিন্তু সে ক্ষেত্রে মূল ঔষধের থাকে। কাজেই মুদ্দ্বা ক্রিয়ায় মুচ্চা দ্রব্য</p>
+<p>উপাদান ও যাত্রাবিপর্যয়জনিত দোষ হইতে যে গুণ স্নেহে দাঁড়ায়, সেই গুণ নেহের</p>
+<p>ঘটে। মনে করুন, কোন তৈলের কর স্রাবা কাথ ও কৰ পাকজনিত গুণের সহিত পণস্পর</p>
+<p>২ তোলা মঞ্জিষ্ঠা দেওয়ার বিধান আছে, কিন্তু উপহত হইয়া কাথ ও কৰু পাক জনিত</p>
+<p>মুচ্ছা পাকে সেই তৈল ১৬ তোলা মঞ্জিষ্ঠার গুণের বিপর্যায় ঘটাইয়া থাকে। মনে করুন</p>
+<p>সহিত পরু হইয়াছে; তবেই মোটের উপর</p>
+<p>সেই তৈল ২ তোলা মঞ্জিষ্ঠার সহিত সংস্কৃত भोश-यक्रमाधिकाद्वाक्त 'शिश्रनोधुउ" शाक</p>
+<p>হওয়ার পরিবর্ত্তে ১৮ তোলা মঞ্চিষ্ঠার সহিত করিতে হইবে। এ ক্ষেত্রে প্রথমে মুর্ছা ক্রিয়া পরিত্যাগ করিয়া ৪ সের ঘত ১ সের</p>
+<p>সংস্কৃত হওয়ায় মঞ্জিষ্ঠার আধিক্যে তৈলের পিপ্ললী ১৬ সের ছগ্নের সহিত যথা নিয়মে</p>
+<p>শান্ত্রোক্ত গুণের পরিবর্ত্তন ঘটিয়া গেল।</p>
+<p>আবার মনে করুন, কোন তৈলে মঞ্চিষ্ঠা পাক করিলে উক্ত ঘ্নতে পিপ্পনীর উষ্ণবায়ত্ব</p>
+<p>উপাদান রূপে বর্ত্তমান নাই, এক্ষেত্রে মুচ্ছা কটুরসের প্রাধান্ত এবং প্রীহা, যকৎ ক্ষয</p>
+<p>ক্রিয়াতে ১৬ তোলা মঞ্জিষার গুণ বন্তাইয়া কাস প্রভৃতি রোগ নাশের শক্তি দাঁড়াইন,</p>
+<p>তৈলের শাস্ত্রোক্তগুণের পরিবর্ত্তন ঘটাইয়া কিন্তু যদি ঐ পিপ্ললী মৃত পাক করিতে</p>
+<p>দেয়। স্থল কথা মুচ্ছাবিধি মানিয়া চলিলে পূর্বে হরিদ্রা, লেবুর রস, ত্রিফলা, মৃতা</p>
+<p>দ্বত-তৈলাদির জায়ে মুর্চ্ছা ত্রব্যাদির উল্লেখ প্রভৃতির সহিত মুচ্ছা পাক করিয়া পরে</p>
+<p>থাকিলে মাত্রা-বিপর্য্যস্ত্রনিত দোষ আর উপরোক্ত দ্বত পাক করা হয়, তবে মৃত্রা</p>
+<p>জায়ে উক্ত দ্রব্যাদির উল্লেখ না থাকিলে দ্রব্যের তিক্ত-মধুর-কষায়-অয় রসাদি গারা</p>
+<p>উপাদান-বিপর্য্যস্ত্রজনিত দোষ অপরিহার্ষ্য। ম্বতের কটু রদের প্রাধান্ত অনেকট। নষ্ট</p>
+<p>স্তরাং যদি ক্ষেত্রবিশেষে মুচ্ছিত মৃত ও হইবে, এইরপ প্রমাণ করা যাইতে পারে যে,</p>
+<p>তৈল দারা প্রস্তুত কোন কোন ঔষরের মুচ্ছাপক মৃত দারা প্রস্তুত ঔষধ ও মৃত্যা</p>
+<p>গুণোৎকর্ষও হয়, তবুও উহাকে আমরা প্রকৃত ক্রিয়া পরিত্যাগ করিয়া যে ঔষধ প্ররত</p>
+<p>শাস্ত্রোক্ত আয়ুর্ব্বেদীয় ঔষধ বলিয়া গ্রহণ হইবে, তাহা এক জিনিস নয় এবং তাহানের</p>
+<p>করিতে পারি না, কারণ উহারা ঠিক গুণও এক হইতে পারে না। ফলতঃ মুছা</p>
+<p>শাস্ত্রোক্ত ফল প্রদান করিবে কিনা সন্দেহ। ক্রিয়া দ্বারা দ্বতের রস, বীর্ষ্য, বিপাকানির</p>
+<p>অতঃপর মুর্চ্ছাপাকে এই বলিয়া আগত্তি পরিবর্ত্তনই গুন-বিপর্যযোর একমাত্র কারণ। দ্বত সম্বন্ধে যেরূপ যুক্তি প্রদর্শিত হইল, তৈল</p>
+<p>চলিতে পারে যে, মুচ্ছা ক্রিয়াতে স্নেহের</p>
+<p>চতুগুঁণ জল দিয়া পাক করিতে হয়, কাঞ্চেই সম্বন্ধেও সেই কথা। অনেকে হয় তো কোন কোন মৃত বা তৈলের মৃলোক জায়ে মৃত্য</p>
+<p>মোটের উপর প্রত্যেক মৃত ও তৈলেই</p>
+<p>একটা কল্প পাকের তুল্য অগ্নিজাল বেশী জব্যাদির বিভমানতা দেখাইয়া মৃচ্ছা পাকের</p>
+<p>व्याचिन-8</p>
+<p>আয়ুর্কেদ – আশ্বিন।</p>
+<p>৭ম বর্ষ, ১ম সংখ্যা</p>
+<p>দৃষ্ট হয়। আর যাঁহারা তৈলকে অরুণবর্ণ পড়ে, স্থতরাং উহাতেও গুণের কিছু পরিবর্ত্তন</p>
+<p>করিতে ব্যগ্র, তাঁহারাও দেখিবেন যে, আশঙ্কা করা যায়।</p>
+<p>মঞ্জিষ্ঠা, হরিদ্রা, লাক্ষা, কুক্সম প্রভৃতি অকণ- মুচ্ছাবিধি সম্বন্ধে এই পৰ্য্যন্ত আপুতির</p>
+<p>বর্ণোৎপাদক উপাদানও অল্লাধিক ক্রমে প্রায় উল্লেখ করিয়া প্রফোজন বোধে তৈলের</p>
+<p>অধিকাংশ তৈলেই বিগ্রমান। ইহা হইতে গন্ধপাক সহন্ধে কিঞ্চিৎ বক্তব্য। মৃচ্ছা বিধির</p>
+<p>নি:সন্দেহ রূপে প্রতিপন্ন হইতেছে যে, আমা- ন্তায় গদ্ধপাক বিধিও আধুনিক ও প্রক্ষিপ্ত,</p>
+<p>দের আয়াঝ্রযিগণ তৈলাদিতে গন্ধবর্ণ উৎপাদন কারণ উহাও কোন মূল প্রাচীন গ্রন্থে অথবা</p>
+<p>বিষয়েও উদাসীন ছিলেন না। দশদিক দায়িত্ব পূর্ণ প্রামাণ্য আধুনিক সংগ্রহ গ্রন্থে</p>
+<p>বিচার করিয়া, তৈলের প্রকৃত গুণ যোল উল্লিখিত হয় নাই। চক্রদত্তে মহারাজ প্রস্বারণী, মহাস্থগন্ধি লক্ষীবিলাস প্রভৃতি</p>
+<p>আনা বজায় রাখিয়া যে যে তৈলে গদ্ধবর্ণ তৈলে যে গন্ধপাক বিধি দৃষ্ট হয়, তাহা</p>
+<p>উৎপাদনের প্রয়োজন বোধ করিয়াছেন, সেই কেবল তত্তৎ তৈল সম্বন্ধেই বুঝিতে হইবে।</p>
+<p>সেই তৈলেই তাহার স্থবন্দোবস্ত করিতে সমস্ত তৈলের জন্য সাধারণ গন্ধপাক বিধির</p>
+<p>ক্রটী করেন নাই ! এমতাবস্থায় পরিভাষা কুত্রাপি উল্লেখ নাই। পূর্ব্বেই বলিয়াছি আমাদের আয়ুর্ব্বে-</p>
+<p>প্রদীপোক্ত প্রক্ষিপ্ত গন্ধপাক বিধির অন্থসরণ দোক তৈল সমূহ বিলাদের সামগ্রী নহে,</p>
+<p>করিয়া পুনরায় গন্ধপাক দারা মাত্রা বিপর্য্যয় কাজেই উহার গন্ধবর্ণ উৎপাদনের জন্ম ব্যগ্র</p>
+<p>জনিত অথবা উপাদানবিপৰ্য্যয় জনিত হওয়ার কোনই প্রয়োজন নাই। * বর্ণ সম্বন্ধে</p>
+<p>দোষ ঘটাইয়া তৈলের শাস্ত্রোক্ত গুণের হানি কোন প্রশ্নই হইতে পারে না। প্রকৃত শাস্ত্রোক্ত তৈল প্রস্তুত করিতে যাইয়া</p>
+<p>করা অথবা গুণের পরিবর্ত্তন ঘটান যুক্তি যে বৰ্ণ হউক না কেন, তাহাতে কোন ক্ষতি</p>
+<p>সঙ্গত কি ? বুদ্ধি নাই। তবে গন্ধ সম্বন্ধে কেহ কেহ</p>
+<p>ঘুত ও তৈল পশ্চিম দেশে কিরপে পাক বলিতে পারেন যে, অপ্রীতিকর গন্ধ হইলে</p>
+<p>করা হয়, সে দেশেও মুচ্ছা ও গন্ধপাক বিধি রোগীর বমন, অরুচি অথবা অন্থ কোনরুপ উদ্বেগ জন্মাইতে পারে। যাঁহারা এরপ</p>
+<p>প্রচলিত আছে কিনা, গোবিন্দ সেনের জ্ঞাপত্তি উত্থাপন করেন, তাঁহাদিগকে আমি</p>
+<p>পরিভাষা প্রদীপের মত কোন পরিভাষা চক্রদত্তোক্ত তৈল সমূহের কম্ব দ্রব্যের প্রতি</p>
+<p>গ্রন্থ বাগালার বাহিরে আছে কিনা-সে দৃষ্টিপাত করিতে অন্থরোধ করি। তাহাতে</p>
+<p>বিষয়ে অভিজ্ঞতা লাভের কোনই স্থযোগ দেখিতে পাইবেন যে প্রত্যেক অধিকারোক্ত প্রায় প্রত্যেক তৈলেই কন্ধ দ্রব্যে অল্লাধিক</p>
+<p>অদৃষ্টে ঘটে নাই। ক্ৰমে গন্ধ দ্ৰব্য বিভয়ান। বাতব্যাধি অধি-</p>
+<p>অতঃপর ঘত ও তৈল পাকের পার কারোক্ত তৈল গুলিতে গদ্ধদ্রব্য বাহুল্য রূপে</p>
+<p>সম্বন্ধেও কিঞ্চিৎ সমালোচনার প্রয়োজন।<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">2</a></sup> ৭ম বর্ষ, ১ম সংখ্যা] আয়র্কেনোক্ত য়ত, তৈল পাকবিধি।</p>
+<p>অন্নরস তত্তই শক্তিশালী হইবে, কাজেই উল্লেখ না থাকিবে --সেখানে মৃৎপাত্র বুঝিতে</p>
+<p>তখন উহা যথাশক্তি লোহ পাত্রের স্লাবণ হইবে। কিন্তু অন্থসন্ধান করিলে দেখা যায় যে, প্রায় যোল আনা কবিরাজই বর্ত্তমান</p>
+<p>করিবে।</p>
+<p>লোহ পাত্র সম্বন্ধে যেরপ আপত্তি সময়ে লোহ-কটাহ অথবা রাজ দ্বারা কলাই</p>
+<p>প্রদর্শিত হইল—তাহ পাত্র সম্বন্ধে সে আপত্তি করা ভাষ্র পাত্র তৈল-ঘুতাদির পাকে ন্যবহার</p>
+<p>তো আছেই, ইহা ভিন্ন আরও গুরুতর আপন্তি করিয়া থাকেন, অথচ শাস্ত্রবিধি মানিলে কতিপয় উল্লিখিত স্থান ব্যতীত সমূদয় স্থত</p>
+<p>প্রদর্শন করা যাইতে পারে। “ন বিষং ও তৈলই মুৎপাত্তে পাক করা উচিত।</p>
+<p>বিষমিত্যাত স্তামঞ্চ বিষমচ্যতে" ৷ বিষকেই প্রথমে লৌহ পাত্র সম্বন্ধে বিচার করা</p>
+<p>কেবল বিষ বলে না, তামও একটা ভয়ম্বর দরকার। বর্ত্তমান পাশ্চাত্য রসায়ন শাস্তে</p>
+<p>বিষ। অশুদ্ধ তাত্রে ভ্রম, মুচ্ছা, বিদাহ, অভিজ্ঞ কবিরাজমাত্রেই অবগত আছেন যে.</p>
+<p>বমনবেগ, শোষ, বমন, অরুচি ও চিত্তসস্থাপ</p>
+<p>এই আটটা বিযোপম লোষ দৃষ্ট হয়। পাশ্চান্ত্য রসায়নে যাহাকে এসিড ( Acid ) বলে, তাহা আমাদের আযুর্ব্বেদোক্ত অন্নরস।</p>
+<p>এমতাবস্থায় কেবল রাং ছারা কলাই করা প্রায় সমন্ত ধাতৃই অমরস ( Acid ) সংযোগে</p>
+<p>তাম পাত্রে ঘত তৈলাদি পাক করা কতদর স্ত্ৰবন্ধ প্ৰাপ্ত হয়, এমতাবস্থায় যে তৈল বা</p>
+<p>নিরাপদ-অভিজ্ঞ ব্যক্তি মাত্রেরই তাহা দ্বত আমরা লৌহ পাত্রে পাক করিতে</p>
+<p>বিবেচ্য। তাম - আয়ুর্কেদে অম্ন-মধুব-কথায়- যাইতেছি, তাহাতে ত্রিফলা, কাঞ্চি, দধি,</p>
+<p>তিক্ত রস বলিয়া উক্ত আছে। কাজেই লেবর রস অথবা অন্ত কোন অন্নরসান্বিত</p>
+<p>অন্নরস – স্নেহ পাকের তামপাত্রেই বিভয়ান ন্দ্রব্য উপাদান রূপে আছে কিনা-তাহা</p>
+<p>রহিয়াছে। তাম পাত্রে পরু অন আহার বিচার্ষ্য। ষদি না থাকে, তবে লৌহ পাত্রে</p>
+<p>করিলে বমন উপস্থিত হয়। ইহা দ্বারাই উক্ত স্নেহ পাকে বিশেষ ক্ষতি নাই, কিন্তু যদি</p>
+<p>অক্ষমান করা যাইতে পারে যে, তাম পাত্রে অমরস বিশ্বমান থাকে, তবে উহা লোহ-</p>
+<p>ঔষধাদি পরু হইলে কতদুর অনিষ্টকারী কটাহের সহিত রাসায়নিক ক্রিয়া দ্বারা লোহের</p>
+<p>হইতে পারে। রাং দ্বারা কলাই করা তাম দ্রাবণ করিয়া ঔষধের গুণহানি করিবে।</p>
+<p>পাত্রে পরু স্নেহে যে কোন রূপ দোষ দাঁড়ায় যদি কেহ বলেন যে, এত জিনিসের ভিতর</p>
+<p>না-একথা দৃঢতার সহিত বলা যায় না;</p>
+<p>কারণ অমরস রাঙ্গেরও দ্রাবক। কলাই ২া১ তোলা ত্রিফলার অস্তরসে ঔষধের কি হানি করিতে পারে ? কিন্ধ অভিজ ব্যক্তি</p>
+<p>ষতদিন পৰ্য্যস্ত ঠিক থাকে, ততদিন তাম মাত্রেই জানেন যে, জল মিপ্রিত এসিড</p>
+<p>পাত্রে পাকজনিত দোষ স্নেহে সাধারণ ভাবে</p>
+<p>উপলন্ধি হয় না, কিন্তু কলাই কতক উঠিয়া ( diluted acid ) হীনশক্তি হইলেও উত্তপ্ত করিলে উহার শক্তি বাড়ে এবং তখন ধাতু</p>
+<p>গেলে সে পাত্রে পরু স্নেহ বহুবিধ অনিষ্টকারী সমূহের জাবণ করিতে পারে; জার স্নেহ</p>
+<p>হইতে পারে। পাকে কাথ বা জল যন্তই কমিতে থাকিবে,</p>
+<p>অনেকে মুৎপাত্র তাঙ্গিয়া গেলে ক্ষৃতিপ্রস্থ</p>
+<p>্ পম বর্ষ, ১ম সংখ্যা</p>
+<p>আয়ুর্কেন-আন্মিন।</p>
+<p>তইবে -তদ্বিষয়ে বিশেষ সন্দেহ এবং বহু- হইতে হইবে এই ভয়েও মুৎপাত্র ব্যবহার</p>
+<p>প্রয়োগ দ্বারা তাহা নির্ণেয়। তত্ত্তরে আমার করেন না, কিন্ধ সাবধানতার সহিত কার্য্য</p>
+<p>বক্তবা, মচ্চা ও গন্ধপাক বিধি পরিত্যাগ করিলে ভয়ের কি কারণ থাকিতে পারে ?</p>
+<p>করিতে যাইয়া আগরা আযুর্কেদে একটা নৃতন আর ভয় কোন কাজেই বা না আছে ? সকল</p>
+<p>কিছ গরিতে যাইতেছি বলিয়ামনে করা অম। কাজেই অক্তকাৰ্য্যতার ভয় থাকিবেই ; তাই</p>
+<p>যাহা বাগভটাচাৰ্য্য, শ্ৰীমিশ্রভাব এবং চক্র- বলিয় কার্য্যে পরাত্মখ হইলে চলে না।</p>
+<p>পানি দত্ত প্রভতি ঋষিকর চিকিৎসকগণের আমাদের দেশে মাটির হাঁড়িতেই প্রায়</p>
+<p>সময় প্রচলিত ছিল না, মধ্যযুগে প্রক্ষিপ্ত প্রত্যেক পরিবার ভাত পাক করেন এবং এই</p>
+<p>হইয়া প্রচলিত হইয়া গিয়াভিল, সে বিধি সকল হাঁড়ির এক একটিতে একমাস, তুইমাস</p>
+<p>উঠাইবা দিতে ঘত তৈলাদির গুণ সম্বন্ধে অথব: ততোধিক কাল পৰ্য্যন্ত রন্ধনাদি কাৰ্য্য</p>
+<p>কোন প্রশ্নই উঠিতে পারে না। উক্ত বিধিদ্বয় চলে। যাহা হউক সকল কাজেই সাহসের</p>
+<p>পরিতাগ করিয়া বাগভটাচার্য্য,মিশ্রভাব, চক্র- উপর নির্ভর না করিলে স্থসিদ্ধ হয় না,</p>
+<p>পাণি দত্ত প্রভৃতি প্রসিদ্ধ চিকিৎসকগণ ঘুত ইংরা জীতে প্রবাদ আছে "cowards die</p>
+<p>তৈলা দতে স্বফল লাভ করিলে আমরা কেন many times before their death !" উপসংহারে বক্তবা, এই বর্ত্তমান সময়ে</p>
+<p>তাহাতে ৰঞ্চিত হইব ? ঘুত-তৈলাদির</p>
+<p>গুণ সম্বন্ধে শান্তে যেরপ উক্তি দেখা যায়. আয়ুকেনীয় চিকিৎসকগণ রোগ শান্তির জন্ত</p>
+<p>মুচ্ছা বিধির অন্থসরণ করিয়া ঐ দ্বত তৈলাদি। বিশেষ আগ্রহের সহিত মুখ্যভাবে খ্রত</p>
+<p>পাক করিয়া প্রযোগে তদন্ত্যায়া ফল লাভ তৈলাদির প্রায়ই ব্যবস্থা দেন না, মৃত ও</p>
+<p>অধিকাংশ' কবিরাজের অদৃষ্টেই ঘটিয়া উঠি- তৈলাদি প্রয়োগের চিকিৎসা যেন ক্রমেই</p>
+<p>তেছে না কেন ? অনেক ক্ষেত্রে দেখিয়াছ, উঠিয়া যাইতে বসিয়াছে। আমার মনে</p>
+<p>রোগী বহুকাল ম্বত-তৈলাদি ব্যবহারেও হয়, তাহার একমাত্র কারণ ঘৃত, তৈলাদির</p>
+<p>আশাহুযায়ী বিশেষ কোন ফল লাভ না ব্যবস্থা করিয়া বর্ত্তমান সময়ে সর্বত্ত আশারু-</p>
+<p>করায় চিকিৎসককে জিজ্ঞাসা করিলে, কবি রপ আত স্থফল লাভ হয় না। পূর্ব্বোক্ত</p>
+<p>রাজ মহাশয় মাথা চুলকাইতে চুলকাইতে কারণাদি হইতে আমার দৃঢ় বিশ্বাস যে,</p>
+<p>বলেন, ‘‘হাঁ, কবিরাজী ঘুত-তৈলাদিতে মৃত-তৈলাদি শাস্ত্রোক্ত ফলপ্রদ না</p>
+<p>একট বিলম্বেই ফল লাভ হয় ।’’ কি লজ্জার হওয়ার প্রধান কারণ মুর্চ্ছাপাক এবং ( তিল</p>
+<p>কথা! কি পরিতাপের বিষয় ! আয়র্কোলোজ্ঞ তৈলে) গন্ধপাক বিধির অন্তসরণ এবং মৃৎ-</p>
+<p>মৃত-তৈলাদির গুণশ্রুতি কি মিথ্যা ও পাৰের পরিবর্ত্তে লোহ কটাহ বা তাম্র পাত্রে</p>
+<p>অসার না আমরা নানারপ অনাচারে উক্ত উহাদের পাক সমাধান। উপরোক্ত সমা- লোচনা দৃষ্টে আমার কোন বন্ধু বলিয়াছেন</p>
+<p>ফল লাভে বঞ্চিত ? যে; মুর্চ্ছা ও গন্ধপাক বিধি পরিত্যাগ করিয়া</p>
+<p>৬ ৩. পর আয়র্ব্বেদজ্ঞ কৃতবিদ্য কবিরাজ ধ্বষ প্রস্তুত করিলে ঔষধে কতদুর ফল লাভ</p>
+<p>মণ্ডনার নিকট জিজাস্থা, মৃত ও তৈল সম্বন্ধে</p>
+<p>বনোষধি ৭ম বর্ষ, ১ম সংখ্যা]</p>
+<p>গন্ধপাক বিধি আয়ুর্ব্বেদীয় চিকিৎসা শাস্ত সমালোচনার অবতারণা করিয়া আমি যে</p>
+<p>হইতে অপসারিত করিয়া দ্বত-তৈলাদিকে অভিমত ব্যক্ত করিলাম তাহা যুক্তিযুক্ত ও</p>
+<p>মেম্ব মুক্ত স্থ্যাবৎ প্রতিভাত করিবার কি গ্রহণ যোগ্য কি না এবং এমন কোন প্রবল</p>
+<p>ব্যবস্থা করা যাইতে পারে—তাহা যেন সত্বর যুক্তি বিভমান আছে কিনা--যদ্বারা মুচ্ছা</p>
+<p>নির্দ্ধারণ করেন। সর্ববেশেষে আয়ুর্ব্বেদ- ও গন্ধপাক বিধি সমর্পণ করা যাইতে পারে। বর্ত্তমান সখয়ে বঙ্গদেশই আয়ুর্ব্বেদ চচ্চা</p>
+<p>হিতৈষী ব্যক্তি মাত্রেরই নিকট আমার ও প্রচার সম্বন্ধে ভারতের শ্রেষ্ঠতম স্থান</p>
+<p>সান্থনয় নিবেদন.-- তাঁহারা যদি এ বিষয়ে অধিকার করিয়াছে বলিয়া আমার সান্থনয়</p>
+<p>কন্তব্যাকর্ত্তব্য নিরূপণ জন্ম বন্ধীয় রুতবিষ্ঠ নিবেদন এই, তাঁহারা যদি স্বীয় স্বাধীন</p>
+<p>কবিরাজ মণ্ডলীর সহিত এক সভা আহ্বান</p>
+<p>করিয়া সভার সিদ্ধান্ত পত্র দেশময় প্রচার চিন্তা দ্বারা নিরপেক্ষ ভাবে বিচার করিয়া আমার মতের পক্ষপাতী হন,তবে আয়ুর্বেদের</p>
+<p>করিয়া দেন, তবে আয়ুর্ব্বেদের এবং তৎসক্ষে ভবিষ্যত উন্নতির জন্ম উক্ত প্রক্ষিপ্ত মৃচ্ছা ও</p>
+<p>দেশের একটা মহানু কল্যাণ সাধিত হয়। 的复数的 医肉 正常的 化合物</p>
+<p><em>Scan pages 25–33 of the <a href="https://www.indianculture.gov.in/rare-books/title=আয়ুর্ব্বেদ:_আর্য_চিকিৎসা_বিজ্ঞান_ও_স্বাস্থ্যরক্.../nid=2653586">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>লুপ্ত গ্রন্থ হইতে সংগৃহীত হইয়া পূর্ব্বোলিখিত "চক্রদত্ত" নামে এক উপাদেয় সংগ্রহ গ্রন্থ</p>
+<p>mp. 3917&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>একখা ঠিক কি? বৰ্ণ গন্ধ ও ব্লোৎপান্ত বে</p>
+<p>পরিভাষায় উক্ত আছে, “পাত্রেংহুক্তেতু স্নেহপাক সিদ্ধির প্রধান লক্ষণ। স্নেহপাক ঠিক হই-</p>
+<p>মুরুয়ম্"-অর্থাৎ যেখানে পাত্র বিশেষের রাছে কিনা ছানিে হইলে গছ ও বর্ণের প্রতিও লক্ষ্য রাখিতে কইবে। যথ।-- ৰ, দা ফেমোলাম জৈলে ফেনশান্তিশ্চ সপিথি।</p>
+<p>- এ' প্রবন্ধের প্রতিবাদ বা ইহার সমর্থন প্রতক वर्गमकतद्गार लेखिः (क्षरः मित्का छत्वर उमा ।" खार मर धवक महित बायवा मांगत धकाने कतिव। सार मः&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. হিন্দু স্বাস্থ্য নীতি">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. হিন্দু স্বাস্থ্য নীতি
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. বনোষধি">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. বনোষধি
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

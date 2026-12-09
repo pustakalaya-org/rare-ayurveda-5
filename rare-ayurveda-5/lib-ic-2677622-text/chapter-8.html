@@ -1,0 +1,789 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2677622-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. কলের - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. কলের
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভিষক- দর্পণ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভিষক্-দর্পণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+দ্বাবিৎশ খণ্ড ভিষকৃ-দর্পণের স্থচীপত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. কতিপয় রোগীর বিবরণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. বেরি বেরি বা এপিডেমিক্ ড্প্সি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. প্রসবের পূর্ব্বে রক্তন্সাব ও চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. বিবিধ তত্ত্ব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. কেবল মাত্র আইওডিন দ্রব দ্বারা সদ্য ক্ষত চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. কলের
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. কলের
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 কলের
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সংক্ৰাৰক শোষ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ক্যান্বেল হস্পিটালের ব্যবস্থাপত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. মংক্ৰামক শোধ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. কুনুকুন্সীয় টিউবারকুলোসিন্ / প্রারন্তাবস্থায় নির্ণয়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ফুস্ফুসীয় টিউবারকুলোসিস্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. স্থাল্ভারশন্–-উপদংশ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ভেক্সিন চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. মনোবিজ্ঞান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. প্রদব কার্য্যে ধারীর সতর্কতা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. আয়ুর্বেদে ম্যালেরিয়া প্রবন্ধের সমালোচনা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. শিশুর দৌকালীন বিষম জ্বর
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ক্যান্দ্রেল হস্পিটালের ব্যবস্থাপত্র
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 কলের
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: কলের<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 কলের<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>কেব্রুয়ারী, ১৯১২ ী</p>
+<p>কলের।</p>
+<p>কোন নুতন চিকিৎয়া প্রণালী প্রচলিত না। তৰে যে ছানের ছকু অভ্যস্তরে অধিক আইওলিন প্রবেশ করে, বিশেষ প্রকৃতিবিশিষ্ট</p>
+<p>হইলে প্রথমে তাহার যে সমস্ত লোৰ থাকে হয়. তাহা হইদ্রেই উদ্বেজনা উপস্থিত হয়।</p>
+<p>তাহা প্রকালিত হয় না বা জানিতে পারা যায় ছব্ৰের ৰৰ প্রাটল ৰৰ হয় সভ্য কিন্তু অৱ</p>
+<p>না। ক্রমে ক্রমে যত প্রচারিত হয় দোশসমূহ रात्रे बाग्न भागव धरे वर्ग विनुश हा।</p>
+<p>প্রকাশিত হইতে থাকে। - কিন্তু গুণসমূহ পেটল, রেক্টিফাই লিশ্রিট ও মিথিলিটেড</p>
+<p>অতিরঞ্জিত ভাবে প্রথমেই প্রকাশিত হয়। ম্পিরিট অপেক্ষা অত্যস্ত স্থলাজ্য অত্যক্স সময়</p>
+<p>‘‘কেবল মাত্র আইওডিন প্রয়োগ করিয়া সন্থা মধ্যে উড়িয়া যায় এবং এতস্থারা উত্তেইনাও</p>
+<p>ক্ষতেৰ সেলাইয়ের স্থান উন্মুক্ত ৰায়ুতে রাশা" অপেক্ষাক্বত অক্ষ্টাণুন্থিন্দু হয়। তৰে ইহা সহভে</p>
+<p>প্রণালী সম্বন্ধেও কি কি দোষ আছে, তাহা জলিয়া উঠে। এবং ভালরপে আবদ্ধ কবিয়া</p>
+<p>ক্ৰমে ক্ৰমে প্ৰকাশিত হইবে। ইহাই সম্ভৰ । না রাখিলে অত্যর্সময় মধ্যে সমক্ষ, উড়িয়া</p>
+<p>এ কথা যেন পাঠক মহাশর বিশ্বত না যার। এইজন্য সাৰ্ধানভাবে রক্ষা করিতে হয়। হন।</p>
+<p>কলের)।</p>
+<p>CHOLERA.</p>
+<p>লেখক শ্রীযুক্ত ডাক্তাঁর হরিনাথ ছোষ, এম, ডি ।</p>
+<p>সংখ্যায় বাহির হইয়া আইদে। প্রধানত: ইহা এক প্রকার জীবাণুবিশেষের * ক্রিয়া।</p>
+<p>গ্রীষ্মকালেই এতদ্দেশে কলেরা হইয়া থাকে। ইহারা সাধারণতঃ মন্নুযোর মলদুষিত মৃত্তিকায়</p>
+<p>অভাগ্য ঋতুতেও ইহা কখনও কখনও দেখিতে ৰাস করে এবং ঘটনা হুত্রে পানীয় জল বা</p>
+<p>পাওয়া যার। অধিকন্ত মেলা বা তীর্থন্থানের ধান্যের সহিত উদরশ্ব হইয়া ব্যাধি উৎপাদন</p>
+<p>যোগ সময়ে বখন একতা ৰছ জেকের সমাগম করিয়া থাকে। ব্যাধিগ্রন্থ ব্যক্তির মল ও</p>
+<p>হয়, তথন সাধারণতঃ ইহার প্রাত্তর্ভাব হইরা ৰমিত পদাৰ্থে ঐ জীমাণু জোজী বোটা</p>
+<p>থাকে। বায়ু, জল এবং খান্য প্রভৃতি 'ইবীনাকালে অনেক</p>
+<p>জানিয়া রাশ।</p>
+<p>স কলের</p>
+<p>ৰস্তব্য বে. প্ৰকান ব্যাধিন বীজ---এক এক প্ৰকান জীগাণু আছে</p>
+<p>সংক্ষেপতঃ তিনটা দোষ এক সলে বর্ত্তমান ৰলিয়া উল্লেখ করা হইয়াছে। উহারা অনেকে এত ক্ষুদ্র বে, হুই মশ সহত্ৰ এৰুত্ৰ স্থাপিত হইলেও একটা অতি</p>
+<p>থাকিলে তথায় কলেরার প্রান্ধর্ভাব হইতে ক্ষুত্র বালুকাকণার সমান হয় না। প্রতয়াং অণুবীক্ষণবন্ত্র</p>
+<p>পারে। সে তিনটা দোষ এই :-- "মলদ্বৰিত ৰ্যতীত উহাদের দেখিতে পাওয়া যায় না। এই জীবাণুর</p>
+<p>খাদ্য", "মলদু যিত পানীয়" এবং "মলদু যিত ৰতৰণ্ঠলি প্ৰাণিস্বাতীয়, আৰু ৰতৰণ্ঠলি উদ্ভিদ্পাতীয় এবং আত বতৰঙলি মীবিত পদাৰ্থ বটে, কিন্তু তাহাৱা</p>
+<p>ৰায়ু” 🕴 প্ৰথমোক্ত</p>
+<p>ছইটীর সহিত প্রাণিকাডীয় কি উত্তিদ্বাতীয়, ভাহা আজিও ট্লিক হয় নাই। খাহাহউক এই সমন্তেরই জীবনী শক্তি বর্ত্তমান</p>
+<p>ৰাহাবিজ্ঞান মতে শহীয় হইতে পুরিত্যক্ত আছে ; এমস্ত উহায়িগদে এক কথায় “জীবাণু” বলিয়া</p>
+<p>পথাৰ্থনাত্ৰই মত বতিয়া পরিপণিত হয়। এছলে বিষ্ঠা সংক্রা বেওরা সেব ।</p>
+<p>এবং ৰমিত পদাৰ্ৰ ছইটাই বিশেষত: বুৰিতে হইবে।</p>
+<p>ভিষক-দর্পণ।</p>
+<p>াঁ কেব্রুয়ারী, ১৯১২</p>
+<p>একণে পানীয় অলু কিরপে সময়ুবিত ৰ্যাধির বীজ উদরন্থ হটতে পাবে---স্তরাং</p>
+<p>হর, বলা বাইতেছে—ইহার উত্তর, পূর্বে অলের ৰ্যাধি উৎপন্ন হওয়ার সন্ধাৰনা ৰেশ বুৰা ৰাইভেছে। তৃতীয়টা মাছির স্ষ্টিকারক,</p>
+<p>মলিনৰ অৰ্থনাকালে দেওৱা</p>
+<p>হইয়াছে ।</p>
+<p>সংক্ষেণত: বলিতে লোলে, রোমীর মলত্বিত এবং আছিগুলি একৰার মলে আবার ধাদ্যে</p>
+<p>কাপড বিছানা বা পাত্রাছি যারা বা রোগীয় কিরুপ চুটাচুটী করিরা থাকে--ইহা সকলেরই</p>
+<p>অথবা শুশ্ৰুবাৰান্নীয় হস্তপদানি অসপ্ৰতাস জানা আছে, এবং প্রত্যেক মাছি কি পরি-</p>
+<p>ধারা জল দুবিত হয়। পুরুর, পাতকুরা, মাণে জীৰাণু বহন করিতে পারে তাহাড</p>
+<p>নদী প্ৰভৃতি বৃহৎ জনাশয়ের জন বা বাটীতে ৰলা হইয়াছে। লেখকের জানা আছে,</p>
+<p>জালা, কলসী, ষ্টা, গ্লায় জাভুতি কুত্ৰ কুত্ৰ কোনও আমের একটা বাজারে খব কলেরা</p>
+<p>জলগাত্রের ভলও অর্বিন্তর ঐ এক্ট কারণে হইডেছিল, তথন গ্রীয়হাল; একরন স্বন্থ ৰাক্তি কাৰ্য্যস্তৰে তথার গিরাছিলেন। ফিরি-</p>
+<p>ষুষিত হইয়া থাকে। বে সমস্ত প্রামে পানীয</p>
+<p>লগের জন্ত রক্ষিত পুছারিণী বা রক্ষিত্র স্থূর্ণ ৰার সময় এক পরসার চিনি খরিদ করিয়া</p>
+<p>নাই, তথায় এক হানে কলেয়া হইলে সমন্ত ৰাটীতে আনিয়া চিনিয় সমৰৎ প্ৰস্তুত কৰিয়া</p>
+<p>বাটী বা সমস্ত গ্রাম আক্রান্ত হওরা কিছ পান করেন। ইচার চর সাত মন্টা পরেট তাঁহাকে কলেরার ধরিল। অভি কর্ষ্টে</p>
+<p>আশ্চর্য্যে বিষয় নহে। অর সংখ্যকমাত্র</p>
+<p>কলেরার জীবাণু পানীয় হলে অধিগত হইলে তাঁহার জীৰনরক্ষা হইয়াছিল *। বাজারে</p>
+<p>অঁল সময়ের মধ্যেই উহা সংখ্যার বছল পরি- চিনির পাত্রে বা ময়রার দোকানের মিষ্টান্তে মৌচাকে মৌমাছির স্তার সময়ে সময়ে কিরপ</p>
+<p>মাণে হইয়া দাঁড়ায়; স্থতরাং পুষ্করিণীর এক</p>
+<p>অব্যৰহাৰ্য্য পাৰ্শ্বে দিকে যদি রোগীর মণ- মাছি ৰগিয়া থাকে-সকলেই দেখিয়াছেন।</p>
+<p>দূষিত বন্ধ ৰা গুল্লাবাকারীর হন্ত পদাদি ধৌত কেৰল মাছি কেন, ঐ জাতীয় নানায়কম পতক্ষের এবং পিপীলিকারও এইরূপ দ্বিষ</p>
+<p>করা হয়, বা গোগী স্বয়ং শৌচক্রিয়াদি করে,</p>
+<p>তৰে সমন্ত পুৰুৱিলী, অৰিলম্বে যে বিযাক্ত ’ৰহন করা অকার্য্য। যাহাহউক, মলদুবিত</p>
+<p>হইয়া বান্ধ ইহাঁ স্পষ্টই বুন্ধা বাইতেছে। ৰাষুর কার্য্যতঃ অর্থ যে প্রকারাস্তরে মলগুমিত ধাদ্য লাড়াইডেছে--ইহা আমরা বুঝিতে</p>
+<p>দুষিত ৰাগন অথবা মলদুষিত মুৎপাতাৰি পারিলাম। রোগী নিজে বা ভাহাকে যিনি</p>
+<p>পুৰুৱিশীতে ৰা তাহার অতি সন্নিহিত হাৰে গুলাৰা করিডেছেন, তিনিও বাটীর সাধারণের</p>
+<p>ধুইলেও চোয়ানি জলে গিয়া, জল দুবিত</p>
+<p>হইতে পারে। গ্রীম্মকালে বঙ্গদেশের অধি- আহাৰ্যা বা পানীয় বস্তুতে বা বাসনালিতে হাত দিলে খাদ্য বা পানীর দুষিত হইতে</p>
+<p>কাংশ পদীগ্রামে প্রায় জন্নবিস্তর জলের একট</p>
+<p>হুইরা থাকে। সেরপ অবস্থায় ঘটনাক্রমে গাঁৱে ৷</p>
+<p>যদি কলেরার উদ্ভব হয়, তবে অবিলয়ে<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">1</a></sup> ষেব্রুরারী, ১৯১২ টি</p>
+<p>কলেরা।</p>
+<p>ৰিষ কৰ্তৃক পানীয় জন ভূষিত হইয়াই কিছুমাত্র হর্মোধ্য বিষয় নহে। কুপের পক্ষে প্রায় ঐ একই কথা। দুখিত ঘটা</p>
+<p>প্রধানত: উহার প্রসার হুদ্ধি হইরা থাকে। বা লোটা তাঁহার ভিতর ডুবাইলে, বা কুণ</p>
+<p>একটী প্রশ্নের উত্তর এম্বলে অগতীয় শ্রেণীয় হটলে, তাহাও অধিনৰে</p>
+<p>দেওয়া প্রয়োজন :--কলেরার জীৰাপু ৰিষজাগুৰৎ দূষিত হইবা পড়ে।</p>
+<p>রপী বিষ পানীয় জলে মিদ্রিত চইয়া তথায়</p>
+<p>অগণন সংখ্যার বুদ্ধি পার এবং চতুর্দ্ধিকে ইংলভের রাজ্যানী লগুন নগরের ব্রভন্নীট</p>
+<p>কলেরা-স্ট্রি কারণ হয়, ইহা কথিত হইল-- (Broad St.)-নামক রাস্তার ধারে একটা পানীর জলের কৃণ ছিল। উহা অগভীর</p>
+<p>স্নতরাং প্রশ্ন হইতে পারে যে, তাহা হইলে মোণীর ছিল এবং উহার জন স্থপের বলিয়া</p>
+<p>কি উহারা সেই বলেই মাছের স্তাম চিরকাল</p>
+<p>করিত। কোনগু</p>
+<p>বাস করিতে থাকে গ না, তাহা করে না। ন্দলক লোকৈ পান</p>
+<p>জলের সম্বন্ধে তাহার মলিনম্ব বর্ণনাকালে সময়ে এক ব্যক্তির কলেরা হয়। তাহার মৰ্গ ঐ কুণ হইতে ছই হস্ত মাত্ৰ দুরে একটা</p>
+<p>উক্ত হইশ্বাছে যে, উহাতে নানারপ জীবাণু গর্তের মধ্যে ফেলিয়া দেওয়া হয়। সেই</p>
+<p>বাস করে। মান্দুযোর মধ্যে যেমন মিত্রতা গর্ভের চোঁয়ানি ভূগর্ড দিয়া ঐ</p>
+<p>শক্রতা দেখিতে পাওয়া যায়—লীবাণুগণের</p>
+<p>কপে</p>
+<p>ফলত: তৎকালে</p>
+<p>মধ্যেও তাহা বিদ্যামান আছে। কলেরার যাইত ।</p>
+<p>তথায় ৰহু</p>
+<p>লোক কলেরা হইয়া প্রাণতার্যা সংখ্যক</p>
+<p>জীবাণু জলে আসিয়া প্রথমত: কিছুদিন</p>
+<p>খুৰ বৃদ্ধি পায় ৰটে—কিন্তু সম্বর্ই শত্রুপক্ষ করে। ছইন্ট দিনের মধ্যে ৬০ জন লোক মরিয়াছিল। একজন মেম পুর্ব্বে ঐ রাত্তার</p>
+<p>জীবাণুগণের সহিত তাহাদের যুদ্ধ বাধিয়া ৰাস করিতেন এবং ঘটনার কিছুকাল পূর্ব্বে</p>
+<p>ষায় এবর্ৎ অচিরে সবংশে বিনষ্ট হইরা যায়। সেখানে ৰাস ছাড়িয়া সহরের অন্ত প্রান্তে</p>
+<p>সাধারণত: পচা বলে এতাদৃশ শব্দপক্ষ ৰাসা উঠাইয়া লইয়া গিয়াছিলেন; কিন্তু</p>
+<p>জীবাণু খুৰ ৰেশী থাকে। ৰস্তুতঃ তাহাদিগের ঐ কুগের জল তাঁহার অভ্যস্ত প্রিয় ছিল</p>
+<p>ৰাৱাই জগাধিগত জীবল এবং উদ্ভিক্ষ পদাৰ্থ ৰণিয়া, প্ৰত্যহ একজন ভূত্য তাঁহার জন্ত</p>
+<p>সমুহের পচনক্রিরা সংঘটিত হয়।</p>
+<p>এখন্স উহা হইতে একপাত্র পানীর জল লইয়া</p>
+<p>পচনশীল আবর্জনাপূর্ণ পুছরিণীর বা কুপের ৰাইত। ফলে ভাঁহার নুতন ৰাসায় তাঁহা-</p>
+<p>ৰলে কলেরার জীবাণু মিশ্রিত হইলে, উহাদের রও কলেরা হইয়া মৃত্যু হইয়াছিল।</p>
+<p>ৰংশবুদ্ধি ৰড় একটা না হইতে হইতেই সমন্ত ৰাসার আর কাহারও কোন অস্থধ হয়</p>
+<p>ৰিনষ্ট হইয়া যায়। এতজ্বারা বুঝা যাইতেছে নাই।</p>
+<p>যে আমাদের পানীর জলের পুষ্করিণী বা</p>
+<p>পুৰুৰিণী ও কুপের স্তায় নদীতেও ঐ</p>
+<p>কৃপ তাদৃশ শচা-জলযুক্ত ন১ হওয়ায় কলেরার একই প্রশালীতে জল দুষিত হয়। অধিকত্ত</p>
+<p>ৰীৰাণু তাহাতে অপেক্ষাক্তত অধিক দিন রোগীর মৃতদেহ প্রক্রেপষশতাও জল ভূবিত</p>
+<p>বাস করিতে পারে। ছইতে পারে। মোটের উপর কথা, কলেরার</p>
+<p>রোগের প্রকৃতি।---কলেরা অত্যন্ত সংক্রা</p>
+<p>ভিষক-দর্পণ।</p>
+<p>[ ফেব্রুয়ারী, ১৯১২ মৰ ও সাংঘাতিক ব্যাধি-ইহার অত্যাচারে</p>
+<p>নিঃস্ত হওয়া সম্ভৰ—“গুনাধাকারী</p>
+<p>472 গ্রাম পল্লী সময় সময় উজাড় হইয়া যায়।</p>
+<p>রোগী উভয়েই একথা স্বরণ রাধিবেন। কলেরার জীবাণু উদরস্থ হইলে সাধারণত:</p>
+<p>কলেরা চিকিৎসা ঃ--- পীড়ার প্রধ-</p>
+<p>মাবন্থা বাতীত ইহার চিকিৎসা ডাব্ধারের এক হইতে তিন দিনের মধ্যে ব্যাধির লক্ষণ</p>
+<p>দ্বারা হওয়াই সঙ্গত। পীড়ার প্রারন্তে প্রকাশ পার। কোনও কোনও ক্ষেত্রে শশ দিন পরেও রোগ প্রকাশ পাইতে</p>
+<p>কর্পর সেবন উত্তম ব্যবস্থা। পূর্ণবয়স্বের পারে।</p>
+<p>পক্ষে মাত্রা সাধারণত: এক রতি। সব</p>
+<p>ইহার লক্ষণ যথা--- মুহুর্দ্মন্থ পাতলা জলের</p>
+<p>ডাক্তারথানায়ই স্পিরিট কেম্চার ( Spiritus</p>
+<p>Camphoræ) নামক ঔষধ পাওয়া বারা। ভায় দাত ও ৰমি হওয়া, সলে সলে প্ৰস্ৰাব</p>
+<p>উহা নয় ভাগ স্পিরিটের (Spiritus বন্ধ হইয়া থাওয়া, অত্যস্ত পিপাসা, কখন কথন শীতবোধ, বর্থনও গাত্রদাহ, শরীর</p>
+<p>Rectificatus) সহিত এক ভাগ কপুর, আই ঢাই করা, অন্থিরভাবে এপাশ ওপাশ</p>
+<p>মিশাইলেই প্রস্তুত হয়। একটু পরিষ্ঠার করা, থাকিয়া থাকিয়া দীর্ঘ-নি:শ্বাস পড়া,</p>
+<p>চিনি বা এক খানি বাতাসার উপুর 🛭 হইতে মুখ চচ্ছু বসিয়া যাওয়া, স্বর ভঙ্গ ও বিক্বত</p>
+<p>২০ বিন্দু মাত্রায় লইয়া সেবন করিতে দেওয়া হুইরা যাওরা, হস্তপদ ও পেটে থিল ধরা এবং</p>
+<p>যায়। রোগের অবস্থারুযায়ী, পনর মিনিট নাড়ী ক্ষীণ, অতি ফ্রুতবা অতি মৃত্র হইয়া</p>
+<p>বা অর্দ্ধদন্টা অস্তর সেবন করাইতে হয়। ষাওরা ও সাধারণত: অত্যস্ত অবসরাবস্থা।</p>
+<p>কর্পুর বস্তুত: কলেরার উত্তম ঔষধ, কিন্তু পরিশেবে কেহ জ্ঞান থাকিতে থাকিতে, কেহ</p>
+<p>ইহার ব্যবহার সম্বন্ধে ছাইটী বিষয় জ্ঞাতব্য ৰা অন্ধান হইয়া প্ৰাণত্যাগ করে। তিন</p>
+<p>আছে। প্রথমত: কর্পুর পাকস্থলীতে সকল চারি মন্টার মধ্যেও মৃতুমুখে পতিত হইতে</p>
+<p>সময় ভাল দ্রব হয় না; কাজেই শরীরে দেশা গিয়াছে। বিস্তু সাধারণত:</p>
+<p>ভাল প্রবেশে না করায় ততটা উপকার হুইতে চারি দিনের মধ্যে অনেক্বেই মৃত্যু</p>
+<p>পাওয়া যায় নাঁ।+ বিতীয়ত: ইহার বমি- হয়। কেহ কেহ বা একটু সারিবার পথে</p>
+<p>রোধক শক্তি সেরপ নাই; স্নতরাং যেন্থলে জাসিয়া, ৰাতখেশ্ববিকার ৰা মুত্রনিত্রৰ না</p>
+<p>ভুক্ত পদার্থ উঠিয়া যাওয়ার পরও পাক- ছওৱা ৰশতঃ, শরীর বিৰাজ্ঞ হইয়া প্রাণত্যাগ</p>
+<p>স্থলীর উত্তেজনাবশত: জল পর্যান্ত থাইলেও</p>
+<p>রোগের প্রারম্ভে কাহারও হঠাৎ</p>
+<p>ৰমি হইয়া যায়, ৰা অত্যন্ত ৰমনেচ্ছা বৰ্ত্তমান এককালীনই দান্ত ও বমি হইতে থাকে।</p>
+<p>থাকে, সে ক্ষেত্ৰে ইহা দিলে প্ৰায়ই ৰমি কাহারও কাহারও বা অগ্রে আন্তে আন্তে</p>
+<p>হইরা উঠিরা যায়, স্থতরাৎ ইহা মারা কোন শেটের অন্থধের মন্ত পাতলা দান্তের স্তরপাত ছইৱা, পরে বমি প্রভৃতি অক্তান্ত উপস্র্ষ</p>
+<p>🔹 বে কোন ঔষধ হউক পাৰুত্বসীন্তে বা ক্সুস্লান্তে প্রহাশ পায়। বাহারা সারিয়া উঠে, তিন</p>
+<p>জৰনা হইলে উহা রক্তে পুঁহীত হইতে পান্ধে 'মা, কালেই সন্তাহ পৰ্যন্ত তাধানের মলের সহিত ভীৰাণু</p>
+<p>শরীয়ের উপরও উহার কোন কিয়া হয় না। কেব্রুয়ারী, ১৯১২ ]</p>
+<p>कालबा । কলই পাওয়া যায় নাখ</p>
+<p>যায় :---( ১ ) সৰ্ব্বত্ৰ পানীয় জলের বিশুদ্ধতা</p>
+<p>এমর রোগের আক্রমণের পর হটতে বাবৎ লাস্ত ও বমি</p>
+<p>সৰদ্ধে সহক্ৰতা অবলম্বন ৷</p>
+<p>(২) থালোর</p>
+<p>বিশুদ্ধতা সম্বন্ধে সতৰ্কতা অবলম্বন। (৩) ৰৰ্ত্তমান থাকে, লেখক কেৰলমাত্ৰ নিয়লিখিত ঔষধ ৰাৰহার করিয়া বিশেষ ফল পাইয়াছেন।</p>
+<p>বোগীকে স্বতন্ত্র রাখিয়া পরিচর্যা। ( ৪ ) ইহাতে অত্যস্ত ব্যয়ি কেত্রে ব্যয়ি বন্ধ হটরা</p>
+<p>রোগীর মলমুত্র ও বমিত পদার্থ প্রভৃতির ৰায় ( অৰ্থাৎ ঔষধ পোটে থাকিবার ব্যৰস্থা</p>
+<p>ম্বরায় ধ্বংস করিবার বা দোষবিবর্চ্চিত করি হয় ), অন্তের ভিতর কলেরার জীবাণু ছরার</p>
+<p>ৰাব ব্যবস্থা কৰা। (৫) স্বাস্থ্য বিভাগের ধ্বংস হইয়া যায় এবং সাধারণ অবসাদাবস্থা</p>
+<p>কৰ্ত্তপক্ষগণকে * অবিলম্বে সম্বাদ প্ৰদান। 🛭 উপসর্গগুলি কম হইয়া যায়।</p>
+<p>প্রথমোন্ডটি কার্য্যে পরিণত করিতে হইলে</p>
+<p>খন মধ</p>
+<p>অন্তমাংশ</p>
+<p>সকলেবই বাটীতে সিদ্ধ করা জল পানের ষধা:—এক রতির</p>
+<p>পরিমাণ মেছল + (Menthol) কপুর (Camphor)</p>
+<p>ব্যবস্থা এবং পাকশালায় ব্যবহাৰ্য্য জল আগা &gt; রতি এবং বিশ্নাথ সাবনাইট্স (Bism-</p>
+<p>গোড়া গরম কবিবার ব্যবস্থা এবং বাসনগুলি uth subnitras ) ৩ রতি মিপ্রিত করত:</p>
+<p>ৰাটিতে আনিৰাব পুৰ্ব্বে গৰম জলে শেষ অবস্থান্থযায়ী এক হইতে চাবি ঘণ্টা অস্তর</p>
+<p>ধোয়ার বন্দোবন্দ্র করা আবশাক। ফিন্টারের ব্যবহার করিতে হইবে। পিপাসার জন্য</p>
+<p>জল সৰ সময় বিশ্বাসা নয়---কিন্তু গ্রম জলে</p>
+<p>আব কোনও সন্দেহ নাই। জল সিদ্ধ করিলে, জলে লেবুর রস দিয়া অমান্বাদ করিয়া</p>
+<p>জীবাণু হউক, আর বড় আকারের জীবই পান করিতে দেওরা ভাগ।</p>
+<p>কলোৱার আহুৰ্ডাৰ সময় ন্যামান্য পেটের অস্থেবও</p>
+<p>হউক, সকলেরই জীবননাশ ঘটে। পানীয় অবিলনে চিকিৎসার ব্যবস্থা করিতে হয়।</p>
+<p>জলের পুষ্করিণী বা কৃপ সমস্ত “পোটাসিয়াম উল্লিখিত পুরিয়া ঔষধ বা কপুঁর সেবনে</p>
+<p>পাবস্যাক্লানেট“ প্রভৃতি দ্বারা শোধন করা</p>
+<p>আৰশ্যক। সকাদা মনে রাখা উচিত যে ইরপ পেটের অস্তর্থ আরোগ্য হয়। পথ্য- প্রথমতঃ, জল-ঝর্লি লেবুব রস সহ</p>
+<p>কলেরা প্রধানত: জলবাহিত ব্যাধি। যে সে দেৰা, অথবা ভাল ( বেশ অসনসাক্ত, জমাট</p>
+<p>প্রতিবাসীর বাটীতে জল পান করা অনুচিত। এবং স্থগন্ধ) দৰ্ষি হইতে প্ৰস্নুত মোলের সর-</p>
+<p>পথে ভ্ৰমণকালে সন্দিগ্ধ হানে ধল পান মা ৰৎ দেওন্না যাইতে পারে। তাঁহার পরে অব-</p>
+<p>করিয়া নারিকেলের জল পান করা যুক্তিসঙ্গত স্থান্থমায়ী পথ্য।</p>
+<p>-- উহা অতি বিশুদ্ধ পানীয়। সোডাওয়া-</p>
+<p>কলেরার--প্রতিষেধক উপায় ও ব্যবস্থা।</p>
+<p>টারও (Soda water ) সর্বাত্র বিশাস্য নয়<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">2</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">3</a></sup></p>
+<p>ভিষক-মূপণ।</p>
+<p>[ ফেব্রুন্নারী, ১৯১২</p>
+<p>ষিতীয়োন্ডনি কার্ব্যে পরিণত করিতে</p>
+<p>বাটিতে ধুনা গন্ধক প্রভৃতি গোড়াইতে হয়; হইলে বাজার হইতে আনীত তরকারী গুলি</p>
+<p>নৰ্দামা প্ৰভৃতির পরিষ্ঠারপরিচ্ছরতা সহজে ভাল করিয়া বিশুদ্ধ জলে ধুইয়া লইতে হয়।</p>
+<p>বিশেষ দৃষ্টি রাশিতে হইবে---সেগুলি ফেনাইল কাঁচা ফল মূল দিনকওক না ধাওয়াই ভাল।</p>
+<p>জল ৰাৱা বা অভাবে অত্যক জল দিয়া ধুইয়া ৰাহা কিছু কাঁচা থাওয়া প্ৰয়োজন ( যথা শাঁক</p>
+<p>পরিষ্কার রাখিতে হুইবে।</p>
+<p>সকলই ভোজন আলু) তাহা বিশুদ্ধ জলে ভাল করিয়া ধইয়া</p>
+<p>কালে সাধান দিয়া হাত ধুইয়া আহার করি- লইতে হয়।</p>
+<p>তাম্বলও বিশুদ্ধ জলে ধৌত</p>
+<p>বেন এবং নথ কদাপি বড় হইতে দিবেন করিয়া লইতে ≞ইৰোঁ</p>
+<p>না। সাৰান ৰূপে হন্ত-সংলিপ্ত অন্তশ্য তৈলাক</p>
+<p>কলেরার</p>
+<p>সময কোনও প্রকার বিক্তত বা বাসি স্রব্য, ভাজা-</p>
+<p>মরণা দুরীভূত হয় এবং নথ বড় না থাকিলে পোডা বা পংক্ষিডোজনের নিমন্ত্রণে আচার</p>
+<p>তাহার নিয়ে মরলা জমিতে পারে না। রন্ধন নিবিদ্ধ; সমস্তই গরম গরম খাওয়া উচিত:</p>
+<p>কাৰ্য্যেও যেৱপ সভৰ্কতৰ অবলম্বনের কথা কোনও দ্রব্য বাসি হইলে তাহা পুন:পাকে</p>
+<p>ইতিপূৰ্ব্বে থাদ্যের সম্বন্ধে ধর্ণনা করা হইয়াছৈ, রীতিমত সিদ্ধ না করিয়া থাওয়া কর্ত্তব্য নয়।</p>
+<p>তদ্রণ অনুষ্ঠান করিতে হইবে ৷ কিয়ন্দিবস</p>
+<p>হইল ভত্যের নধের নিয়ে অৰস্থিত কলেরার ছগ্ম পান করিবার পুর্ব্বে স্কুটাইয়া গরম করিয়া</p>
+<p>জীবণু খাদ্যের সহিত ভোজন করিয়া, ভৰানী লইতে হয় 🕕</p>
+<p>অপরের বাটীর পান খাওয়া</p>
+<p>পুরু সাহেবদিগের হাসপাতালে করেকটা মেম নিষিদ্ধ। পাশ্বা ভাত প্রভৃতি ভোষন ত্যাগ করিতে হইৰে। কলেয়ার জীবাণু অসুম্পর্শ</p>
+<p>প্রাণত্যাগ কবিয়াছিলেন। মাত্রেই সম্বর ধ্বংসপ্রাপ্ত হয়।</p>
+<p>কলেরার প্রাত্তাব সময়ে অকারণ কুখা</p>
+<p>এজন্য আহা রের সময় ভেঁতুল, লেবু প্রভৃতি যাহা কিছু</p>
+<p>সহা করা, অধিক শারীরিক ক্লেশ করা, রাত্রি</p>
+<p>জাগরণ প্রভৃতি বর্জনীয় এবং সামান্য পেটের অস সংগ্রহ হয়, খাওয়া ভাল-ক্ষারণ তাহাতে</p>
+<p>অন্থখেরও যত্নপূর্ব্ব ক চিকিৎসা করা কর্ত্তব্য। আর অবিশুদ্ধ থালোর লোষ কাটিয়া যায়।</p>
+<p>মতাত ভীতি-সঞ্চার না হয়, এজন্য লোকে</p>
+<p>করিতে</p>
+<p>ন্দ্রতিন্তোজন</p>
+<p>নাই ৷ কলাপি</p>
+<p>যে ঈশ্বরের নাম লইরা প্রার্থনা বা সঙ্গীতাদি ন্দবিভোজন যে কিন্নপে কলেরা স্ঠাষ্টর</p>
+<p>করিয়া থাকে, তাহাতে উৎসাহ দেওয়া ভাল। সহায়তা করে, তাহা অভিভোজনের দোষ বর্ণনা কালে কথিত হইয়াছে। ভূমি সঞ্চারী</p>
+<p>তৃতীয়োক্ত কাৰ্য্যটীৰ</p>
+<p>আবশ্যকতা।--- পিপীলিকা ও কাটাদি যাহাতে খান্যে না</p>
+<p>রোগীর কাপড চোপড বিছানা ও ধরের</p>
+<p>মেজে সমস্তই অৱবিস্তর দুষিত হওয়া অনেক আসিতে পারে এবং মাছি বাহাতে খাদ্যে</p>
+<p>ক্ষেত্রে অনিৰাৰ্য্য; স্নতরাং রোগী থাকিবীয় কোনওরলো না ৰসিতে পারে, এ বিষয়েও বিশেষ সন্তৰ্কতা অবনুমন করিতে হয়। মাছির</p>
+<p>খরে অন্তান্ত লোকজন যাতারাত করা অকর্ত্তব্য, স্টিকারক আবর্জনা জঞ্চাল ময়লা প্রভৃতি</p>
+<p>ৰা সেই মন্নে সাধারণের আহাৰ্য্য ৰা পানীয়</p>
+<p>জব্যাদি রাশাও অভার; কারণ তাহা দ্রুবিত ৰাটীতে কুত্ৰাপি থাকিলে, উহা সৰ দুৱে লইয়া</p>
+<p>হইবার বিশেষ সন্থাবনা। বহুপরিবার গ্রহণ- স্বগ্ন করিয়া কেলিতে হয় এবং দিবাঁডাঙ্গে কেব্ৰদারী, ১৯১২ ]</p>
+<p>কলের। ৰাটীতে রোগীর জন্য একটি খতর উৎকুট</p>
+<p>ভানিটারী কবিশনার (Sanitary Commis- গৃহ থাকা বিধেয়---নতুৰা এডাদুশ সংক্ৰামক sioner) প্রভৃতি কর্তুপক্ষ ছারা সমস্ত সং- ৰাধিমাত্ৰেরুই বিশেষ প্রসারপ্রাপ্তির সন্তাবনা</p>
+<p>ক্রাষক ব্যাধির প্রতিষেধ্য ও প্রশমনেষ্ণ শ্বতন্ত্র গৃহে রোগীকে পরিচর্য্যা করা নিরাপদ।</p>
+<p>ব্যৰন্থা হয়। কলেরা আরম্ভ হইলেই গৃহছের চভূৰ্থ্যেক্ত কাৰ্যাটীয় সম্বন্ধে জাতব্য এই</p>
+<p>সৰ্ব্ব শ্ৰধমৈ মিউনিসিপ্যালিটা বা পঞ্চায়েৎকে বে,---দ্ৰোগীর ব্যৰন্থত কোনও বস্ত কৃপ ৰা</p>
+<p>জানান কৰ্ন্তব্য। অনেকে অভাচাৱ ৰা উৎ- প্ৰছৱিণীতে গইয়া যাওয়া অতি অকৰ্ত্তৰা।</p>
+<p>পীড়নের আশব্ধায় ইহা করিতে কুন্ঠীত হয়েন।</p>
+<p>প্রত্যুত: প্রত্যেক গ্রাম্য পঞ্চায়েৎ বা মিউনি- মল ৰা ৰমিত পদাৰ্থ ছায়া সিক্ত ৰস্তাদি কোনওরপ জীবাগুবিষ নাশক আৰক্ষ ছারা</p>
+<p>সিপ্যালিটী হারা লোকের বাহাতে উৎপীডনের দোষশুর কর্ত: জলাশয় হইতে দুরস্থানে</p>
+<p>আশঙ্কা দুরীভূত হইয়া সাহায্য পাইবার ও ধৌত করিয়া প্র্শের তৃষ্ঠকিরণে শুকাইয়া</p>
+<p>ক্ষতি পুথগের ভরসা জন্মে, এরূপ ব্যবস্থা করা লইতে হয়। স্বর্ মুল্যের ত্রব্যাদি পোড়।</p>
+<p>কর্ত্রবা। অধিকস্তু পঞ্চায়েৎ বা মিউনিসি- ইরা ফেলাই ভাল।</p>
+<p>রোগীর মল বা ৰমিত</p>
+<p>পাালিটীর নিষ্নলিখিত কর্ত্তবাগুলি অন্তর্চানের পদাৰ্থণ্ড ৰব্যনাশক</p>
+<p>আরক 🔹 মিশ্রিত</p>
+<p>ব্যবস্থা ব্যাধির</p>
+<p>- তত্তাপা তাৰস্বায়ই</p>
+<p>হওরা করত: শুষ্ঠ খন্ড বা পত্রের উপর নিক্ষেপ</p>
+<p>ৰান্থনীয় () কৃপ, পুষ্ণ বিণী প্ৰভৃতি বৃহৎ করিয়া পোড়াইয়া ফেলা উচিত। লোকা-</p>
+<p>জলাশয়ের পটাশ পরেম্যাঙ্গানেট প্রভৃতি হারা লয় ২ইতে দুরবর্তী স্থানে সামান্ত গলীর</p>
+<p>বিশোধনের ব্যবস্থা করা। (২) সংক্রামকরপে ধাদ করিয়া তাঁহাতে উহা পুতিয়া ফেলিবার</p>
+<p>ব্যাধির প্রসার বৃদ্ধি পাওয়ার আশঙ্কা ২ইলে, পরামর্শ কেহ কেহ দিয়া থাকেন বটে, কিন্তু</p>
+<p>দরিদ্র লোকের চিকিৎসার জ্বস্ত ডার্জার ইহা ভাল ব্যৰস্থা নয়; কারণ একেবারে</p>
+<p>ৰন্দোৰস্ত করা। (৩) গ্রম জল ব্যৰহার তৎক্ষণাৎ ধ্বংস করিয়া না ফেলিলে মনের</p>
+<p>কবা ও অপরিষ্কার, বাসি, পচা, ভাজা, পোড়া, সন্দেহ মিটে না-কি জানি, আৰার ভুগর্ভস্থ</p>
+<p>কাঁচা যা অসিদ্ধ প্রভৃতি জিনিব না খাওয়া ৰললোত দুষিত হয়, বা মাছি প্ৰভৃতির বারা</p>
+<p>এবং পংক্তিভোজন বা অতিভোজন না করা, কোনও গতিকে অনাংত বিষ স্থানান্তরে</p>
+<p>সমস্ত পৰুলি গ্রম গ্রম খাওয়া, অমু ভোজন বিক্লিপ্ত হয় ৷৷</p>
+<p>করা, হন্ত সাধান জলে ( অভাবে গরম জল ও</p>
+<p>পঞ্চমোক্ত ৰাৰম্বা ৷---মিউনিসিপালিটী.</p>
+<p>সাজিমাটী থারা) ধুইয়া আহার্যা বস্তু ম্পর্শ (Municipality) পঞ্চারেৎ, জেলার মার্গি-</p>
+<p>করা প্রভৃতি অবশ্বকর্ত্তব্য কার্য্যগুলি সর্ব (Bistrict Magistrate) বা পিভিল</p>
+<p>সাধারণকে ঢোল পিটাইয়া ৰলিয়া ৰুঝাইয়া সাৰ্বন (Civil Surgeon) ৰা গৰ্ণমেন্টের</p>
+<p>দেওরা ( এরপ না করিলে, এতদ্দেশের অঞ্জ-</p>
+<p>শ্রেণীর লোকের মনে, আগু ফলপ্রাদ যে<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">4</a></sup></p>
+<p>ভিষক-দর্পণ।</p>
+<p>[ ফেব্রুন্নারী, ১৯১২</p>
+<p>শেষ একটা প্রান্থের উল্লে দিয়ার আছে :--</p>
+<p>এবং ঈদুশ আক্রান্ত ব্যক্তির স্বাভাবিক অব- কলেরার জীৰাণু উদরস্থ হইলেই কি কলেরা</p>
+<p>স্থার ন্তার কোর্চ ক্রিয়া হইতে থাকে : পরন্ধ,</p>
+<p>পরীক্ষা ৰারা বুঝা যায় যে, এরুপ স্বাভাবিৰু 💐 হৈবে ? না। এব সময় নহে। পাকক্ষ্মীর</p>
+<p>মলেও কিয়ন্দিৰল পৰ্যান্ত কলেয়ার জাৰাণু অসমদের যে ব্যাধির জীবাণু-নাশক-শক্তির কথা পুৰ্ব্বে উল্লিখিত</p>
+<p>হইরাছে 🕏 হার</p>
+<p>্বৰ্ত্তমান থাকে। প্ৰভাূত: বাঁহায়া তক্ষণ বা</p>
+<p>পুরাতন অগ্নিমান্দোর লোবে ভুগিতেছেন, জন্ত আমরা অনেক সময় বাঁচিয়া কাঁট। কোনও কোনও সময় ৰা কুদ্রান্ত্রেব ভিতব</p>
+<p>তাঁহাদের অন্ত্রের মধ্যে এইরূপ শত্রুপক্ষীয় কলেরার জীবাণু প্রবেশ করিলেও, তথাকার</p>
+<p>জীবাণু কম থাকার, যদি কোনও গতিকে অধিবাসী অন্তান্স জীবাণুর শত্রুতার ইহাদের</p>
+<p>কলেরার জীবাণু প্রবেশ করে, তবে ব্যাধির তাদুশ বুদ্ধি ঘটে না এবং হয় ত রোগীর</p>
+<p>উৎপত্তি অনিবাৰ্য্য। যাহা হউকু ৰাহ্য কথিত পেটের অস্থধের মত ত্রই এক দান্ত হইয়া ভাল</p>
+<p>হইল, তাহা দ্বারা স্পষ্টই প্রতীতি হটতেছে ছুইয়া যায়; কিন্তু, এতাদুশ রোগীর মল-</p>
+<p>যে কলেয়াৰ সময় থান্য বা পানীয় কোনগু পরীক্ষা ছারা তাহাতে কলেরার জীবাণুর</p>
+<p>প্রকারে মলদুষিত হওয়া ৰড়ই ৰিপদের অন্তিত্ব বুঝা যায়। কোন কোন সময় বা</p>
+<p>কথা সেই সৰ শত্ৰুপক্ষীয় জীৰাণুর শত্ৰুতা এতদুর</p>
+<p>* এক থকার চীকা আবিছুত হইয়াছে-উহা ৰলৰতী হয় যে, কলেৱার জীবাণু মহুষ্য-দেহে</p>
+<p>লইলে ৰলেরা হওরার আশবা কম হয়, এবং হইলেও কোনও প্রকারে কিয়দ্দিবস বাস করিলেও</p>
+<p>পীড়া মারাত্মক হয় না ৷ যেখানে ঐ টাকা লইবার উপায় উদ্ধ সংখ্যা দশ দিন মাত্র করা সন্তব)</p>
+<p>আছে, সেখানে উহা লইবার জন্তও পরামর্শ লেওয়া কোনও প্রকার বাহু লক্ষণ প্রকাশ করে না</p>
+<p>ৰুৰ্ত্তব্য ।</p>
+<p>সংক্রামক লোখ।</p>
+<p>লেখক শ্রীযুক্ত ডাক্তার মথুবানাথ ভট্টাচার্য্য, এল, এম, এস।</p>
+<p>( পূর্ব্ব প্রকাশিতের পর)</p>
+<p>একটু সোডিয়ম পাইট্রেম মিখিত করিরা,</p>
+<p>ইহা ছাড়া ঐ বোগীদের রক্ত লইয়া অন্ত্ৰীক্ষণ যন্ত্ৰের দারা অতি যত্নের সহিত</p>
+<p>এ রক্তকে “সেন্ট্রফির্ডদ্র” করা হই যাঁহিল; পরীক্ষা কবিয়াও কোন রূপ ‘‘পেরেসাইট’’</p>
+<p>পরিষ্কার ‘‘প্লেজ্মাকে’ ‘’পিপেট’ ছারা বাহির ৰা জীবাণু দেখিতে পাওয়া যায় নাই।</p>
+<p>করিয়া লওয়া হইয়াছিল এবং পুনরায় ভেন হইতে 🔹 সি, সি, রক্ত লইয়া, উহার</p>
+<p>‘‘সেণ্ট্রীফির্ডঅ’’ করা হইয়াছিল; উপরি- সহিত, জমাট হওয়া নিবারণ করিশার অন্ত, তাগের জল ফেলিয়া দিয়া, নিল্লের আৰিশিষ্ট</p>
+<p><em>Scan pages 55–62 of the <a href="https://www.indianculture.gov.in/rare-books/title=ভিষক-_দর্পণ,_২২_ভাগ,_সংখ্যা_১-_৬/nid=2677622">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p56-1">
+<p>কলিকাভার ও মহংখনে খেরুরের রস থাইয়া</p>
+<p>পানীয় জল দুষিত হইয়া কলেৱা যে দাৰানলের কলেরা হইয়াছে, যেখা গিয়াছে ; ইহা দক্ষিকাভুক্ত ছিল</p>
+<p>ভায় সমন্ত গ্রামে এক্ষলিত হইবে, ইহা খলিশ্বাই সম্পেহ হয়।&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>ইহাঁর উত্তর প্রধানত: পাঁচটা কথায় দেওয়া</p>
+<p>----বরং লেমনেড (Lemonade) আয়র-</p>
+<p>সাক্ত বলিয়া ভাল। 🔹 ইহা এক প্রকার সাধা দানাবৎ পদার্থ এবং ধুব হৰমী বলিয়া অনেকে তাবুলের সহিত থাইয়া থাকেন এবং ক্ষেহ কেছ ইহাকে পিপায়ুমিণ্ট, নামে অভিহিত&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>স্থানবিশেৰে মিলনিসিগ্যালিটা বা পঞ্চারেওই এ করিয়া গাব্দেন, কিন্তু নেছলই টিক নান।</p>
+<p>সম্বন্ধে ৰঞ্জুপক হইতে পাব্লেন।&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>গাঁচ কিনাইল জল অপৰা---তাহা না জুটিলে থুৰ</p>
+<p>সকল উপায় আছে, তাহার ধারণাই গাঁড় কৰিয়া চুপ-জিলিহা বিলেও কলেরার জীবাণু মরিয়া 414 8&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. কেবল মাত্র আইওডিন দ্রব দ্বারা সদ্য ক্ষত চিকিৎসা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. কেবল মাত্র আইওডিন দ্রব দ্বারা সদ্য ক্ষত চিকিৎসা
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. সংক্ৰাৰক শোষ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. সংক্ৰাৰক শোষ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

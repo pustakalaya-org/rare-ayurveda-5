@@ -1,0 +1,787 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2653586-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. চরকের চিকিৎসা - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. চরকের চিকিৎসা
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্ব্বেদ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-of-india-national-library-calcutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+GOVERNMENT OF INDIA / NATIONAL LIBRARY, CALCUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. শিশুচর্ষ্যা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. হিন্দু স্বাস্থ্য নীতি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. আয়ুৰ্বেদোক্ত মৃত, তৈল পাকবিধি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. বনোষধি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. বিবিধ প্রসঙ্গ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. চরকের চিকিৎসা
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. চরকের চিকিৎসা
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 চরকের চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. শিশুচর্যা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. আয়ুর্বেদোক্ত জীবনীয়গণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. প্রাচীন চিকিৎসকের পরীক্ষিত মৃষ্টিযোগ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. পরমায় প্রসঙ্গ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. কয়েকটি বনৌষধি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. পরিভাবা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. আয়ুর্বেদে অ্যানাটমী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 চরকের চিকিৎসা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: চরকের চিকিৎসা<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 চরকের চিকিৎসা<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>৭ম বর্ষ</p>
+<p>কার্ত্তিক, ১৩১৯ সাল।</p>
+<p>২য় সংখ্যা।</p>
+<p>চরকের চিকিৎসা।</p>
+<p>[ কবিরাজ শ্রীসত্যচরণ সেনগুপ্ত কবিরঞ্জন ]</p>
+<p>হইল না, তথনই বিশ্বসংসারে রোগ- যে শাস্ত্রে আয়ুর কথা বর্ণিত হইয়াছে-</p>
+<p>রাক্ষগগ প্রাত্নভূতি হইল। ইহার ফলে ভাহারই নাম আয়ুর্ব্বেদ। আয়ু শব্দের অর্থ শরীর, ইন্দ্রিয়, মন ও আত্মার সংযোগ।</p>
+<p>মানবদিগের তপস্থা, উপবাস, অধ্যয়ন, বত ও আয়ুর অন্ত নাম-ধারি, জীবিত, নিত্য ও</p>
+<p>আয়ুর বিশ্ব উপস্থিত হইল, তথন জীবদিগের অন্তবন্ধ। মন, আত্মা ও শরীর – তিন থানি</p>
+<p>প্রতি দয়া বশতঃ পুণ্যকর্ম্মা মহর্ষিগণ হিমালয় যেন ভিন্ন ভিন্ন যাষ্ট ; এই তিনের সংযোগেই</p>
+<p>পার্শ্বে সমবেত হইলেন। তাঁহারা ধ্যান-</p>
+<p>নিরত হইয়া জানিতে পারিলেন বে, ইস্রই পুরুষের উৎপত্তির কারণ। পুরুষই পুমান, পুরুষই চেতন এবং পুরুষই আয়ুর্বেদের</p>
+<p>এ বিপদের উদ্ধার কণ্ঠা, অমরনাথই ইহার</p>
+<p>উপায় স্থির করিয়াছেন মহর্ষি ভরষাজ অধিকরণ। যে গুণ সর্বাদাই পুরুষেব অন্থবর্ত্তী তাহারই নাম মন। ইন্দ্রিয় সকল</p>
+<p>এই জন্ম ইন্দ্র সমীপে গমন করিয়া তাঁহার মনের অহুবর্জী হইয়াই বিষয় গ্রহণে সমর্থ</p>
+<p>নিৰুট হুইতে আয়ুৰ্ব্বেদ শিক্ষা করিয়া হয়। মনের অতিযোগ, হীন যোগ ও মিথ্যা</p>
+<p>আসিলেন এবং তাহা অন্তান্ত ঋষিদিগকে যোগ- প্রকৃতি ও বিকৃতির কারণ। ইন্দ্রিয়</p>
+<p>শিক্ষা দিলেন; ইহাই হইল আয়ুর্কেদের<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">1</a></sup></p>
+<p>আয়ুক্বেদ-কার্ত্তিক।</p>
+<p>ি ৭ম বর্ষ, ২য় সংখ্যা</p>
+<p>পর্যন্ত বলা হইয়াছে। মধ্যম বুদ্ধিদিগকে অধ্যায়ে আমরা জানিতে পারি, যে,</p>
+<p>বুঝাইবার জন্ম আর একটু পরিষ্ণার করিয়া ধন্বস্তরিও এই পরম কল্যাণকর লোক হিতৈ-</p>
+<p>বলা হইয়াছে—এ রোগের চিকিৎসায় বিগা বিতা আয়ত করিয়া পুরাতুমি বারাণসী</p>
+<p>ভিক্তকগণ আবশ্বক, কারণ ভিক্তকগণ ধামে দিবে দাস রূপে অবতার্ণ হইয়াছলেন</p>
+<p>শাতল। তাহার পর অধম বুদ্ধিদগের জন্ত এবং এই বিছা জনসমাজে প্রচার করিয়া-</p>
+<p>প্রকাশ করিয়া বলা ২ইয়াছে— এ রোগের বিশ্বাছিলেন। তাঁহার শিশ্ব সম্প্রদায়ের মধ্যে</p>
+<p>াচবিৎসায় নিম্ছাল,বাসক ও গুলঞ্চ প্রভৃতির মংযি মিত্রের পুত্র মহযি স্থশত সব্বশ্রেষ্ঠ।</p>
+<p>পাচন প্রযোগ কারতে হয়, এ স্থলে এই তিন কিঞ্চিদধিক আড়াই সহস্র বংসর পুর্বে</p>
+<p>लकात कथात खर्थर (य जक, हेर) द्विाउ স্বশ্রুতের আবির্ভাব কাল নিরুপণ করিতে</p>
+<p>অধিক কট হইবার কথা নহে, কিন্তু যে স্থানে পারা যায়। ভরমাজ প্রবর্ত্তিত চিকিৎসায়</p>
+<p>ালখিত আছে যে, শুক্র রোগ, প্রদর, রক্ত দ্রব্য।বজ্ঞানের অপূর্ব্ব প্রভাব প্রবৃটিত, কিন্তু</p>
+<p>পিত্ত ও কৈব্য প্রভৃতির চিকিৎসা এক, কিম্বা স্থমত প্রবৃত্তিত চিকিৎসা কৈবল দ্রব্য</p>
+<p>যে স্থলে লিখিত আছে যে,াপতের ক্ষয় হইলে বিজ্ঞানের উপর নির্ভর না করিয়া শারার</p>
+<p>ব্লদ্ধ প্রান্ত রেখা যৎকালে প্রকৃতিত্ব বায়ুকে স্থানের অঙ্গ প্রত্যঙ্গাদের নির্দ্ধেশ পূর্বক শন্ত্র</p>
+<p>রোধ করে, তৎকালে শাতক, গোঁরব ও জর ৰশ্যের উপদেশ লহয়। বণিত। মহযি ভরষাজ অবর্ত্তি চিকিৎ শোস্তের নামকরণ হইল</p>
+<p>২য়—এরপ সাঙ্কোতক কথা মধ্যম বুন্ধি বা চরক সংহিতা এবং মহার্ষ স্থশত প্রবর্ত্তিত</p>
+<p>অধম ব্রান্ধর বোধগম্য হয় না; এ সকল</p>
+<p>সাক্ষোতক নেদেশ উত্তম ব্যন্ধর জন্ম লৈখিত। চিকিৎসাশাস্ত্রের নামকরণ হইল হুঞ্চত</p>
+<p>পুর্বের বাগয়াছে চরদের চিবেশ্যা বায়, সংহিতা। চরকের চিকিৎসা এক কথায় বায়, পিত ও কফ-এই তিন শ্রেণীতে বিভাগ</p>
+<p>াগত ও কফের শ্রেণাবেভাগ কার্যা লিখিত,</p>
+<p>এজন্ত উক্ত রোগ, প্রদর, রক্তাপত, ক্লৈব্য করিয়া লিখিত। অন্ত চিকিৎনা সাপেক</p>
+<p>প্রভাতর চিকিৎসা এক-এরপ সাম্বোতক রোগদিগের সম্বর্দ্ধ তিনি কোনো কথাই বলিব না বলিয়া উল্লেখ করিয়াছেন। কিন্তু</p>
+<p>কথায় শুক্রোগ, প্রদর, রক্তাগত ও ক্লৈব্য</p>
+<p>প্রভাত রোগে মানবের শার্গারক অবস্থা উহাদিগকেও বায়, পিত্ত ও কফ-এই তিন</p>
+<p>এक्ट खकात इन्न-अन्ने अर्थ कतिल दाध रुग শ্রেণীতে বিভক্ত করিয়া অতি</p>
+<p>সহতে</p>
+<p>মন্দ হয় না, উত্তম বুদ্ধি ব্যক্তি ইহাই বিবেচনা তাহাদিগের চিকিৎসার নির্দ্ধেশ করিয়।</p>
+<p>করিয়া ঐ সকল রোগের চিকিৎসা করিবেন দিয়াছেন।</p>
+<p>- ইহাই চরক সংহিতার সঙ্কেত।</p>
+<p>চরক সংহিতার প্রত্যেক অধ্যায় তিন</p>
+<p>চরকের চিকিৎসায় শস্ত্র-চিকিৎসার শ্রেণীর জন্ত লিখিত। উৎকৃষ্ট বুদ্ধি, মধ্যম বুদ্ধি ও অধম বুদ্ধি। কোনও রোগের</p>
+<p>উল্লেখ না থাকিলেও ফল মূলাশি আয্য ঋষি সভাব উষ্ণ, উহার চিকিৎসা এজন্য তদরুরপ</p>
+<p>উহাতে রোগের নির্ণয়ের বিচার যেরপ ভাবে হওয়া উচিত- উৎৰুষ্ঠ বুদ্দিদিপের জন্ত এই</p>
+<p>করিয়া গিয়াছেন, এমন আর কোনো শাস্ত্রে</p>
+<p>চরকের চিকিৎসা। ৭ম বর্ষ, ২য় সংখ্যা]</p>
+<p>কথার ব্যাখ্যার অভিমুখে তত দুর অগ্রসর নাই। আধ্য ঝুযি এ সনাতন গ্রন্থে জোর</p>
+<p>হয় নাই। হাঁচি কিরুপে হয়, বমি কিরুপে করিয়া বলিয়া গিয়াছেন, যদি ভোমার যকত</p>
+<p>হয়, নিশ্বাস-ক্রিয়া কিরপে নিপান হয়, স্নেত্মবহ বিস্তাধ ( alcess ) হইয়া থাকে, তবে</p>
+<p>যোত সকলের ক্রিরা কি-এ সকল কথা তোমার খাস হইতে থাকিবে, যদি তমি</p>
+<p>ডাক্তারি শারীর তত্ত্ব স্থন্দর রূপে লিখিত তেজম্বী পুরুষ না হও, তবে তোমার</p>
+<p>আচে। কিন্তু ঐ সকল ব্যাখ্যার সহিত প্রধাবে রাশীকত চিনি থাকিলেও উহা</p>
+<p>চরকীয় ব্যাখ্যার সমাধান হইতেই পারে না। তোমার মধ্যেহ নহে, যদি তোমার জলোদর</p>
+<p>কিরপে দার্ঘ জীবন লাভ হইতে পারে হইবার উপক্রম হইয়া থাকে. তবে জলপান</p>
+<p>ইহাই চরক সংহিতার মৃথ্য উদ্দেশ্য। অমর- পরিত্যাগ কর, তাহা হইলে ঐ রোগ</p>
+<p>নাথ ইন্দ্রে নিকট এই জন্মই মহাতপা ধৰি জলোদর রূপে পরিণত হইবে না, এরপ</p>
+<p>আযুর্বেদ অধ্যয়ন করিয়াছিলেন,--- নিশ্চয়াত্মক কথা পথিবীর আর কোনো</p>
+<p>“দীর্ঘজীবিতমন্বিচ্চন ভরদ্বাক উপাগমৎ। চিকিৎসা শান্তে নাই। চরক বলিয়াছেন ক্ষযুরোগ অষ্টাদশ প্রকার, আয়ু:র্রদের সকল</p>
+<p>ইন্দ্র গ্রতপা বৃদ্ধা শরণামমরে শ্বম।"</p>
+<p>কারণ ও কার্যোর পরিভাষা নির্দেশ</p>
+<p>ইহারই</p>
+<p>পুনরাবৃত্তি গ্রন্থ</p>
+<p>করিয়া</p>
+<p>পূর্বক ধাতুর সাম্য বা অরোগিতার বিচার আনিয়াছেন। ক্ষু রোগ সপ্তদশ প্রকার বা ক্ষম রোগ উনবিংশ প্রকার-সাহস করিয়া</p>
+<p>কবিয়া চরক সংহিতা রচিত। চরকের মতে এ পর্যান্ত আর কেহই এ কথা বলিতে</p>
+<p>ইহাই চিকিৎসার প্রধান হয়। এই হয</p>
+<p>ববিতে হইলে দর্শন শাস্ত্রে প্রগাঢ় অধিকার পারিলেন না। ঝষি বলিয়াছেন, যদি</p>
+<p>থাকা চাই, চরকের স্তর স্থান সেই “ষড় তোমার রাজ্যন্দ্রা হইয়া থাকে, তবে তোমার</p>
+<p>দর্শনের” মীমাংসায় প্রকটিত। স্কন্ধ ও পার্গদেশে কখন কখন বেদনা থাকিবে. হন্ত ও পদে দাহ থাকিবে এবং অষ্ট প্রহরই</p>
+<p>চরক বলিয়াছেন, যে গুণ সর্বদাই</p>
+<p>পুরুষের অন্নবন্তী হয়, তাহাকেই মন বলে। জর থাকিবে। যদি এই তিনটি লক্ষণের</p>
+<p>ইন্দ্রিয় সকল মনের অন্তবর্ত্তী হইয়াই বিষয় একটি লক্ষণ না থাকে; তবে তোমার মুখ</p>
+<p>গ্রহণে সমর্থ হয়। দৃষ্টি, শ্রবণ, জ্রাণ, রসন ও দিয়া রাশীকৃত কফ ও রক্ত পৃষ উঠিলেও</p>
+<p>স্পর্শন—এই পঞ্চ ইন্দ্রিয়। এই পঞ্চেন্দ্রিরের তোমার রাজ্যক্ষা হয় নাই ইহা নিশ্চিত। হাঁচির বেগ ধারণ করিলে অমুক অমুক</p>
+<p>উপৰৱণ দ্ৰব্য যথাক্ৰমে জ্যোতিঃ, আকাশ,</p>
+<p>ক্ষিতি, জল ও বায়। এই পঞ্চেন্দ্রের রোগ হয়, বমির বোগ ধারণ করিলে অমুক</p>
+<p>অধিষ্ঠান বা আশ্রয় স্থান যথাক্রমে অক্ষিম্বর, অমুক রোগ হয়, নিশ্বাদের বেগ ধারণ করিলে</p>
+<p>কর্ণদয়, নাসাদ্বয়, জিহ্বা ও ত্বক। এই অমুক অমুক রোগ হয় – এ সকল কথার</p>
+<p>পঞ্চেন্দ্রের ভোগ্য বিষয় যথাক্রমে 'রুপ, ব্যাখ্যা করিতে হইলে শারীর তত্ত্বের জ্ঞান অপেক্ষা করে বটে, কিন্তু পাশ্চাত্য চিকিৎসা-</p>
+<p>শন্ধ, গন্ধ, রস ও ম্পর্শ। এই পঞ্চেদ্রিয়ের বৃদ্ধি</p>
+<p>বা বোধ মথাক্রমে দর্শনবোধ, অবশবোধ, দর্শন অন্তদিকে অগ্রসর হইলেও এ সকল</p>
+<p>আয়ুর্ব্বেদ-কার্ত্তিক।</p>
+<p>ি পম বর্ষ, ২য় সংখ্যা</p>
+<p>যাহাতে রোগের আক্রমণ না হইতে পারে-</p>
+<p>ও ল্পান্বোধ।</p>
+<p>স্বাদবোধ অপিৰোধ.</p>
+<p>চরক সংহিতার প্রারম্ভ ভাগে তাহাই উচ্চ ইন্দ্রিয়, ইন্দ্রিয়ার্থ, মন ও আত্মা এক যোগ</p>
+<p>কণ্ঠে ঘোষিত। ভগছাসী সে ঘোষণা গুনিয়া হালেই ততৎ বোধের উদর হয়। সেই</p>
+<p>যখন স্বস্থবিধি পালন করিতে জানিত, তথনই বন্ধি ক্ষণিকা ও নিশ্চয়াত্মিকা</p>
+<p>ভেলে</p>
+<p>মানবের পরমায়ু কাল সম্পূর্ণ হইত এক শত দ্বিধ। মন, মনের বিষয়, বৃদ্ধি ও আত্মা</p>
+<p>বৎসরে। এখনকার লোকের গড়ে পরমায়ুর -এই কয়টিই শুভাশুভ প্রবৃত্তির হেতু।</p>
+<p>সংখ্যা দাঁড়াইছে ৫০। চরক বলেন, প্রতি পরুষের ক্রিয়া দ্রব্যান্রিত, এজরা ইন্দ্রিয়</p>
+<p>এক শত বৎসরে মারুযের জীবন এক বংসর সকল পঞ্চ মহাভূতের বিকার। তেজ</p>
+<p>করিয়া হ্রাস প্রাপ্ত হয়। এই হিসাবে এক চকুতে, আকাশ কর্পে, ক্ষিতি দ্রাণে, জল</p>
+<p>শত বৎসর পরমায়ু ৫ ৬০ বৎসরে কমিয়া রসনে ও ৰায় স্পর্শনে বিশেষরপে বিভামান। বে ইক্সিয় যে মহা ভূতে নিশ্মিত, সেই</p>
+<p>আসিতে কন্ত বৎসর লাগে—ত্রৈরাশিকের</p>
+<p>নিয়মে তাহা স্থির করিলে চরকের প্রাত্তাব ইন্দ্রির তদভাবাপর বলিয়া সেই মহাভূতো-</p>
+<p>বালের সময়-নির্দ্দেশ সত্য ও ত্রেতা যুগের করণ বিষয়েরই অন্থসরণ করে। সেই</p>
+<p>সন্ধি সময়ে অন্তমান করিতে পারা যায়। বিষয়ের অভিযোগ, অযোগ ও মিথ্যাযোগ</p>
+<p>চরকে সন্ত্য ও ত্রেতা যুগের উল্লেখণ্ড আছে। হুইলেই মন ও ইন্দ্রিয় বিরুত হয়। এক</p>
+<p>যাহা হউক তাঁহার প্রাত্নতাবকালের নির্দ্দেশ কথায় রোগ ইহারই নামান্তর। দেহীদিগের</p>
+<p>করণ এ প্রবন্ধের উদ্দেশ্ত নহে, স্থতরাং সে শরীরে এইরপ ভাবে যাহাতে রোগাক্রমণ না ঘটিতে পারে—মহর্ষি চরক গ্রন্থারন্থে তাহারই</p>
+<p>কথা লইয়া এখন মাথা ঘামাইবারও আবশ্রকা জন্ত উচ্চ কণ্ঠে ঘোষণা করিয়াছেন-</p>
+<p>বিবেচনা করিতেছি না।</p>
+<p>চরক স্বাস্থ্যরক্ষার উপায় নির্দ্ধেশে যে ‘‘অসান্ধ্য বিষয় পরিহারপূর্বক সান্ধ্য বিষয়ের অন্থসরণ করিবে, সমীক্ষ্যকারিতা</p>
+<p>সকল সদরুত্তের কথা বলিয়া গিয়াছেন, সহকারে দেশ,কাল ও আত্মার অবিরুদ্ধ ব্যব-</p>
+<p>মান্থৰ যদি তাহা বৰ্ণে বৰ্ণে পালন করিতে হার করিবে, সর্ব্বদা সর্ব্ব বিষয়ে মন স্থির</p>
+<p>সমৰ্থ হয়, তাহা হইলে তাহাকে যে রোগ- রাখিয়া সৎকার্য্যের অন্তষ্ঠান করিবে। এই</p>
+<p>যন্ত্রণা পাইতে হয় না, নীরোগ ও স্বস্থ দেহে সকল কাৰ্য্য করিলেই যুগপৎ আরোগ্য লাভ ও</p>
+<p>তাহার যে দীর্ঘ জীবন লাভ ঘটিয়া থাকে- ইক্সিয়জয়ে সমর্থ হইবে। চরকীয় চিকিৎসার</p>
+<p>তাহা ন্থনিশ্চিত। তাঁহার অযুন্য উপদেশা- ইহাই হইল মুখ্য অভিপ্রায়। চরকের এই</p>
+<p>ৰলীর সারমর্ম-“দেব, গো, ত্রাক্ষণ, গুরু ন্দভিপ্রায় বুরিয়া যিনি চিকিৎসা কার্য্যে ব্রতী</p>
+<p>বুদ্ধ, সিদ্ধ ও আচাৰ্য্য দিগকে অৰ্চচন হয়েন, তাঁহারই চিকিৎসা বৃত্তি সার্থক।</p>
+<p>করিবে। পুর্বাহ্ন ও সায়াহ্ন-চুইকালে রোগ হইলে রোগ প্রতিকারক উপায়</p>
+<p>জল দ্বারা আচমন করিবে। সর্বদা মলায়ন ৰুবিবে-ইহা তো সকল দেশের চিকিৎসা</p>
+<p>ও পাদছয়ের নির্মালতা রক্ষা করিবে।<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">2</a></sup></p>
+<p>চরকের চিকিৎসা। ৭ম বর্ষ, ২য় সংখ্যা]</p>
+<p>বাক্যে সহিষ্ণুতা প্রদর্শন করিবে, কিন্তু নিজে ও নথ ছেলন করিবে। সর্বালা আচ্ছিয়</p>
+<p>পরুষ হইবে না। প্রশন্ত গুণসমূহের উৎসাহ वज थात्री, अनस मनाः ७ खगक थात्री इटेरन।</p>
+<p>দাতা হইবে। রাগ ও দ্বেষের যাহা কারণ---- সাধ বেশ ও শোভিতকেশ হইবে। মুদ্ধা,</p>
+<p>তাহা পরিহার করিবে। অসভা কচিবে কৰ্ণ, নাসা ও পাদ নিত্য তৈল দ্বারা মক্ষণ</p>
+<p>না। পরম গ্রহণ করিবে না। অক্ত জী করিবে। শাস্ত্রোক্ত ধুমপান করিবে।</p>
+<p>অভিলাষ করিবে না। পরত্রী কাতর হইবে আগন্তককে তুমিই অগ্রে সম্ভাষণ করিবে,</p>
+<p>না। বৈরীভাবের কল্পনা করিবে না। পাপ মিষ্টমুখ হুইবে। বিপন্নকে আখাস দিবে।</p>
+<p>করিবে না। অপকারীরও অপকার করিবে অতিথিদিগের পঞ্চা করিবে। পিতগণকে</p>
+<p>না। পরদোষ কহিবে না। পরের রহস্ত পিগুদান করিবে। সময় বরিয়া হিতকর</p>
+<p>প্রকাশ করিবে না। অধার্মিক বা রাজ- অথচ পরিমিত ও মধুরার্থ যুক্ত বাক্য প্রয়োগ</p>
+<p>বিদ্বিষ্টদিগের সহিত বাস করিবে না। উন্মন্ত, করিবে। সংযতাত্মাও ধর্মাত্মা হইবে। যে</p>
+<p>পতিত, জ্রণহন্তা, ক্ষুদ্র ও চুষ্ট লোকদিগের কারণে যাহার উন্নতি হইয়াছে, সেই কারণের</p>
+<p>সহিত বাস করিবে না। ছুটবানে আরোহণ প্রতি ঈর্বা করিবে। কিন্তু সেই কারণের</p>
+<p>করিবে না। কষ্টকর আসনে বসিবে না। ফলের প্রজি ঈর্ষা করিবে না। নিশ্চিস্ত</p>
+<p>অনান্তীর্ণ, উপাধানহীন, অপ্রশন্ত বা অসম निर्जीक, नब्बागीन, विगुषाकांत्री, উৎসांशी,</p>
+<p>শয়নে শয়ন করিবে না। গিরি গহনে বা দক্ষ, ক্ষমাবান, ধান্মিক ও আন্তিক হইবে। বিনয়, বৃদ্ধি ও বিভা সম্বন্ধে যাঁহাদের উৎকর্য</p>
+<p>গিরি শিরে বিচরণ করিবে না। রক্ষে আরো- আছে, যাহারা বয়োবন্ধ, সিদ্ধ ও আচার্য্য-</p>
+<p>হণ করিবে না। উগ্রস্রোতঃ জলে অবগাহন</p>
+<p>করিবে না। কুলগাছের ছায়া সেবন করিবে তাঁহাদের উপাসনা করিবে। ছত্র, দণ্ড, উষ্ণীয় ও উপানহ ধারণ করিবে। চলিবার</p>
+<p>না। অগ্ন হথাতের সন্নিধানে বিচরণ করিবে</p>
+<p>না। উচ্চহাত্ত করিবে না। লোকের সম্মুখে সময় সম্মধৈ অস্ততঃ চতুইস্ত স্থানের প্রতি</p>
+<p>সশব্দ বায় নিংসরণ করিবে না। মুখ না দৃষ্টি রাখিরে। সর্বনা মঙ্গলাচরণ করিবে।</p>
+<p>ঢাকিয়া, জন্তন, ক্ষবথু কিম্বা হাস্ত করিবে না। কুৎসিত বস্ত্র, অস্থি, কণ্টক, অপবিত্র কেশ,</p>
+<p>নাক খটিবে না। দন্ত বিঘটিত করিবে না। ত্ব, জঞ্চাল, ভশ্ব ও কপাল সমূহের নিকট</p>
+<p>নখ বাজাইবে না। অন্বিতে অভিঘাত দিয়া যাইবে না। ৰাসস্থান সকল পরিষ্ঠার</p>
+<p>করিবে না। ভুমি বিখিলন করিবে করিবে। আস্তি বোধ না হইবার পুর্বেই</p>
+<p>না। বক্ষ বা তণ ছিঁডিবে না। আক শ্রম পরিত্যাগ করিবে। সর্বর প্রাণীর প্রতি</p>
+<p>প্রত্যকগুলি কুৎসিতভাবে প্রসারিত বা সঙ্ক- বন্ধভাব প্রদর্শন করিবে। ক্রদ্ধদিগকে অন্থনয়ও ও ভীতদিগকে আখাস প্রদান</p>
+<p>চিত করিয়া কোন কার্য্য করিবে না। উজ্জল</p>
+<p>জ্যোতি: পদার্থের প্রতি বা অপবিত্র অপ্রশস্ত করিবে। দরিন্দ্রদিগকে অন্নগ্রহ করিবে।</p>
+<p>অগ্নির প্রতি দৃষ্টিপাত করিবে না। রাত্রিতে সতাসন্ধ হইবে এবং চতুগুণের মধ্যে সামগুণ ধধানরপে অবলম্বন করিবে। পরের পরুষ</p>
+<p>দেবালয়, চৈত্য, চত্বর, চতুপ্রথ, উপবন,</p>
+<p>আয়ুর্কেন-কার্ত্তিক।</p>
+<p>ি ৭ম বর্ষ, ২য় সংখ্যা আশান ও বধ্যভূমি সেবা করিবে না। শৃশ্ত</p>
+<p>ভোগন করিবে না। রাত্রে দধি ভোজন গৃহে বা অটবীতে একাকী প্রবেশ করিবে না।</p>
+<p>করিবে না। দিবসে কেবল চাত খাইয়া পাপাচার স্ত্রী. মিত্র ও ভতাদিগকে ভজনা</p>
+<p>থাকিবে না। রাত্রে ছাত খাইবে না। করিবে না। উত্তমদিগের সহিত বিরোধ</p>
+<p>ভোজনের পর ছাতৃ খাইবে না। দন্তদ্বারা</p>
+<p>চকৰ না করিয়া ভোছন করিবে না। শরীর করিবে না। নিরুষ্টদিগের উপাসনা করিবে না। বক্ত রুচির অন্তসরণ করিবে না। অতি</p>
+<p>বক্র ভাবে রাখিয়া হাঁচিবে না, ভোজন সাহস, অতি নিদ্রা, অতি জাগরণ, অতি</p>
+<p>করিবে না বা শয়ন করিবে না। মল মত্রের ন্ধান, অতি পান ও অতি ডোজন করিবে</p>
+<p>বেগ হইলে উহা পরিত্যাগ না করিয়া অন্ত না। উদ্ধজাতু হইয়া অধিকক্ষণ থাকিবে না।</p>
+<p>কার্য্য করিবে না। পথে প্রস্রাব করিবে না। मर्श मः ही ७ भन्नी छन्दर निकटे थांकिरव नां।</p>
+<p>রক্তম্বলা, আতুরা, অপবিত্রা ও অন্যকামা</p>
+<p>স্ত্রীতে গমন করিবে না। পরস্ত্রীতে গমন পর্ব বায়, সন্মথ রৌস্ত. হিম ও অতি বায়</p>
+<p>করিবে না। প্রভাতে ও মন্ধ্যাকালে স্ত্রীগমন পরিচার করিবে। বলহ করিবে না। শ্রান্তি</p>
+<p>করিবে না। ইন্দ্রিয়ের বশ হটবে না। ও ঘর্ষের নিরুত্তি না হইলে স্নান করিবে না।</p>
+<p>চঞ্চল মনকে অধিক চঞ্চল করিবে না। বৃদ্ধি অকাচা কাপডে মাথা মুছিবে না। অকাচা</p>
+<p>ও ইন্দিয়দিগকে অধিক ভারগ্রস্ত করিবে কাপত পরিধান করিবে না। রত, স্বত, পজা দ্রেরা, মাঙ্গলা দ্রেরাও পুষ্প ম্পার্শ না</p>
+<p>না। অতার দীর্ঘ স্ত্রী হইবে না। ক্রোধ করিয়া বাহির হইবে না। হন্তে রত্ন ধারণ</p>
+<p>ও হর্ষ হইলেই তদরুসারে কার্য্য করিবে না।</p>
+<p>वक्रार्ग, छान, मान, रेमजी, कांक्रभा ७ इर्याद- না করিয়া, অস্নাত হইয়া,বস্তত্যাগ না করিয়া,</p>
+<p>পাদন দারা শান্তিপরায়ণ হইবে ৷” ইহা ভিন্ন জপ না করিয়া, হোম না করিয়া, দেবতা-</p>
+<p>চরকে সদুবন্ত অধ্যায়ে আরও অনেক উপদেশ দিগকে নিবেদন না করিয়া, পিতৃ, গুরু ও</p>
+<p>বর্ণিত আছে, আমরা প্রবন্ধ বিস্তুতির ভয়ে উপাসিতদিগকে দান না করিয়া, পবিত্র গন্ধ</p>
+<p>যে গুলি বিশেষ প্রয়োজনীয়- তাহাই সংক্ষেপ দ্রুবা ও মাল্য পরিধান না করিয়া, পাণি, পাদ</p>
+<p>করিয়া উদ্ধ ত করিলাম। ও বদন প্রকালন না করিয়া, শুদ্ধ মুখ ও উত্তর</p>
+<p>এই উপদেশের পরে ত্রিবিধ এষণার মধ না হইয়া ভক্ষণ করিবে না। অপমানিত,</p>
+<p>উপদেশ। এষণা শব্দের অর্থ চেষ্টা বা অভক্ত, অশিষ্ট, অশুচি ও ক্ষৃধিত পরিচরের</p>
+<p>অম্বেষণ। পুরুষের উচিত যে, মন, বৃদ্ধি, সমীপস্থ হইয়া, অমেধ্য ভোজন পাত্রে, অকালে, অস্থানে, আপন প্রভৃতি জনপূর্ণ</p>
+<p>পৌরুষ ও পরাক্রম অব্যাহত রাখেন এবং স্থানে ভোজন করিবে না। অগ্নিকে ভোজ-</p>
+<p>ইহ-পরলোকে মঙ্গলাথী হইয়া তিনটি এষণার নাগ্রভাগ না দিয়া, অরকে প্রোক্ষণ জলমারা</p>
+<p>অন্থসরণ করেন। ঐ তিনটি এষণার নাম প্রোকিত ও মন্ত্রদারা অভিমন্ত্রিত না করিয়া</p>
+<p>लोटिगेयगा, धटेनयगा ७ शांतरलाटिकयगा ।</p>
+<p>ইহার মধ্যে প্রাণৈষণা বা প্রাণ রক্ষার চেষ্টা ভোজন করিরে না।</p>
+<p>শত্রুর আনীত</p>
+<p>সর্বাগ্রে অনুসরণীয়। এই জন্ম স্বস্থ ব্যক্তির অর ভোজন করিবে না। গুঙ বা বাসি অর ৭ম বর্ষ, ২য় সংখ্যা]</p>
+<p>চরকের চিকিৎস।। উচিত স্বাস্থ্যের অন্থপালন করা এবং পীড়ি-</p>
+<p>ও মানস। যে সকল রোগ শরীরস্থ বায়, তের উচিত পীড়ার শান্তিবিধান করা। ইহার</p>
+<p>পিত্ত ও কফ বশতঃ উৎপন্ন হয় তাহারা নিজ পরই দ্বিতীয় এষণা বা ধনৈষণার চেষ্টা করা</p>
+<p>রোগ মধ্যে গণ্য। ভূত, বিষ, বায়ু, অগ্নি ও कर्खवा। कांद्रग धन ना थाकिल भाभी इटेटा</p>
+<p>প্রহারাদি হইতে যে সকল রোগ উৎপন্ন হয় হয় ও দীর্ঘায় লাভ ঘটে না। তাহার পর</p>
+<p>তাহারা আগস্ত রোগ। আর প্রিয় বস্তুর তৃতীয় এষণা বা পারলোকৈষণার অন্থসরণ</p>
+<p>অলাভ ও অপ্রিয় বন্ধর সমাগম হইতে মানস করিতে হয়। ইহলোক হইতে চ্যুত হইলে</p>
+<p>রোগ উৎপন্ন হয়। রোগস্থান বা রোগ মার্গ পুনব্বার কিরপে উৎপন্ন হইব কিম্বা উৎপন্ন</p>
+<p>তিন প্রকার, শাখা, মন্মাস্থি দন্ধি ও কোষ্ঠ। হইব কিনা এ সম্বন্ধে কাহারও সংশয় থাকিতে</p>
+<p>শাখা শন্দের অর্থ রক্তাদি সপ্তধাতু ও ত্বক। পারে, কিন্তু যুক্তির দ্বারা পণ্ডিতেরা স্থিন</p>
+<p>ইহারাই রোগের বাহু মার্গ। বস্তি, দ্বনয</p>
+<p>ও মন্তক প্রভৃতি মর্শ্বস্থান সকল এবং অস্থি করিয়াছেন, ক্ষিতি, অপ, তেজ, মরুৎ ব্যোম ও আত্মার সমরায় হইতেই গর্ভের উঃপত্তি</p>
+<p>সন্ধি, অস্থি সংযোগ সমূহ মধ্যম রোগ মার্গ। হয়, এবং আত্মার সহিত পরলোকের সম্বন্ধ</p>
+<p>কোঠের অত্যাত্র নাম মহা স্রোতঃ, শরীর আছে। কর্তা ও কারণ—এই উভয়ের</p>
+<p>মধ্য, মহা নিয় ও আম পকাশয়। ইহাই</p>
+<p>হইল আন্তান্তরিক রোগমার্গ। গলগও, যোগেই ক্রিয়া ২য়। রতকম্মের ফল আছে, অক্ত কর্মের ফল নাই। বাজ না থাকিলে</p>
+<p>পोড़का, অপচী, চশ্বকীল, অর্ব্বাদ, অধিমাংস,</p>
+<p>অলসক, কুষ্ঠ রোগ ও ব্যন্থ প্রভৃতি বাহু অন্ধরের উৎপত্তি হয় না। এজন্য পরজন্ম</p>
+<p>রোগ-বাহ্ মার্গজাত। বীসর্প, শোথ, স্বাকার না করিয়া থাকা যায় না। পর-</p>
+<p>ওল, অর্শ,বিহধি প্রভৃতি রোগ শাখান্থসারী। জন্ম স্বীকার করিতে হইলে ধন্মবৃদ্ধি পরায়ণ হইতেই হইবে। পারলোকৈষণা তাহারই</p>
+<p>পক্ষাঘাত, অন্ধগ্ৰহ, অপতানক, আৰ্দ্বিত,</p>
+<p>শোগ, রাজ্যক্ষা অস্থি শুল, সন্ধি শুল, জন্ম অন্তসরণ করা কর্ত্তব্য। চরকের এই</p>
+<p>গুদ অংশাদি রোগ এবং শিয়োগত, দ্বদগত ও তিনটি এখনা যিনি' অন্থসরণ করিতে পারেন,</p>
+<p>বন্তিগত রোগাদি মধ্যম মার্গান্থসারী। তিনি ইংলোকে নীরোগ ও স্বস্ত দেহে দীর্ঘায়</p>
+<p>জরাতিসার, বমি, অলসক, বিস্থচিকা, স্বাস লাভ করিয়া পরলোকে স্বর্গ ভোগ করিতে</p>
+<p>काम, हिका, आनार, छेन्द्र, ७ श्लीरानि द्वांग পারেন ।</p>
+<p>STATISTICS AND AND AND AND AND AND AND AND AND AND</p>
+<p>এবং অন্তন্মার্গজাত বীসর্প, শোথ, গুল্ম, অর্শ চরক বলিয়াছেন,--আহার, স্থনিস্তা ও</p>
+<p>ও বিস্তুখি প্রভৃতিকেও কোষ্ঠ মার্গান্থনারী ইন্দ্রিয় দমন – এই তিনটি শরীরের উপস্তম্ভ বা</p>
+<p>রোগ বলা যায়। ইহাদের চিকিৎসার জন্ত ধারক। এই তিনটি উপস্তম্ভ যুক্তি পূর্বক</p>
+<p>চরক ৩ প্রকার ঔষধের উল্লেখ করিয়াছেন-- ব্যবহাত হইলে আয়ু শেষ না হওয়া পৰ্যান্ত</p>
+<p>দৈব ব্যপাশ্রয়, যুক্তি ব্যপাশ্রয় ও সত্তবিজয়। শরীরে বল-বর্গের উপচয় হয়। এই কারণের</p>
+<p>মন্ত, ওষধিধারণ, রত্ন ধারণ, মঙ্গলাচরণ অভিত বাবহারই রোগ। এই রোগ আবার</p>
+<p>এবং বলিপুজা-হোম-নিয়ম-প্লায়ন্চিত্ত উপৰা সাধারণত: তিন ভাগে বিভক্ত, নিজ, আগস্ত</p>
+<p>আয়ুর্কেন – কার্ত্তিক।</p>
+<p>িম বর্ষ, ২য় সংখ্যা</p>
+<p>শারীরিক যন্ত্র সমূহের ক্রিয়া নির্ব্বাহিত হয়, স্বস্তায়ন প্রনিপাত-তীর্থ যাত্রাদিকে দৈব ব্যপাশ্রয়, যুক্তি পূর্বাক পথ্য ও ঔষধ যোজনার</p>
+<p>তাহারই নাম বায়। পিত অল স্বেহযুক্ত,</p>
+<p>উফ, দাহকত্ব প্রভৃতি তীক্ষ গুণ যুক্ত, দ্রব, নাম যুক্তি ব্যাপাশ্রয়, আর অহিত বিষয় হইতে মনকে সংযত করায় নাম বা শান্তির নাম</p>
+<p>অন্ন সারক স্বভাব এবং কটু। লেমা গুরু,</p>
+<p>শীতল, মৃত, স্নিগ্ধ, মধুর, স্থির, ও পিচ্ছিল। সত্ত বিজয়। বায়, পিত্ত, কফ কুপিত হইলে</p>
+<p>এই তিনটির বিক্ততি-বৈষম্যই সকল রোগের শরীরে যে সকল রোগ হয়, তাহাদের প্রতি- কারার্থ যে সকল ঔষধের প্রযোজন তাহাও</p>
+<p>নিদান। ইহাদিগের</p>
+<p>মধ্যে</p>
+<p>আবার তিবিধ। অন্তর্মার্জন, বহির্মার্জন ও শস্ত্র</p>
+<p>বায়ুই প্রধান, কারণ বায়ুর বিরুতি ভিন্ন প্রণিধান। যে সকল ওষধ শরীর মধ্যে</p>
+<p>কোনে৷ প্রকার ব্যাধিরই উৎপত্তি হইতে প্রবিষ্ট হইয়া আহারজাত ব্যাধি সকলকে</p>
+<p>পারে না। এক কথায় সকল প্রকার</p>
+<p>রোগকেই বাতব্যাধির মধ্যে ধরা যাইতে নষ্ট করে, তাহাদের নাম অন্তর্মার্জন, যে সকল ঔষধ স্পর্শনেন্দ্রিয়কে আশ্রয় করিয়া অভ্যস্থ;</p>
+<p>পারে। উহাহরণ স্বরূপ বলা যাইতে পারে,</p>
+<p>আমাশয়ন্থ বায়ু কুপিত হইলে ষেদ, প্রবেগ, পরিষেক ও উদ্বর্ত্তন প্রভৃতি সহ</p>
+<p>জনয়.</p>
+<p>নাভি, পার্শ, উদরে শুল, তৃষ্ণা, উদগার রোগ নষ্ট করে-তাহাদের নাম বহি: পরিমার্শার্জন। আর শস্ত্র দ্বারা চেদন, ভেদন,</p>
+<p>বিহুচিকা, কাস, কণ্ঠ শোষ ও খাস উপস্থিত यकन, विषांत्रग, लिथन, उँ९ भार्टन, शृष्ट्रन,</p>
+<p>হয়। এই সকল রোগের চিকিৎসা সীবন, এষণ এবং ক্ষার ও জ্বলৌকাদিগকে</p>
+<p>প্রথমত: রুক্ষ স্বেদ ও পরে স্নিগ্ধ স্বেদ। কারণ শস্ত্র প্রণিধান কছে। চিকিৎসা কার্য্যে এই</p>
+<p>আমাশয় কফের স্থান, বায় উহাতে আগত</p>
+<p>প্রকার চিকিৎসাই প্রয়োজনীয়।</p>
+<p>মাত্র। পকাশয়ন্থ বায় কুপিত হইলে তিন চরকে শস্ত্রছারা চিকিৎসার বিষয় বর্ণিত না</p>
+<p>अब कूजन, भूल, आहिान, मूबकुक् , भूतीयकृष्ट, হইলেও ত্রিকালজ্ঞ আর্য্যশ্ববির গবেষণা এই</p>
+<p>আনাহ, ত্রিক বেদনা এবং কর্ণ প্রভৃতির</p>
+<p>শক্তি লোপ হইয়া থাকে। কোষ্ঠান্সিত বায়ু সকল কথায় কিরপ ভাবে উল্লিখিত হইয়াছে তাহা ভাবিলে বিশ্বয়ে পুলকিত হইতে হয়।</p>
+<p>কুপিত হইলে মৃত্র-বিষ্ঠার বিৰন্ধ, ব্রধ্ন, জন্তোগ ধীমান, বৈরাগ্যপরায়ণ রুষ্ণাত্রেয় এষণা,</p>
+<p>গুলা, অর্শ ও পার্শশল, হইয়া থাকে। আমাশয় উপস্তম্ভ, বল, কারণ, রোগ, রোগমার্গ, বৈছ</p>
+<p>গ্রহণী, অস্ত্র, মুত্রাশয়, রক্তাশয়, জনয় উন্সুক এবং ঔষধ এই আটটি বিষয়ের প্রত্যেকটিকে</p>
+<p>ও ফুসফুস ইহাদিগের নাম কোষ। অকস্থ তিন তিন ভাগে বিভক্ত করিয়া যে উপদেশ</p>
+<p>বায়ু কুপিত হইলে ত্বক, কৃষ্ণ, কৃটিত, দিয়াছিলেন, তাহারই উপর চিকিৎসায়</p>
+<p>হুগ্ন, রুঞ্চ ও তোদ যুক্ত এবং আতত ডিভি প্রতিষ্ঠিত।</p>
+<p>ও রক্তবর্ণ হয়। বায়ু রক্তগত হইলে তীব্র বায়ু, পিন্তু, কফের বিচার নির্ণয়ই চরকের</p>
+<p>বেদনা, সন্তাপ, বৈবর্ণ, রুশতা, অক্লচি, গাত্রে প্রধান চিকিৎসা। ইহাদিগের</p>
+<p>অরুংষি নামক ত্রণ সমূহের উদয় এবং</p>
+<p>পরিচয়ে এক কথায় যে শক্তির ঘারা ইন্দ্রিয় ক্রিয়া ও</p>
+<p>ভোজনের পর শরীরের স্তর্কতা হইয়া থাকে।</p>
+<p>চরকের চিকিৎসা। ৭ম বর্ষ, ২য় সংখ্যা]</p>
+<p>ধাবণ করে, সেইরপ বায়ু, পিন্ত ও কক মাংস মেদোগত বায়ু কুপিত হইলে অঙ্গ</p>
+<p>দুষিত হইলে দেহকে পৌড়ন ও অবিকৃত সমূহের গুরুতা এবং দণ্ডাঘাত বা মুষ্ট্যাঘাতের</p>
+<p>থাকিলে দেহকে ধারণ করে। এই বায়, বেদনার আয় বেদনা উপস্থিত হয়, ইহা ভিন্ন অত্যন্ত শূল ও প্রমবোধ হইয়া থাকে।</p>
+<p>পিত্ত, কফের প্রধান আশ্রয় মান্থযের বস্তি, মজ্জাগত ও অস্থিগত বায়ু কুপিত হইলে</p>
+<p>হাদয় ও মুদ্ধা। অতএব চরকের মতে</p>
+<p>চিকিৎসা করিতে হইলে স্থান সম্বন্ধ অগ্রে अन्ति ७ भर्त ममुटहत (छन, म क्रम्न, माश्म ७</p>
+<p>বুঝিতে হুইবে। এই স্থান সম্বন্ধ বুঝিয়া সাথ্য ক্ষয়, অনিদ্রা ও সতত বেদনা হয়। তক্ত সহ</p>
+<p>ও অসাত্ম বিচারপুর্বক যিনি চিকিৎসা বায়ু কুপিত হুইলে শুক্র ও গর্ড শাঘ্র শাব্র</p>
+<p>করিতে সক্ষম তিনেই চিকিৎসা ক্ষেত্রে মুক্ত হয় বা বন্ধ হইয়া থাকে, ইহা গুরু ও</p>
+<p>যশস্বা হইয়া থাকেন। সাত্মাও অসাত্মোর গর্ত—উভয়েরই বিকার উপস্থিত করে।</p>
+<p>বিচার বিষয়ে জ্ঞান না থাকিলেও চিকিৎসা স্নায়গত বায়ুর প্রকোপে পক্ষাঘাত রোগ</p>
+<p>করা যায় না। বায়ু, পিত্ত ও কফ পর- উৎপন্ন হয়। ধহুটকারও এইরপ বায়ুর</p>
+<p>ম্পর বিরুদ্ধ হইলেও পরস্পরকে সাত্ম বিকৃতির কল। শিরাগত বায়ুর প্রকোপে শরীরে অল্প বেদনাযুক্ত শোথ, শরীর শুষ্ক</p>
+<p>বলিয়া পরস্পিরকে নষ্ট করে না। এ কথার</p>
+<p>প্রমাণ, সপরিষ অত্তের শরীরে প্রাণঘাতী ও স্পন্দিত হইয়া থাকে এবং শিরা সকল স্থপ্ত</p>
+<p>হইলেও উহা সর্পের সান্ম বলিয়া সপঁৰে ও তন্থ বা স্থল হইয়া থাকে। সন্ধিন্থলে বাত</p>
+<p>নষ্ট করে না। ফল কথা ধাতুর বৈষম্যই রোগ পুর্গদ্বতির ক্যায় স্পর্শ বিশিষ্ট শোথের উৎপত্তি</p>
+<p>এবং সমধাতু দিগের স্থিরতা সম্পাদনের সন্ধিগত বায়ুর প্রকোপের পরিণাম।</p>
+<p>জন্মই চিকিৎসার প্রয়োজন। চিকিৎসা কুশল আমবাত রোগ এইরপ বায়ু বিরুতির ফলে</p>
+<p>বৈন্ত ইহা বিবেচনা করিয়া রোগীর রোগ- হইয়া থাকে। ফল কথা দেহে সকল</p>
+<p>ষম্ভণা নিবারণের চেষ্টা করিবেন---ইহাই প্রকার রোগের উপত্তির কারণই বায়ুর</p>
+<p>মহর্ষি পুনর্বান্থর সার উপদেশ। বিক্বতি। ধাতুক্ষয় হেতু বা মার্গরোধ</p>
+<p>চরকে সকল রোগের নাম ও লক্ষণ হেতু বায়ু কুপিত হইয়া থাকে। বায়ু, পিত্ত</p>
+<p>বলিয়া সকল রোগের বিশেষ বিবরণ বিশন ও কফ দেহের সর্বা স্রোতেরই অনুসরণ</p>
+<p>ভাবে বর্ণিত হয় নাই। যে সমস্ত রোপের করিয়া দেহকে রক্ষা করিতেছে। বায় কুপিত হইয়া কফ ও পিত্তকে বহন করিয়া</p>
+<p>কথা বিশদভাবে উল্লিখিত হয় নাই-- ব্রোতঃ সমূহের মধ্যে ধখন আঞ্চিপ্ত করে,</p>
+<p>চিকিৎসক ৰায়ু, পিন্ত, কফের লক্ষণ লোখয়া তৎকালে বায়ুর সঞ্চারণ পথ পিত্ত ও কফ</p>
+<p>যুক্তি পুৰ্বক সেই সকল রোগের চিকিৎসা কর্ত্তক আরুত হওয়াতে রুনাদি ধাতু সকল</p>
+<p>করিবেন, ইহাও পুনর্বান্থর উপদেশ। বথা শুক হইয়া রোগ সকল উৎপন্ন করে। যেমন</p>
+<p>রোগা যে ২প্যত্র নোদিষ্টা বহুতারাম রপতঃ। ইহ জগতে বায়, হয় ও চন্দ্র বিষ্ণুত হইলে</p>
+<p>তেষামপ্যেতদেব স্তান্দোষাদীন বাঁক্য ভেষজম।</p>
+<p>চরক চিকিংস্থাঃ ১৯৬ জোঃ জগৎ পীড়িত ও অবিষ্ণুত থাকিলে জগৎ</p>
+<p>কাৰিক-</p>
+<p>াণম বর্ষ, ২য় সংখ্যা</p>
+<p>আয়ুৰ্বেদ – কাৰ্ত্তিক।</p>
+<p>রোগের চিকিৎসা বিরুত না থাকিলেও এই কথা বলিয়া চরক চিকিৎসার ইন্সিত করিয়াছেন,—“মুখ হুইতে আমাশয় পর্য্যস্ত,</p>
+<p>লক্ষণ দুষ্টে তাহার চিকিৎসা হইতে পারে। নাসিকা হইতে মন্তক পৰ্য্যস্ত এবং মলমার</p>
+<p>এ স্থলে উদাহরণ স্বরপ ডাক্তারি এসিয়াটক</p>
+<p>কলেরার নাম উল্লেখ করা যাইতে পারে। হইতে উর্দ্ধসীমা পর্যন্ত যে সকল রোগ</p>
+<p>এসিয়াটিক কলেরার আয়ুর্ব্বেদীয় নাম, আশ্রায় করে, সেই সকল আভ্যন্তর রোগকে</p>
+<p>বিহুচিকা। এই বিহুচিকার চিকিৎসা চরকে শ্বষধের আভ্যন্তর প্রয়োগ দারা শীঘ্র অথচ</p>
+<p>বর্ণিত হয় নাই-কিন্ধ ইহার লক্ষণগুলি যদি উত্তমরূপে হরণ করা যায়। শরীরের বাহ্ প্রদেশে যে সকল বীসর্প ও পিড়কাদি হয়,</p>
+<p>মিলাইয়া লওয়া যায়, তাহা হইলে চরকের</p>
+<p>মতে ইহার চিকিৎসা অতি সহজে করিতে স্থান বুঝিয়া প্রলেপাদির প্রযোগে তাহাদের</p>
+<p>পারা যায়। এসিয়াটিক কলেরায়— বিশেষরূপ প্রশমন হইয়া থাকে, ইত্যাদি।</p>
+<p>১। বিষ্ঠার বর্ণ আমানির ক্রায় সাদা। চরকের চিকিৎসা স্থানে সকল রোগের উল্লেখ</p>
+<p>চরকের মতে ইহা শ্লেম্বার লক্ষণ। না থাকিলেও চরকের আছম্ভ পাঠ করিলে কোনো রোগের চিকিৎসাই চরকে বাদ</p>
+<p>২। হঠাৎ বলক্ষয়। চরকে ইহা বায় পড়ে নাই বুঝিতে পারা যায়। ক্রিমি,</p>
+<p>প্রকোপের লক্ষণ।</p>
+<p>৩। সর্বাঙ্গ শীতল। চরকে ইহা বাত বিস্থচিকা, অলসক ও বিলম্বিকা রোগের নিদান ও ঔষধ বিমান স্থানের অষ্টমা</p>
+<p>শ্লেমাও পিত্তের লক্ষণ। ধ্যায়ে, ভগন্দর, গণ্ডমালা, স্ফোটক, প্রভৃতি</p>
+<p>৪। খালধরা। ইহা বায় প্রকোপের শোখেহিধ্যায়ে, শূল রোগের সংখ্যা প্রভাতর</p>
+<p>লক্ষণ। নির্দেশ গ্রহণী রোগাধিকারে এবং বাত</p>
+<p>দমিয়া যাওয়া।</p>
+<p>নাড়ী</p>
+<p>বায় ব্যাধির পরিচ্ছেদে বিশেষ ভাবে বর্ণিত</p>
+<p>প্রকোপের লক্ষণ। হইয়াছে। অমপিত-চরকে গ্রহণীরোগের</p>
+<p>৬। অনবরত ও অসহাতৃফা। বায়ু অন্তর্নিবিষ্ট। গভিগী, বালক, প্রস্থতি ও ধাত্রীর</p>
+<p>প্রকোপের লক্ষণ। চিকিৎসা-শারীর স্থানের অষ্টম অধ্যায়ে</p>
+<p>৭। অন্তর্দাহ ও অঙ্গ বিক্ষেপ। বাত বিরুত। ব্রুল্রোগ মুত্রায়াত এবং যে সকল</p>
+<p>প্লেম্ম প্রকোপের লক্ষণ। শিরোরোগের কথা যথাস্থানে বিব্রুত হয় নাই</p>
+<p>৮। শ্রাব বর্ণ।--বায়ু প্রকোপের লক্ষণ। -- জাহা বায়ু রোগ ও সিদ্ধি স্থানের নবম</p>
+<p>সর্বান্ধে</p>
+<p>श्रुठोड्डन्दर (बनना। অধ্যায়ে উপদিষ্ট। স্থতরাং চরকে সকল</p>
+<p>বায়ু প্রকোপের লক্ষণ। রোগের চিকিৎসাই যে বিবৃত হইয়াছে, তাহা</p>
+<p>১০। শিরঃ শূল। বায়ুবা বাত স্লেমা উত্তম বৃদ্ধি ব্যক্তিদিগের বুঝিতে কট হয় না।</p>
+<p>প্রকোপের লক্ষণ। চরক বলিয়াছেন, বাতিক, পৈত্তিক ও</p>
+<p>১১। চল্দু মগ্ন। বায় প্রকোপের লক্ষণ। লৈত্মিক ভেদে সৰুল রোগের চিকিৎসাই</p>
+<p>ঁ&gt;২। শ্বরভন্গ। বায়ু বা বাত শ্লেমার তিন প্রকার, অতএব চিকিৎসা স্থানে কোনো aco19.1</p>
+<p><em>Scan pages 38–47 of the <a href="https://www.indianculture.gov.in/rare-books/title=আয়ুর্ব্বেদ:_আর্য_চিকিৎসা_বিজ্ঞান_ও_স্বাস্থ্যরক্.../nid=2653586">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p38-1">
+<p>ও মন অন্থপহত রাখিতে না পারিলেই</p>
+<p>সংক্ষিপ্ত</p>
+<p>ইতিহাসের এক</p>
+<p>অধ্যায় রোগের আক্রমণ হইয়া থাকে। দেহীগণ</p>
+<p>মাত্র। যখন ইন্দ্রিয় ও মন অন্থপহত রাখিতে সমর্থ</p>
+<p>বিশ্ব সংসারে আয়ুর্বেদ প্রচারের অস্ত&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>শাস্ত্রই নির্দ্ধেশ করিয়াছেন, কিন্তু প্রাণীজগতে</p>
+<p>এক পক্ষের মধ্যে তিন বার কেশ, শ্বঞ্স, লোম&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. বিবিধ প্রসঙ্গ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. বিবিধ প্রসঙ্গ
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. শিশুচর্যা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. শিশুচর্যা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

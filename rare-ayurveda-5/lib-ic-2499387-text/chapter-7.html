@@ -1,0 +1,795 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2499387-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>शुद्धिपत्रम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+शुद्धिपत्रम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">सिद्धमन्त्रः (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धमन्त्रः केशवविरचितः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धमन्त्रः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+समर्पणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+विज्ञापनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धमन्त्रान्तर्गतविषयानुकमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+वातन्नत्वादिनिर्णयान्तर्गतविषयानुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+शुद्धिपत्रम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+शुद्धिपत्रम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धिपत्रम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ नारायणभिषक्कृतो वातघ्रत्वादिनिर्णयः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+शुद्धिपत्रम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">शुद्धिपत्रम्<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">शुद्धिपत्रम्<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>Indira Gandhi National</p>
+<p>श्रीः</p>
+<p>सिद्धमन्त्रप्रकाशाख्यव्यास्यया समुलसित.</p>
+<p>सिद्धमन्त्रः</p>
+<p>आयुर्वेदसुधाम्भोधिसारसारणिका गिरः ॥</p>
+<p>उछासितौषधयामा जयन्त्यमृतजन्मनः ॥ १ ॥</p>
+<p>अरोग्यवैद्यनाथाभ्यां नमः सत्वादिसधना ॥</p>
+<p>मातापितुभ्यां दातृभ्यामायुः सुखहितामृतम् ॥ १ ॥</p>
+<p>येनोचारितमात्रेण पुरः स्फुरति मेषजम्॥</p>
+<p>सोयं चिकित्सकप्रीत्ये सिद्धमन्त्रः प्रकाश्यते ॥२॥</p>
+<p>ग्रन्थारम्भे जन्थकृद्भीष्टसिद्धये स्वेष्टदेवतामभिष्टौति-आयुर्वे- बत्यादि । जयान्ति सवोंत्कर्षेण वर्तन्ते । काः? गिरः वाचः । कस्य अमृतजन्मनः,अमृतं पीय्षं जन्म उत्पत्तिस्थानं यस्य सःअमृतजन्मा तस्य; अमृताज्जन्मेति वा । अमृतजन्मशब्देन धन्वन्तरिः; सुरामुरैर्म- ध्यमानस्यामृतसमुद्रस्य गर्भाद्मृतकल्शमादाय धन्वतरिरूपेण परमेश्वरः मादुर्बभूवेतीइ श्रूयते । कथंभूता गिरः ? आयुरित्या- दि । आयुर्वेद एव सुधाम्भोधिः अमृतसमुद्रस्तस्य सारो मन्यनाद- नाप्त इत्यर्थः; स चायुर्वेद्रपक्षेऽभिघेयविश्वेषः, सुधाम्भोधिपक्षे सुधा, तस्य सारणिकाः सार्यन्ते केदारं मति पानीयमाभिरिति सारि- ग्यः कुल्येति प्रसिद्धाः, स्वाार्थे कप्रत्ययः, गीर्भिः प्रतिपुरुषमायुवेद आनीयते । छेषेण रूपकं निर्वहति-उल्लासितौषघग्रामा इति । तत्र गीःपक्षे औषधानि रोगनाः पदार्थाः, एषां ग्रामः सम्दः, उछा- सितः त्रकटीकृतः औषधग्राम आभिरिति; सारणिकापक्षे औ- षधयः फल्पाकान्तास्तासां समूह औषघं, 'तस्य समूह'इत्यण्, ग्रामः पत्तनादयः, उछासितं पत्रपुष्पादिसम्पत्या रम्यतां नीतं औ- षधं येषु ग्रामेष्वाभिरिति उल्लासितौषधग्रामाः । ‘औषध्यों जाति- मात्रे स्युरजातौ सर्वमौषधम् ' इत्याषध्याषधश्वद्यार्विश्वेषः । आ- युर्वेदोपदेशमशमितसमस्तातङ्ो धन्वन्तरिरेव सर्वोत्कर्षेण वर्तत इति बाक्यार्थः ॥ १ ॥</p>
+<p>ग्रन्थरसंग्रथ्यतेऽत्यल्पः सिद्धमन्त्राव्हयो मया ॥</p>
+<p>वैद्याः सुखेन द्राग् द्रव्यशक्तितत्त्वं विदन्त्वतः॥शा</p>
+<p>अथ समयोजनमभिधेयमभिधत्ते-ग्रन्थ इत्यादि।संग्रथ्यते सम्यक् विरच्यते । केन? मया । कः? प्रन्थः प्रबन्धः । कथम्भूतः? अत्यल्पः अतिसंक्षिप्तः । किनाम? सिद्धमन्त्राव्हयः सिद्धमन्त्र इत्याव्हयो- इभिधा यस्य सः तथा; सा चाभिधा सिद्धमन्त्रवद्रल्पायाससा- क्ष्यत्वाइ हु फल्रमदत्वाच यथार्था । प्राचनिषु अन्येषु सत्मु कुतोऽयं ग्रन्थः क्रियते! इत्याइ-वैद्या इत्यादि । अतो हेतोः यदनेन वि- इन्त, के? वैद्याः भिषजः । किं? द्रव्यशक्तितच्वं द्रव्याण्यौषधानि, तेषां शक्तिः रोगापनयनसामर्थ्यं, तस्य तत्त्वं निरुपाधिकरूपम् । क्यं? सुखेन अनायासेन; तथा द्राक् श्रीमं; यद्यपि पाचीनैग्रेन्ये- हेन्ययक्तिर्ज्ञायते तथापि न सुखेन, तथा न द्राक्, नापि तत्त्वतः, इत्यर्थ कियते ॥ २ ॥</p>
+<p>रसवीर्यविपाकेई द्रव्यशक्तिर्विविच्यते ॥ कोपे शमे वा दोषाणां साऽत्र स्पष्टा न तेन ते।।३।।</p>
+<p>ननु माचीनेषु ग्रन्थेषु रसवीर्यविवेकपूर्वको द्रव्यञ्चक्तिविवेकः कृतः, इह तुर्कयं न तथेत्यतआइ-रसेत्यादि । हि यस्माद्र- सादिभिईव्यशक्तिर्विचिच्यते, नतु रसादिविवेक एव फडम्। क विषये द्रव्यश्किः? दोषाणां कोपे शमे वा । दोषाः वातपत्त- स्मिन् अन्ये स्पष्टा बन्दोपात्ता, नत्वन्यप्रन्थवद्रसादिभिरनुमेया। तेन स्पष्टाभिधानेन हेतुना ते रसादयोऽत्र नोक्ताः; अथवा तेन म्पष्टद्रव्यज्ञक्तर्यनुमितत्वेन हेतुना नोक्ताः । यथा अन्यत्र रसा- दिभिरनुका द्रव्यशक्तयोऽनुपीयन्ते, तयात्र द्रव्यशकिभिरनुका रसादयोऽनुमीयेरन् । तथाहि,-'वृाद्धः समानैः सर्वेषां विपरीते. विपर्ययः'-इति वचनात् यद्रव्यं येन दोषेण रसवीर्यविपाकैः समानं तत्व तत्कोपनं,विपरीतं शमनम् । तथा च पयोगाभिमतं क्षीरादि कफकोपनं भवितुमईति, रसवीर्यविपाकैः समानधर्मत्वात् । यद्रव्यं येन दोषेण समानधर्मे तत्तरकोपनं; यथा वातसमानधर्मक काणितं वातकोपनमिति । तत्र रसो रसनाग्राह्यो गुणः । स च बड्विधः । यदाह चरकः,- ‘ रसनार्थो रसस्तस्य द्रव्यमापः सितिस्तथा। निर्वृत्तौ च विशेषे च भन्ययाः खादयस्त्रयः ॥ स्वादुरम्लोथ लवणः कटुकस्तिक एव च । कषायश्रेति षट्कोयं रसानां संग्रहः स्मृतः-' इति । वीर्यं द्रव्यकर्तृके कर्माणे करण- भूतो द्रव्यगुणः, तचाष्टविधं, यदाइ चरकः,- ‘ तीक्ष्णं रूझं छघु सिग्धं मृदूष्णं गुरु शीतलम् । वीर्यमष्टविधं केचित् केचिद्विविधमा- स्रिताः ॥ भीतोष्णमिति वीर्ये तु कियते येन या किया। नावीर्य कुरुते किंचित सवां वीर्यकुता हि सा '-इति । रसस्य साधकत्वात् विपाकस्य साधकतरत्वाक करणत्वं, साधकतमं हि करणम् । वीर्ये च साधकतमं, ‘रसं विपाकस्तौ वीर्यं प्रभावस्तान् व्यपोहाति । बलसाम्ये रसादीनामिति नैसर्गिकं वळं '-इति वचनात् । यत्र पतिकूले तदुपमदें न यस्य करणत्वं तत्रानुकलेपि तस्यैव इतरस्य सहा- यमात्रत्वम् । प्रभावस्य त्वसाध्यकरणद्रव्यष्ठक्षणातिरिक्तलक्षण-<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup> परम् । गुणान्तरेण वीयेंण प्रभावेन च किंचन ॥ यदाइव्ये रसादीनां बलवन्धेन वर्तते । अभिभूयेतरांस्तत्तत् कारणत्वं प्रपचते-' इति । तदौपाधिकबलविषयं, स्वाभाविकबल्स्य "रसं विपाकस्तौ वीर्य प्रभावस्तान् व्यपाइति-" इत्यादिनो- क्तत्वात् । औषाधिकेन बरुेन द्रव्यकर्तृके कर्मणि न गुणान्तरस्य कर्तुत्वं; तत्र शुपाधिः कर्ता, गुणान्तरस्य तु स्थूलसूक्ष्मादेः शुक्रकृष्णादिवदमयोजकत्वादविवक्षेति रसवीर्यविपाका- ख्यगुणत्रयवादिनां मतम् । विपाकः सर्वद्रव्यसाधारणाहारपाक- त्रयानन्तरपाकजन्मा रसः, स च त्रिविधः । यदाइ वाग्भटः,- 'जाठरेणांग्रिना योगाद्यदुदेति रसान्तरम् । रसानां परिणामान्ते स विपाक इति स्मृतः ॥ त्रिधा विपाको द्रव्यस्य स्वात्रम्लकटुकात्मकः' रति । तत्र ‘ कट्वम्ललवणं पित्तं, स्वाद्वम्ललवणः कफः । कषाय- तिक्तकटुको वायुईष्टोऽनुमानतः॥ पित्तमुष्णं छघु स्निग्धं तीक्षणं,वायु- हिंगो लघुः । रूक्षस्तीक्ष्णः, कफः शीतो गुरुः स्निग्धो मृदुर्मतः ॥ कफपित्तानिलाः पाके स्वाद्रम्लकटुकाः क्रमात्- ' इति दोषाणां रसर्वीयविपाकाः। तस्माद्यदातलं तद्वातेन रसवीर्यविपाकैः समानं, यद्वातन्नं बद्विपरीतमिति निर्णेतुं शक्यम् । ननु ‘ यस्माइष्टो यवः स्वादुर्गेहरप्यानिडमदः । दीपनं ज्ञीतमऽप्याज्यं वसोष्णाप्यामि- सादनी ॥ कटुविंगके पित्तघो मुद्रो माषस्तु पित्तछः । स्वादु. पाकोपि चलकृत स्निग्धोष्णं गुरु फाणितम् ॥ रसे स्वादौ यथा तदनतेान्येण्वापि टइयते । वातलं कफपित्तघमम्लमप्याक्षकं फल्प् ॥ इस्ते द्धि गुर्वेव वन्दि पारेवतं नतु । कपित्थं दाडिमं चाम्छं ग्राहि नामलकीफलम् ॥ कषाया आहिणी शीता धातकी न इरीतको । .....दन्ती रसाचैस्त्तुल्यापि चित्रकस्य विरेचिनी॥ मध्वस्य च मृदीका घृतं क्षीरस्य दीपनम् ॥ कटुः पाके रसे स्नि- ाधो गुरुश्व कफवातजित्। छगुनो वातकफकृत्रच तेरेव यहणैः ॥ मिथो विरुद्धान् वातादीन् छोहिताचा जयन्ति यत् । कुर्वनित यवकाद्याश्च तत्प्रभावविजुम्भितम् ॥ ...... रसेन वीर्येण गुनेव कर्म द्रव्यं विषाकेन च यद्विदध्यात् ॥ सद्योऽन्यथा तत्कु वते मभाषादेतुर्यंतस्तत्र न गोचरोऽस्ति-' इत्यष्टाङ्गसंग्रहोकरीत्या व्यमिचारदर्शनादसदनुमानामिति चेत् ? अन्यत्रापि तुख्यम् । तः द्रव्यशक्तिशब्दोपपत्तिरिति चेत? अत्रापि रसादयः शब्दोपात्ताक ‘स्वाहम्छं नारङ्गं ' ' स्वादु पारेवतं ' 'अम्लं छकुचं' इत्यादि व्यावर्तकल्वेनोपादानान्न मतिज्ञाहानिः। न सर्वेषां न सर्वत्रेदि बेत्? तत्रापि समानम्। किंच तुल्पेऽप्यसमग्राभिषानेऽनुमानानेका- न्तिकत्वे वा अन्यग्रन्थे पदर्थः प्रयासः सा द्रष्यशक्तिरेव निर्णाता, रसादयस्त्वसत्प्रायिकाः, का क्षतिरित्यछमतिवादेन । एतेन दी- वनत्वाद्यदुक्तिदोषोपि निरस्त इति ॥३॥</p>
+<p>ये यत्रोक्ता ग्रणा द्रव्ये ते तस्यावयवेष्वपि ॥</p>
+<p>भेदेष्वपि विकारेष्वप्यपवादाहते मताः ॥ ४ ॥</p>
+<p>इह वद्यमाणगुणाः प्रसिद्धाविक्रतावयविमात्रपर्यवसायिनो माभूवन्त्रित्यतिदेशं करोति-ये इत्यादि । यत्र द्रव्ये मोद्वयाऽदौ बे गुणाः वातमत्वादयः उक्तास्ते न केवलं तस्मित्र ।यविदि समस्त उपयुक्ते भवन्ति, अपितु तस्यावयवेष्वपि मूलत्वक्- पत्रपुष्पफछादिष्वपि; तथा न केवछं प्रथमप्रतीते पाक्प्रसिद्धे बा तस्मिन्, अपितु तस्य भेदेष्वणुमहदीर्घ-इस्व श्वेतर कपीत- पुष्पादिष्वपि; तथा न केवलं तस्मित्रविकृते, अपि तु तस्य विकारेषु स्नेइलेइकाथकल्कादिष्वपि, ते गुणाः अपवादाहते मताः। अपवादो बाधकं, सचात्रोपदिइयते, नद्यतिदेशेन बाधते। यथा कफज्ज्या अपि बदयाः फलं वातनं, पित्तश्चेष्मलेषूपदेशाव कफ्रमं; वातम्रकेष्मछपित्तोदासीनस्यापि पछाण्डोः वातपित्तमके मलेषूपदेशान्न पित्तोदासीनत्वं;वातपित्तन्धे इस्पापीक्षुरसस्य वि- कारः सितोपचा वातपित्तन्न केष्मोदासीनेष्पदेशान केष्मचा। एव सत्यवयवावयविनोस्तालफलतालवृक्षयोः वातपित्तमळेष्मेलपु, सामान्यविशेषयोः काञ्चिकसौवीरयोः कफवातपत्तित्रेषु, मकु- तिविकारयोः सूप्यसूप्यभक्षयोः कफपित्तव्रवातलेषु यद्वचनं, तदितरेभ्योऽवयवविश्रेषविकारेभ्योऽतित्रयार्थं, एवं सर्वत्र न्यायसिदिः ॥ ४ ॥</p>
+<p>वातलं चरको बूते वातमं वष्टि सुश्रुतः ॥</p>
+<p>खारणादिर्वदत्यन्यदित्युक्तेरत्र निर्णयः ॥ ५॥</p>
+<p>इह परस्परविरुद्धानां चरकादिवाक्यानां तट्टीकाकारहरिच- न्द्रादिकुतामेकवाक्यतां विचाये निर्णीतो द्रव्यगुण उक्त इत्याह- वातङमित्यादि । कचिचरकोक्तादन्यत् कचित् मुश्रुतोक्तात् कचिदुभाभ्यां; अन्यच्छब्दो विपरीतवाची, चरकसुश्रुतयोः च- रकखारणाद्याः चरकसुश्रुतखारणादीनां च परस्परविरुदानां द्रव्यशक्तिविषयाणामुक्तीनामत ग्रन्थे निर्णयो निर्णीतार्थवचन- म् । ततु यथाश्चतमतानुवाद् इत्यर्थः । यथा चरकेण मधु बातलमुक्तं, ‘‘वातलं गुरु शीतं च रक्तपित्तकफापहम् । संधातृ च्छेदनं इक्षं कषायं मधुरं मधु-" इति । सुश्रुतेन तु वातमपुक्तं,- “मधु तु मधुरं कवायानुरसं शीतलं रूझं आंग्रेदीपनं वर्ण्यं स्वर्यं छघु सुकुमारं छेखनं ह्वां वाजी- करणं संघानं रोपणं चक्षुव्यं प्रसादनं सूक्ष्ममार्गानुसारि पित्तके- ण्ममेदोमेहहिकाश्वासातिसारच्छार्दतृष्णामूर्छाविषत्रधामनं ।हादिः त्रिदाषग्रमनं तत्तु छघुत्वात् कफ्षं पैच्छित्यान्माधुर्यात्. कपायभावाच वातपित्तमं -" इति । तचात्र ग्रन्थे कफापित्तमवाती- दासीनमभ्ये पठितम् । ननु मधुना वातोदासीनत्वे किं मुड़ा परम्परविरोधपरिहारेण व्याख्यायमाने चरकसुश्चतवाक्ये एव बातोदासीनत्वे हाङ्गीकियमाणे तत्तदुपाधिवंशाद्वातल्वातमत्वे मधुन्युपपचते, तेन विषयभेदाचरकमुश्रुतवाक्ये न विरुध्यते, बातलत्वे राजीकियमाणे वातघोपहितस्य परस्परशकिमतिबन्धा- द्वातोदासीनत्वमेव स्यान्नतु वातकत्वं, ततश्च सुश्रुतवाक्येन विरो- धस्तइवस्थ एव।वातछत्वाभिभवाद्वातमत्वं स्यादिति चेत्रीन,अभि भवे ममाणाभाषात् । सुश्रुती कवातमत्वस्यान्ययानुपपतिरेव ममा- णमिति चेत् ? न, तस्योक्तरीत्याप्युपपत्तेः। उक्तरतिावापे बा- तोदासीनत्वाभिभवाङ्गीकाराम विशेष इति चेत् ? न, औदाः सिन्यस्य भ्रमनत्वकोगकत्वाभावरूपत्वेनामतिग्न्धत्वं हइयते, अभावमुखेन तत्र तत्र तस्य तस्योक्तेः । यथा 'पलाण्डुः कफ करोति नो पित्तं, इति, 'तैलं कफठुन्न च' इत्यादि । तेन वातो- दासीने मभुनि निष्पतिबन्ध उपाधिव्यापारो, वातले तु संप्रतिबन्ध इति महान् विश्वेषः । मिष्पतिषम्ध उपाधिच्यापारे वातलोपहितस्य मधुना वातलत्वे न्यायसिद्धे वचनवैपर्ध्यमि- बि चेत् ? न, असिद्धे ह्यौदासीन्ये न्यायप्रवृत्तिरिति । इह तु तस्मादेव वचनाव न्यायसहक्रतादौदासीन्यसिद्धिः । किंच वात- लत्वं वातमत्वमप्यङ्गीकर्तुं शक्यमित्येष निर्णय एव । तस्मा- छुदं मधुवातोदासीनमित्यभिदितम् । उपाधिमेदाडातळं वातमं चेत्युचितम् । उपाधयश्च मात्रादयः । तथा चाष्टाङ्गसंग्रहे,-"मात्रा- योगकियादेशकाळावस्थादिभेदतः । ततस्ततो यतो दृष्टास्ते ते भावास्तया तया”-इति । नच मात्रादेशकालावस्थावियुक्त- द्रव्यस्यासंभवाच्छुद्रगुणोक्तिरनुप्युक्ता, शुद्रगुणानुसारेण द्युपा- षिकृतो विश्वेषः । तथा हीनमात्रया तिकादिभिर्ग युतं इत्या- गादिना संस्कृतं वा जाङ्गढदेशे वृद्धे वा देहे वर्षांसु वात्मछे जीर्णतायां वाऽवस्थायामनुपयुक्तं वातौदासीनं न वातकं न वा बातं इग्ति, उपाध्यन्तरसहकृतं तु इन्ति । एवमन्यत्राप्यूसम् । तस्मा- समूलमेव मधुनो वातोदासीनत्वम्। अत एव खारणादिनापि बातमं न मोक्तं; तथा च तद्वाक्यं 'कषायानुरसं रुक्षं श्रीतं स्वादु गुणाभिकम् । लेखनं भग्नसंधात् छेदनं विश्वदं गुरु ॥ दाइतृष्णा- विवच्छदिरकपित्तकफापहम् । संग्राहि मवरं इण्यं मासिकं मवर्र मधु”--इति, ये तु सुश्रतवाक्ये 'त्रिदोष शमनं वात पित्त मं रहति च वायोः सइनिर्देवात् 'पित्त छेष्ममेदो मेह' इति कफपित्तयोः पृथाङ्गिनेद्व शासा- स्ट्रवातविषयं सुअतवाक्यमसंसृष्टवातविषयं चरकवाक्यमित्याहः ते न सुश्रुताचार्याभिमायान् षिदुः । पो बयं त्रिदोषसमनमिति सहनिदेंशः स लाघवार्थः, यस्तु वातपित्तमामाति च स माधुर्यस्य हेतोर्मध्ये पठितस्योभयत्रयोजनार्थः, ‘पैछिस्यान्माधुर्यात्क- माद्रातपित्तमं' इति, ‘ माधुर्यात् कषायभावाच क्रमाद्वात विमं' इति। जेज्जटोप्याह,-‘ पैछिल्यात्सौकुमार्याद्वातम, छघुत्वात कपाय- मावाच कफ्रमं, माधुर्यशैत्यादिभिः पित्तहरं' इति त्रिदोषश्रमनं; इध्यमभावाच द्रव्ये परतन्त्रा दि मभाववचवर्तिनो गुणादयः। यस्तु कफापित्तयोः पूथग् निर्देशः स मेहादिविशेषणार्थः, कफपित्तजाने- व मेहादीन् हन्ति न वातजानिति । हेतुप्रत्मनीकस्वादन्यदेव व्याधिमत्यनीकत्वमिति वातव्रत्वेपि न वातजमेहादिमत्वम् । किंच योगवाही वायुरिति कफपित्तघत्वादेव संसृष्टवातघत्वे बिदेऽस्य तत्परत्वे वचनवैयर्थ्यः पञ्चते हि तत्र तत्र योगवाहित्वं वायोः ‘त्रीष्मे त्रायो महत्पत्ते बसन्ते कफमास्तौ। वायोस्तु योगवाहित्वात् बातपिते तु शारादि' इति ।'पवने योगवाहित्वाच्छीतं छेष्मयुते भवेत्। दाहः पित्तयुते' इत्यादि । यत्तु सौद्रादीनां वातलतं दृष्ट्रा ताद्रे- षयं चरकवाक्यं, इतरविषयं सुश्रतवाक्यमित्यादुः, ते हि झासः तत्त्वं न विदुः । न होते मधुसामान्यस्य गुणाः, किं तु माक्षिका- ख्यस्य मधुविश्वेषस्य, खारणादिना स्पष्टीकृतत्वात्, सामान्य- स्य विश्वेषणोऽपसंहारात् । तस्मात्पूर्वेव विषयव्यवस्था, एतेन गौरवलाघवविरोधो निरस्तः । तथा चरकेण वेत्राश्रं वातले प्रठितं “मंड्रपर्णी वेत्राग्रं कुचैला बनतिक्तकम् । कर्कोटकावल्गु- अकं पटोलं शकुलादनी ॥ वृषपत्राणि शार्डिष्टा केवुकं सकटि- छकम् । नाडी कलायगोजिन्हा वार्ताकं तिल्पार्णिका ॥ कुलकं कर्कशं चैवं शाकं पर्पटकं तथा । कफपित्तहरं तिक्तं वावडे कटु पच्यते'-इति । खारणादिना त्रिदोषप्रेषु पठितं ‘चञ्चुर्भसूरि- का पाठा वेत्रामं सुनिषण्णकम्। पत्रशाकं च संग्राहि दोषत्रयहितं छघु'-इति । तद्प्यत्र मधुवनिर्णीय पठितम् । अतएव सुश्रुतेन कफपित्तममेवोक्तं ‘ आटरूषकवेत्रायगुद्वीनिम्वपर्पटाः । कि- राततिकसहितास्तिकाः पित्तकफापहाः'-इति। हरिचन्द्रोप्याह,- "सर्वे तिक्तं बातळमवृष्यमन्यत्र वेत्रामपटोलयोः" इति । तथा सुश्रते वेणुपर्ण्यादीनि तृणधान्यानि पित्तलाम्युक्तानि 'कोरद्षनी गरदयामाकसंतनुवरकोदालमियङुमघूलिकानन्दीमुखीकुरुभिन्द कग्वेधुकग्ररचरकतोदपर्णामुकुग्दवेणुपत्रप्रभृतयस्तृणघान्यविशेषाः इत्णाः कषाया मधुरा रूक्षा कटुविपाकिनः क्षेष्प्रमाः बहुनिष्य- न्दा वातपित्तमकोपनाः-' इति । खारणादिना पित्तघान्युक्तानि वयामाकहस्तित्रयामाकनीवाराणि प्रियङ्गवः । गवेधुकातोद्पणी नादीगर्भातिकोद्रवाः ॥ प्रशान्तिकाम्भःश्यामाको लोहिताः कोर- दूषकाः। चरका घूणपादाश्च कुंभीका सकुकूदकाः॥ कषाया मधुरा ब्सा रक्तपित्तकफापदाः । अवृष्या छघवः भीताः छेदमा वात- कोपनाः'-इत्यादि । तान्यप्यत्र मधुवनिर्णीय कफमवातळपितादो-</p>
+<p>अतएष चरकेण कोरद्षप्यामाकावादौ सीनान्युक्तानि । प्यगुक्त्वा तत्सदृशाम्युक्तानि ‘सकोरद्षः इयामाकः कषायमधुरो लघुः । वातलः कफापित्तमः श्रीतः संत्राहि शोषणः ॥ इस्तित्रयामाक- नीवारतोदपर्णागवेधुकाः । प्रज्ञान्तिकाम्भः झ्यामाको लोहित्याणु- मियङ्गवङ्गः। मुकुन्द्रो झिण्टी गर्मुटी चारूकवरकास्तथा। शिविरोत्क- टजूर्णाहा ज्यामाकसदृशाः गुणैः' इति । सदृशगुणत्वाक्यूनगुणत्वं, उपमेयं खुपमानतोऽपरुष्टं भवति । तेन ज्यामाकः पित्तं इन्ति, इस्तिइयामाकादयस्त इन्त्रमसमर्था इत्यर्थः । कफवातयोरप्येवं म्संग इति चेत्? न, तन्त्रान्तरे वातलल्वकफुझत्वयोरुपदेशात, षपदेशे हातिदेशाहली। एतेनौण्ण्यशैस्याविरोधोऽप्यपास्तः । तथा चरकेण पटोलफल वातघरकं ‘मण्डूकपणीं’ इत्यादि,मुश्रुतेन वातो- दासीनमुक्तं 'कफपित्तहरं हृष्यमुष्णं तिक्तमवातलम् । पटोलं कटुकं पाके इष्यं रोचमदीपनं-' इति, खारणादिना तु वातघमुक्तं 'सरनेहोष्णं छघु स्वादु पाके दोषानुरोमनम् । उष्णं तिक्तं त्रिदा- षमं शाकं निम्बपटोलयोः'-इति। 'पटोलनिम्बं वातमं तिक्तमन्यषु बातलं'-इति । तचात्र खारणादिमतमङ्गीकृत्य त्रिदोषमेषु पठितं; चरकोक्तस्य हि वातलमित्यस्य कुचैलादिभिरन्वयेन स.र्थक्यं पटोलस्य च कफापित्तहादिभिः । अतएव हरिचन्द्रजेज्जटाद्यष्टीका- कारा अपोधृत्य व्यक्तिरेकेण गुणानाहुः । न च सुश्रुतेक्तस्यावात- डमिति शब्दस्य वातम्रमित्यर्थः, विरुद्धार्थत्वात् । यद्यपि बातो दासीनत्ववातघत्वयोः सहानवस्थानल्झणविरोधोऽस्त्येव, तथापि तन्त्रान्तरविरोधभयात्तनात्र व्याख्येयम् । अथवा अवातलशब्देन बातकरणाभाव उच्यते, स च बातमेऽप्यस्तीत्यावराधः। अतएव बाग्भटः,-‘विक्तं कटु च भूषिष्टमवृष्यं वातकोपनम् । ऋते ऽमृतापटो- ळाम्यां गुण्ठीकृष्णारसोनतः'-इति । माधवकारोापे,-'पटोळपत्रं पित्तघं वछी तथ्य कफापदा । फरं त्रिदोषशमनं मूलं चास्त विरेचनं'-इति । कटुस्वादपाकयो रसवदविरोभः । एवमन्येपि विरोधाः शास्त्रसहितेन तर्केण परिहरणीयाः । चरकादीनां त्रया णामेवोपादानमेतत्मणीततन्त्राणां ममाणत्वात् संपूर्णत्वाद् विच्छि. असंपदायत्वादभियुक्तैव्याख्यातत्वाच । अतएव तद्विरुद्धानाः मन्येषामशामाण्यमेव, यथा 'फलं तु पित्तलं तालं सरं' इति वाग्भट- वाक्यस्य 'फछं स्वादु रसे तेषां तालजं गुरु पित्तकृत्' इति सुश्रुतवाक्यविरोधाद; न चान्यन्मूलं, खारणादिरयण्याह,- ‘पनसं नारिकेलं च तालसस्यं च तर्पणम् । स्वादु शीतं गुरु स्निग्धं बंहणं कफशुकलम्'-इति । चरकोपि-' तालसस्यानि सिद्धानि नारिकेलफलानि च। वृंहणस्निधभीतानि बल्यानि मधुराणि च' इति । एतद्विवरणे वाष्पन्द्रोपि 'ताळसस्यानि तालफलानि, सि- द्वानि पकानि, मधुरास्निग्धशीतत्वेन वातपित्तहरत्वे कफकत्त्वं च मन्तव्यं' इति । किंच रस इत्यत्र रसमिति हदित्यत्र कृदित्यः न्यथा प्रहीतुं सुश्रुतवाक्यमेवात्र मूलं संभाव्यते । अतएवात्र तालफलं वातपितमछेष्मलेषु पठितमिति ॥ ५ ॥ वातघ्रमेव यहूव्यं तद्वातं हन्ति केवलम् ॥ सान्यं च केवलावन्यों न इन्ति न करोति च ॥ ६॥ वातघ्रमन्यजननं द्रव्यं यद्धन्ति तचलम् ॥ केवलं केवलो सान्यावन्यो वर्धयते मलो ॥ ७॥ वातघ्रमन्योदासीनं यत्तच्छुद्धानिलापहम् ॥ शुद्धों सान्यों न इन्त्यन्यों न करोतीति सर्वतः।।&lt;।। कफापत्ते त्रिषु हिता वर्गाः सप्ताहितोऽष्टमः ॥ ९॥</p>
+<p>अथ वातमादिसप्तपञ्चाशझेदान् व्यनक्ति-वातममेवेत्यादि। एवकारः पित्तादिव्युदासार्थः । अन्यराब्देन पितकफो व्यस्तौ समस्तौ च । चढं वायुम् । शुद्धः केवलः । तत्र यत्केवलं सपित्तं सकफं सपित्तकफं वा वातं इन्ति, केवलं पित्तं कफं पित्तकफं बा न इन्ति नापि करोति, तद्वातमम् । यत्केवलं वातं इन्ति, केवलं सवातं वा पित्तं करोति,तद्वातमापित्तलम्।एवं वातमलेष्मलम्, बातमपित्त छेप्मलं च। यत्केवलं वातं इन्ति केवलं सवातं वा पितं न हन्ति न करोति तद्वातमपित्तोद्रासीनम् । एवं वातमश्ठेष्मोदासीनं वातमपित्तश्चेष्मोदासीनं, वातमउलेश्मछपित्तोदासीनं, वातमपि_ त्तलबढेकोदासीनं च, एते नव वातझभेदाः,एवं पित्तझछेष्मझयोः। बातपत्तमं, वातपित्तमछेष्मछं, वातपित्तमछेष्मोदासीनं चेति त्रयो वात्तपितमभेदाः । एवं वातकेष्ममप्तिक्षेष्ममयोः । दा षघ्रमेकं, दोषत्रयोदासीनमेकमेवमेकाद्वा। सपित्तं सकर्फं सपि- त्तकफं वा वातं करोति, केवलं पित्तं कफं भित्तकफं वा न इन्ति न करोाते तद्वातलम् । यत्केवळं वातं करोति केवलं सवातं वा पित्तं न करोति न इन्ति तदातळपित्तोदासीनम् । एवं वातलरूपोदासीनं, वातलपित्तरूपोदासीनं च। एवं चत्वारो वातलभेदाः । एवं पित्तलकेष्मलयोः । वातपित्तलं बातपत्तलकेप्मोदासीनं चेति द्वा बातपत्तलभेदौ । एवं वातल - केष्मइपित्तकेष्मलयोः । दोषलमेकम्। एवमेते सप्तपञ्चा वत् द्रव्य- मेदाः । सपित्तवाते वातप्राधान्यं, वातपित्ते तूभयपाधान्यं वाच्य- मित्यसङ्गरः । माधान्यं चाधिकत्वस्वस्थानस्थत्वाविरोधकत्वाः दिभिः । वातपितचाकाल्पश्चेष्पछाद्यस्तरतमभेदा वातमपितके १ द्रव्याणां सप्तपद्याशद्भेदाः अनुक्रमेण लिख्यन्ते । यथा-</p>
+<p>३० वातपित्तन्न श्रेष्मोदासीनम् । १ वातझम् ।</p>
+<p>३१ वातश्लेष्मन्नम् । २ वातझपित्तलम्।</p>
+<p>३ ? वातश्लेष्मझपित्तलम् ।<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">2</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">3</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">4</a></sup><sup id="fnref:p26-4"><a class="footnote-ref" href="#fn:p26-4">5</a></sup><sup id="fnref:p26-5"><a class="footnote-ref" href="#fn:p26-5">6</a></sup><sup id="fnref:p26-6"><a class="footnote-ref" href="#fn:p26-6">7</a></sup><sup id="fnref:p26-7"><a class="footnote-ref" href="#fn:p26-7">8</a></sup><sup id="fnref:p26-8"><a class="footnote-ref" href="#fn:p26-8">9</a></sup><sup id="fnref:p26-9"><a class="footnote-ref" href="#fn:p26-9">10</a></sup><sup id="fnref:p26-10"><a class="footnote-ref" href="#fn:p26-10">11</a></sup><sup id="fnref:p26-11"><a class="footnote-ref" href="#fn:p26-11">12</a></sup><sup id="fnref:p26-12"><a class="footnote-ref" href="#fn:p26-12">13</a></sup><sup id="fnref:p26-13"><a class="footnote-ref" href="#fn:p26-13">14</a></sup><sup id="fnref:p26-14"><a class="footnote-ref" href="#fn:p26-14">15</a></sup><sup id="fnref:p26-15"><a class="footnote-ref" href="#fn:p26-15">16</a></sup><sup id="fnref:p26-16"><a class="footnote-ref" href="#fn:p26-16">17</a></sup><sup id="fnref:p26-17"><a class="footnote-ref" href="#fn:p26-17">18</a></sup><sup id="fnref:p26-18"><a class="footnote-ref" href="#fn:p26-18">19</a></sup><sup id="fnref:p26-19"><a class="footnote-ref" href="#fn:p26-19">20</a></sup><sup id="fnref:p26-20"><a class="footnote-ref" href="#fn:p26-20">21</a></sup><sup id="fnref:p26-21"><a class="footnote-ref" href="#fn:p26-21">22</a></sup><sup id="fnref:p26-22"><a class="footnote-ref" href="#fn:p26-22">23</a></sup><sup id="fnref:p26-23"><a class="footnote-ref" href="#fn:p26-23">24</a></sup><sup id="fnref:p26-24"><a class="footnote-ref" href="#fn:p26-24">25</a></sup><sup id="fnref:p26-25"><a class="footnote-ref" href="#fn:p26-25">26</a></sup><sup id="fnref:p26-26"><a class="footnote-ref" href="#fn:p26-26">27</a></sup><sup id="fnref:p26-27"><a class="footnote-ref" href="#fn:p26-27">28</a></sup><sup id="fnref:p26-28"><a class="footnote-ref" href="#fn:p26-28">29</a></sup><sup id="fnref:p26-29"><a class="footnote-ref" href="#fn:p26-29">30</a></sup><sup id="fnref:p26-30"><a class="footnote-ref" href="#fn:p26-30">31</a></sup><sup id="fnref:p26-31"><a class="footnote-ref" href="#fn:p26-31">32</a></sup><sup id="fnref:p26-32"><a class="footnote-ref" href="#fn:p26-32">33</a></sup><sup id="fnref:p26-33"><a class="footnote-ref" href="#fn:p26-33">34</a></sup><sup id="fnref:p26-34"><a class="footnote-ref" href="#fn:p26-34">35</a></sup><sup id="fnref:p26-35"><a class="footnote-ref" href="#fn:p26-35">36</a></sup><sup id="fnref:p26-36"><a class="footnote-ref" href="#fn:p26-36">37</a></sup><sup id="fnref:p26-37"><a class="footnote-ref" href="#fn:p26-37">38</a></sup><sup id="fnref:p26-38"><a class="footnote-ref" href="#fn:p26-38">39</a></sup><sup id="fnref:p26-39"><a class="footnote-ref" href="#fn:p26-39">40</a></sup><sup id="fnref:p26-40"><a class="footnote-ref" href="#fn:p26-40">41</a></sup><sup id="fnref:p26-41"><a class="footnote-ref" href="#fn:p26-41">42</a></sup><sup id="fnref:p26-42"><a class="footnote-ref" href="#fn:p26-42">43</a></sup><sup id="fnref:p26-43"><a class="footnote-ref" href="#fn:p26-43">44</a></sup><sup id="fnref:p26-44"><a class="footnote-ref" href="#fn:p26-44">45</a></sup><sup id="fnref:p26-45"><a class="footnote-ref" href="#fn:p26-45">46</a></sup><sup id="fnref:p26-46"><a class="footnote-ref" href="#fn:p26-46">47</a></sup><sup id="fnref:p26-47"><a class="footnote-ref" href="#fn:p26-47">48</a></sup><sup id="fnref:p26-48"><a class="footnote-ref" href="#fn:p26-48">49</a></sup><sup id="fnref:p26-49"><a class="footnote-ref" href="#fn:p26-49">50</a></sup><sup id="fnref:p26-50"><a class="footnote-ref" href="#fn:p26-50">51</a></sup><sup id="fnref:p26-51"><a class="footnote-ref" href="#fn:p26-51">52</a></sup> की सुरा' इति । अथ प्रकरणहुद्धचर्थं वर्गानुपदिशति । त्रिषु वात- पित्तकफेषु हिताः, वातादिषु प्रकुपितेषु सत्सु सेव्यमानं यत् स्वास्थ्यं करोति तदितं द्रव्यं, तत्प्रकाशनाहगा अपि हिताः, एवमष्टमोऽहितः, इत्यष्टवर्गोऽयं सिद्धमन्त्रः ॥ ६-९ ॥</p>
+<p>इति बोपदेवीये सिद्धमन्त्रप्रकाशे नवदछोकी । वातघं मोद्की तिन्दुः कार्पासी कोकिलाक्षकः । वेछन्तरो यन्थिपणीं मुसली स्थलपद्मिनी ॥ १० ॥ बिल्वपर्धी बिल्वपत्रमैरावत्युत्तमारणी ॥ रुवोः फलं च स्वाद्रम्लं नारङ्गं सग्रडं द्धि॥ १॥ रसाला रससं मांसं मन्थः स्नेहगुडाम्लयुक् ॥</p>
+<p>मोद्की गुडमअरी । तिन्दुवींरकाः । कार्पास्याच्छदनफला । कोकिलाक्षकः इक्षर कः । वेछन्तरो धीरतरुः । ग्रन्थिपर्णा गन्ध- द्रव्याविश्वेषः । मुसली तालमूलिका । स्थलद्मिनी स्थलकमलिनी । बिल्वपर्णी शाकविशेषः । बिल्वपत्रं प्रसिद्धम् । ऐरावती गोधा- वती । उत्तमारणी करम्मा। ख्वोः फल्मेरण्डवीजम् । स्वाहम्लं नारङ्गं मधुराम्छरसं नारङ्ग अस्य । सगुदं गुढामिश्रम् । रसाला शिखरि- णी तछक्षणं तु, 'अर्थाटकं त्वचिरपर्युषितस्य द्धः खण्डस्य बाद- श पछा।ने बाबिमभस्य । सपिः पछं मधु पछं मरिचं द्वितर्पं शुण्ट्याः पलार्धमपि चार्धपलं चतुर्णाम् ॥ इल्रश्णे पटे ललनया मृद्वपाणिघृष्टा कर्पुरवाससुरभोकुतभाण्डसंस्था । एषा हकोद्र- कता सुरभी रसाता या स्वादिता भगवता पुरुषोत्तमेन' इति । सरसं मांसं रसमनुधृत्य पकं मांसम् । मन्थाः स्नेइगुडाम्छयुक् स्ने- इगुडाम्लैभिहितैर्युक्तो मन्यः । रनेहो घृतादिः, अम्ले दाडिम- सारादिः । मन्धः सुश्रुतोकः, 'सत्तवः सर्पिषाऽभ्यक्ताः श्रीत- वारिपीरहुताः । नातिद्रवा नातिसान्द्रा मन्थ इत्यभिधीयते ” । एतत्सर्वे चातममिति ॥ १० ॥ ११ ॥---</p>
+<p>वातघ्रपित्तलं भक्ष्यस्तैलसिद्धोऽम्लगोरसः॥ १२॥</p>
+<p>भक्ष्यस्तैल्लसिद्धस्तैलपको भक्ष्यः पूरीकादिः, अम्लगेरसो अम्लं तकं, एत्द्रयं वातघापत्तलम् ॥ १२ ॥</p>
+<p>वातनं श्लेष्मलं चास्थिशृद्धला शतपोरकः ॥</p>
+<p>स्वादु परिवतं वेस्वारकः पृथुकस्तथा ॥ १२ ॥</p>
+<p>भक्ष्याः फलगुडस्नेहतिलफाणितमांसजाः ॥</p>
+<p>क्षीरसारः किलाटो विष्यन्द्पीयूषमोरणाः॥१४॥</p>
+<p>कूचीं खलः काम्बलिको दधिको मधुरं दधि ॥</p>
+<p>अस्थिशृङ्खला यजप्रोक्ता । शतपोरकः इक्षुविशेषः । स्वाहु पारेवतं तद्विषिधम् । तथाहि,-“ पारेवतं मधुरमम्लामिति द्विधा स्यात् स्यात्तिम्दुकाकुतिफलं लघुपाण्डुपुष्पम् । नीलच्छदाङ्गि गदितं तु परेवताख्यं तत्पुष्कराश्रमसमीपवने प्रसिद्धम्-” इति। वेसवारकः सुभ्रुतोक्तः, “ मांसं निरस्थि सुस्वित्रं पुनर्ट्रषदि पेषितम् । पिम्पर्छी ग्रुण्ठिमरिचगुड सार्पिः समान्वितम्॥ एकध्यं पाचितं सम्पक् वेसवार इति स्मृतः-' इति। पृथुका पृष्टस्याइतस्य शाल्या- वेस्तण्डुलाः । फलजा भश्याः पियालमज्जादिकृताः । गुडजा गुडगर्भाः । स्नेहजाः स्नेहपकाः। तिछजास्तिलगर्भाः । फाणितजाः फाणितगर्भाः । मांसजाः मांसकृताः । श्रीरसारकिलाटपीयूषमो- रणकूच्यः झीरविकाराः । तत्र क्षीरसारः प्रसिद्धः, “ गोरसञ्यं- शसंयुक्तं क्षीरं वन्द्रिप्रवापनात् । घनीभूतं किलाटं स्यात, स्मृतस्तन्यस्तु मोरणः-' इति किलाटो मोरणश्च । पीयूषभेदो मोरण इत्यम्ये। अथवा “ क्षीरं सद्यः प्रमुतायाः पीयूषो मालन “द्रधा सह पयः पकं यसत् स्यादाधिकूर्चिका । सकेण तक्रकू- चींका तत्पिण्डस्तु किलाटकः " इति द्विषा कूर्षिका । विष्यन्दो “ घृतभ्रष्टास्तु तण्डुलाः” इति जेलवः, तस्कृतं पायसमित्यन्ये। “ आमं गोभूमजं चूर्णं सर्पिः क्षीरसमन्वितम्। नातिद्रवं नातिघनं विष्यन्दो नाम नामतः” इत्यपरे । सूपशास्त्रे तु,-“ द्धिक्षीरे समे कृत्वा त्वर्धभागावशोषिते । आवपेद्रक्तशाङीनां तम्दुछां- स्तिल्संयुतान् ॥ पियालपनसास्थीनां वीजमुष्टिं समावपेत ॥ झीरं तुल्यं घृतं चात्र शर्करां तु महागुणाम् । सिद्धं त्रिकटुकोपेतं कर्पू- रेणाधिवासितम् ॥ एष विष्यन्दनो नाम स्वर्गस्रोकेऽपि दुर्छभः । यस्मात्पकोऽपि हि घृतं स्यन्दते सर्वतो भृशम् । तस्यात् सूपवि- धानकाः विष्यन्द इति स स्मृतः’’ इत्युक्तः । दधिक इति खडका- म्बलिकयोार्विशेषणं, तकादिसिद्धव्युदार्थम् । तत्र खढः फलानां शाकानां च निःकाथः । स एव तिल्रकल्कजः इपष्टाम्लः काम्य- लिकः । यदाह वाग्भटः,-“ पिशितेनं रसस्तत्र यूषो धान्यैः ख्लुलः फल्लैः । मूलैश्व तिलकरकाम्लभायः काम्बलिकः स्मृतः''- इति । सफलैरिति विशेषणं शाकोपलक्षणपरम् । यदाह चरकः, “ चाङ्गेर्याश्चुक्रिकायाश्च दुग्धिकायाश्च कारयेत् । खडान्दधि- सुरोपेतान् घृतभ्रष्टान् ससैन्धवान्-" इति । यत्तु "कपित्य- तकचाङ्गेरीमरीचाजाजिचित्रकैः । सुपकः खलयूपोऽयं यूषः काम्यु- छिकोऽपरः ॥ दध्यम्ललवणस्नेहतिलमाषसमन्दितः”-इति सछ- यूषकाम्बलिकयूषयोस्तद्विरोषयोर्लक्षणम् । काम्बलिकोत्र काम्बलि क्रयूषः । यदाइ सुश्रुतः,-‘‘द्षिमस्त्रम्लसिद्स्तु यूषः काम्बलिकः स्मृतः"- इति । यत्र नलेनोक्तम्, “ तिलांस्तु निस्तुपान्क्रत्वा पिट्टा झीरे त्र्यहोषितान् । पटे पूतान् पचेद्धीमानाईकोत्यापिते चृते ॥ मरीवाजाजिसाइद्रैर्युकत्तिलल्लो भवेत् । पुनः सोवर्च- ठाजाजीबीजपूरकसौरमेः 11 संयोज्य पवितः स्वच्छो यूषः काम्बलिको मधेत "इति एतदपि तिलकाम्बलिकयोस्तदिशेषयोँ है- व क्झणम् । “ दधिदार्डिमशाकरनेइयुक्तं व्यअनं खरुः ” इति जेजारोक्तिरापि । विशेषेण च मधुरं दधि स्यादुरसं दर्धि । युद्ध- त्संचे घातहरं कफकरं च १। १३-१४ ॥--</p>
+<p>वातघं पित्तकफरून्मिश्रेया गिरिपादिका॥१४॥</p>
+<p>फलं तु कपिकच्छूरुमाणवेत्रकरञ्जकम्।।</p>
+<p>वातामाभिषुकाक्षोडमुकूलकनिकोचकम् ॥१६॥</p>
+<p>अम्लं लकुचमेलानमारुकं मृगलेण्डिकम् ॥</p>
+<p>द्राक्षावृक्षाम्लकोशाम्रनीपाम्रातकराम्लकम्॥ १७॥</p>
+<p>प्राचीनामलनारङ्गपारेवतपरूषकम् ॥</p>
+<p>चिञ्चा कोलानि लवणं माषातसितिलं द्धि।।१८।</p>
+<p>कृशरा च वसा मजा मेदो मेषीपयः सुरा ॥</p>
+<p>पोत्रीभमहिषा,मत्स्या राजीराजीवपाटलाः॥१९॥ मुरले निरुले नन्दी वारलो वाग्रजारलः ॥ पाकमत्स्यः ऋष्णमत्स्यो गोमत्स्यो मकरस्तिमिः॥२०॥</p>
+<p>तिमिङ्गिलमहामीनशफरीवर्मिचन्द्रकाः ॥</p>
+<p>सइसदंघः पाठीनो गर्गराः कुलिशादयः॥२१॥</p>
+<p>गोश्वोष्ट्रमेदपुच्छाश्वतरमेषखरादयः ॥</p>
+<p>प्राम्याः, ग्रहाशयाः सिंहव्याघ्रद्वीपितरक्षवः । २२।</p>
+<p>बभ्रश्वर्श्वशृगालोतुर्मगैर्वाष्ड्वकादयः ॥</p>
+<p>शशप्रीभासकररगृप्रचीरिलवायसाः ॥ २३ ॥</p>
+<p>पक्षिणः प्रसहाः, पर्णम्रगा मूक्कवानरौ ॥ २४ ॥</p>
+<p>गोलाङ्गलडुमशयमद्रपूतिघसादयः ॥</p>
+<p>श्वेतश्यामाश्चित्रपुष्टः कालकः काकुलीमृगः १९।</p>
+<p>भेकचिल्लककूर्चींकबभुप्रियकशाण्डकाः ॥</p>
+<p>कदलीनकुलश्वाविन्नीलीकृतखण्डजाहकाः।।२६॥ मार्जाराजगरा ह्याखुलोपाकाद्या बिलेशयाः ॥</p>
+<p>मिश्रेया भतपुष्पाभेदः । गिरिपादिका काकाण्डोला । कपि- कच्छेरादि निकोचान्तं फलं; तत्र कपिकच्छूरात्मगुप्ता, वेत्रं प्रसिदं, भग्झो नक्तमाळः, शेषमुत्तरापथे मसिदम् । तत्रोरुमाणमुकुल- कनिकोचकानि वरुणदन्त्यङ्कोछफलानी खेके । वातामं मज्ज- मघुरं स्निग्धं दीर्धम्। अक्षोटं मदनफलाभं मध्योम्नतरेखम्। अम्ल- मिति लकुचादीनां कोलान्तानां विशेषणं, मधुरादिव्युदासार्थम्। तत्र छकुचं क्षुद्रपनसम् । एछानैमरावतम् । आरुकं कार्तिकेय- पुरे मसिदम्। तचतुर्धा,-‘‘आरुकं वीरसेनं च वीरं वीरारुकं तथा। विद्यास्नाति विशेषेण तचतुर्विधमारुकं"-इति । मृगछेण्डकं कर्क- टम् । द्राक्षा गोस्तनी । इक्षाम्छं तिन्तिडीकम् । कोशाम्रं छाक्षा- इसकछम्। नीपं राजकदम्बफलम् ।स च ‘‘नीपो बृहदृहसमीपभुवि अभूतो लोकप्रसिद्धतरराजकदम्बनामा। प्रांशुर्मधूकतरुपत्रसमान- पत्रः स्वाद्रम्लपकफल एष सुगन्धिपुष्पः” इत्युक्तः । आम्रातमा- जवाटम् । कराम्छं करमर्दम् । पाचीनामलं पानीयामलकम् । नारङ्गं नारङ्गफलम् । पालेवतं व्याख्यातम् । पद्भवकं पद्भवकस्यैव फलं, स च "धन्वनाका रहरितपत्रो झण्टाकृतिभेवेत्। परूपकोरपान स्यिमृद्फलः फरसुनामकः"-इत्युक्तः। चिचा चुक्रिका। कोलानि म् । खवणं पटु । माषातासतिलाः धान्यभेदाः प्रसिद्धाः । दाधे प्रसिद्धम् । तचात्राम्लं, मधुरस्य मागुक्तत्वात् । कृश्वरा तिल- तण्डुलमाषोत्था शीरपेया । वसा मांसस्नेहः । मज्जा आस्थिभव- स्नेहः । मेदः प्रसिद्धम् । मेषांपय आविकं श्लीरम् । सुरा शालि- पिष्टकृतो मद्यविशेषः । पोत्री सूतरः । इभो हस्ती । महिषो छलायः। राज्यादि कुछिशाद्यन्ताः मत्स्याः कैवर्तेषु प्रसिद्धाः । तत्र राजी कृशवीर्घाकारः, राजीवो लेखाङ्कितः, पाटलः पाटलापुष्पाभः, मुरलो बेष्टिताङ्गः, निरुलो जलनिलीनः, नन्दीवारलः समुद्रझि- ङ्गगाकः, वागुजारलो वागुसः । तल्लक्षणं “ महाशकलसंयुक्त- कृष्णवर्णो महाशिराः । महामत्त्यः प्रसिद्धोऽसौ वागुसः स्यूछ, कण्टकः-" इति । पाकमत्त्यः पाकैरभेकैस्सह यो विचरतिः गोमत्स्यमकरों प्रसिद्धौ, तिमिः श्वतयोजनायामः, तिमिङ्गिष्ठो तिमिभक्षको महामत्स्यः, तिमिङ्गिछगिलः तदुक्तं “ अस्ति मीनस्तिमिर्नाम शतयोजनविस्तृतः । तिमिङ्गिराग- ळीप्यस्ति तद्विलेप्यस्ति राघवः-” इति । शफरी क्षुद्रमत्स्यः। वर्षि सर्पाकारः, चन्द्रकः संकण्टकपार्श्ववर्तुलः, सहस्रदृष्टो माहा- मीनः, पाठीनः “रूप्यवर्णोदरो दीर्घः रूष्णवर्णो महाशिराः । पाठीनो मत्स्यभेदः स्यादेककण्ट स्मअरी " इत्युक्तः, गर्भरः मसिद्धः, कुलिकों बजाभः, आदिशब्दादन्येऽपि तज्जातीयाः । गवादयः खराद्यन्ताः ग्राम्याः ग्रामे भवाः । तत्र गौः मसिद्धा, अण्वो घोटकः, उष्ट्रः करभः, मेदःपुछो डुम्बकः 'ए'डक' इत्येके, अश्वतरो वेसवारः, मेषः मेढः, खरो गर्दभः। सिंहादयो वृका- चन्ता गुहाशयाः ‘ गुहासु शेरते ' इति गुहाशयाः । तत्र सिंह- व्याघी प्रसिद्धो, द्वीपी चित्रव्याघः, तरक्षुर्मृगादनः, वध्रुरच्छभद्धः, न्या कुखुरः, त्रसः, मसिद्धः गृगालो जम्बुकः ओतुर्वनमार्जारः, the Arts बहिविधो हि मार्जारः ‘‘माम्यो बन्यस्तोयजश्च पक्षिमार्जारविज्जकों। सुगन्धिषुषणश्चेति मार्जाराः षद् प्रकीर्तिताः-" इति, मृगैर्वाच्ड हरिणभुक, वृको वत्सभक्ष्यः ।' शशाझीमभृतयो मधुहाधन्ताः मसहाः पक्षिविशेषाः, मसहा बलाइक्षयन्तीति मसहाः । तत्र राशमी राज्रहारिणी, भासो गृधविशेषः तल्लक्षणं, “भस्मवणः स्वच्पत्रण्डः प्रसहो गोष्ठगोचरः । भासश्चारुगतिर्गृघविशेषः परि- कीतिंतः-'' इति, बररो हस्तमत्स्यग्राही, तल्लक्षणं,-" कुररः कुललोऽतिवेगभागरुणाभः सितवर्णमस्तकः । सलिलात्तरमानय- त्यसा शकुकांस्तद्वनिजातसाध्वसान् ” इति, गृष्ठः प्रसिद्धः चीरिछश्चिडः, वायसः काकः, कङ्कः “कङ्कः स्यात्कङ्गमछाख्यो बाणपत्राईपक्षकः । . टोइपृष्टो दीर्घपादः पक्षाधः पाण्डुवर्णभाग्”- इत्युक्तः, उलूकः काककुः, इयेनः सञ्चाणः, चाषः मसिदः, भूमिका मुम्याटः, मधुहा मसिद्धः । मूषकाद्याः पूर्तिघसाद्यन्ताः पर्णमृगाः, पर्णञ्चव्दः शाखोपलक्षणः, तत्र मृग्यन्त इति पर्णमृगाः।त- त्र मूषको वृक्षपणोंन्दुरः, वानरो मर्कटः, गोराङ्गरो वामरविशेषः, डुमग्रयो वृक्षमर्कटः, महुर्माङुयासर्पः, पूर्तिधसेः सुगन्धिवृषणो मार्जारः, आदिशब्दात्पक्षमाजीराद्यः। श्वेताद्याः लोपाकाद्यन्ताः विछेगयाः, ‘ विरुषु शेरते ' इति विछेत्रयाः । श्वेतः श्वेतवर्णः, इयामः श्यामवर्णः, चित्रष्टहो विचित्रपृष्ठः, कालकः कृष्णवर्णः, एवं चतुर्भा काकुलीमृग इति वाष्पचन्द्रः, पञ्चापि मृगजातय इत्येके भेको मण्डूकः। चिछकश्विछीतको धूसरवणों विडालजातिः।कूर्चीका सक्तवः श्वभुर्मदानकुळः। प्रियको मृगप्रियकः तळ्ठक्षणं “तुरङ्गपुच्छा- कृतिकृष्णपुच्छः मान्ते स्मृतः कर्बुरितोदरोऽसौ। रूष्णो मुखे सादि- रपृष्टभागो मृगत्रियाऽसौ जुनकस्तरस्वी" इति । आण्डको गोषातु- कारी। कदली सर्पविश्रेषः, महाविडालसमो व्याघाकारो मृगविश्रे- ब इत्येके, नकुछः मसिदः, आवित जूच्याइता सेहिकाख्या, मान लीरुछोमरावर्णः,खण्डो गोधेरकः। तल्लक्षणम्, "कृष्णसर्पेण गो- धायां जातः सर्पश्चतुष्पदः। स वै गोधेरको नाम तेन दष्टा न जी- वति” इति। “जाहको गात्रसंकोची मंडलीयो बुधैः स्मृतः”-इत्युक्तो जाहकः, मार्जारः ग्राम्यमार्जारः, अजगरो महासर्पः, अहिः सर्पः, आखुकन्द्रकः, लोपाको लोगडाल्यः शृगालभेदः, एतस्तर्वे वा- तमं पित्तकेष्मकरं च ॥ १९-२६ ॥-- वातन्नी पित्तला चाल्पकफा चाप्याक्षकी सुरा॥२७॥</p>
+<p>षिभीतकल्ककृताक्षिकी सुरा सा वातघी पित्तकरी किंचित क्षेत्रकरी च ॥ २७ ॥</p>
+<p>वातघ्रमकफं पित्तकरं तेलं तिलोद्ववम् ॥</p>
+<p>तिछतैछं वातवं कफोदासीनं पित्तछं च ॥---</p>
+<p>माहतब्नं चाल्पपित्तं श्लेष्मलं पक्तमाहकम्॥२८॥</p>
+<p>प्रक्रमारुनं पत्रं यदारुनं तन्मारुतनं श्ठेष्मलं निचित पित्तकरं च ॥ २८॥</p>
+<p>अनिलघं कफकरमल्पपितमुदाहतम् ॥</p>
+<p>साम्रदलवणं मत्स्यो रोहितः प्रस्नुतं दधि ॥२९॥</p>
+<p>सामुद्रव्वणं प्रसिद्धम् । रोहितो “रक्तोद्रो रक्तमुखो रक्ताक्षो रक्तप्रकः। कृष्णपृष्ठः सर्वमृत्स्यश्रेष्ठो रोहीतकः स्मृतः'' इस्युक्तो मत्त्यः । त्रघुतं पत्त्रगाछितं दाधे । एतत् त्रयं वातव्नं छेष्मसं किं- बिस्पित्तलं च ॥ २९ ॥</p>
+<p>मसूरगोभूमलकृत्थमुद्भजो</p>
+<p>यूपोऽजजोऽपित्ततफो चलापहो ॥</p>
+<p>मस्रादिभिर्मित्रिवेवतार्भः सिदो यूषः, अजजा छागजः, ए- ती ही बातभ्नी पित्तकफोदासीनी । ननु सुश्रुतेन यूषे कदणं प स्याद्वातव्याधी च शस्यते-" इति । तत्कथमत्र नोक्तं? बूमः, यूष- शञ्द्रेनेच ऌवणमाक्षिप्तं ‘‘पट्वग्छरनेहादिसंस्कृतौ धान्यनिःकायो बूप" इति उच्यते, अक्रतयूषोपि छवणमात्रेण संस्कृत एव ॥</p>
+<p>पलांडपकाम्रकरङ्गलोण्डेके-</p>
+<p>लानं त्वपित्तं कफक्कत् समीरजित् ॥ ३० ॥</p>
+<p>पलांडुरुछी पकामित्याम्रादित्रयस्य विशेषणम् । कुरङ्गछेण्डि- कं कर्कटं, एछानं मसिद्धं, एतचतुष्ट्यं वातघं पित्तोदासीनं श्वे- षालं च॥ ३०॥</p>
+<p>इति श्रीबोपदेवीये सिद्धमन्त्रप्रकाशे वातःनो वर्गः ॥ १ ॥</p>
+<p>पित्तं वन्दनं रिष्टः कदली काशकच्छरे</p>
+<p>शुकनासा मांसरोहा नलिका मधुकर्कटी ।। ३१।।</p>
+<p>ग्रन्थो धातक्यम्बुपर्णी नदीमाषतरूढके ।।</p>
+<p>कोञ्चादनं च कूष्माण्डं मजा वंशस्य रोचना॥३२</p>
+<p>कुसुमं मातुलुंग्याश्च वरुणान्मुचकुन्दतः ॥</p>
+<p>रत्नानि चन्द्रकान्ताम्बु शीताम्भः पङ्करीवले॥३३</p>
+<p>सितादाक्षेश्चरसवान्मन्थः सिद्धामिषं घृते ॥ चन्दनं श्रीखण्डम्। रिष्टो रक्षाबीजः।रम्भा कदली।कात्राःकात्रसुः। कच्छुरा कांसुछी फाणिहा। गुकनासा गुकाव्हा। मांसरोहा मांस- रोहिणी। नलिका कपोतचरणा। मधुकर्कटी मातुलुङ्गजातिः।गुन्या वृ- त्ततृणः।धातनी धातुपुष्पी । अम्बुपर्णी जलमयी। नदीमाषो वानरि- का; नन्दी जलतुण्डिकेरी, माथो जलवास्तुक इत्यन्ये,तरुव्वकं क- स्रारम्। क्रोञ्चादनं थेंवुलिका। कूष्माण्डमज्जा कूष्माण्डकस्य मज्जा। नंशास्य रोजना वंशरोधना । मातुलुंग्यादीनां त्रयाणां इसुमयः मातुलुङ्गं बाजपूरकः । बरुणः सेतुवृक्षः । मुचकुन्दो हिषचकुन्दः । रत्नानि माणिक्यादीनि । चन्द्रकान्ताम्बु चन्द्रराईमसंयोगजं जलम् । श्रीताम्भः शीतोद्कम् । पडुः कर्दमः। शैवलः श्रैषालः। सिता सकेरा ।द्राक्षाया इक्षोश्च रसः, एभिक्विभियेक्तो मन्यः । घते सिद्धा मिषं सर्पिषि विषकं मांसं, एतत्सर्व पित्तहरम् ॥ ३१-३३ ॥-</p>
+<p>पित्तजिद्वातजननं शिपिस्तवशिरात्फलम् ॥३४॥</p>
+<p>पनसस्य फलं त्वामं तडागाम्भो-</p>
+<p>शिपिः गुन्द्रा । अवाशिरः सूर्यावर्तः। तस्मात फलं, गजपिष्प- रयाकारः फछावद्येष इत्यन्ये। पनसः कण्टकिफछः,तस्यापकं फलम्। तडागाम्भस्तडागोद्कम्। एतचतुष्टयं पित्तमं वातकरं च ॥३४॥-</p>
+<p>ऽथ पित्तांजेत् ।। श्ठेष्मकृच्छाल्मली मध्ये कृष्माण्डत्रपुसे तथा ॥ ३५। शाल्याद्याप्यं नदानूपाम्भसी दुग्धं शृतं हिमम्।</p>
+<p>पित्तजिद्वातकफकुन्मार्थकं माणनाडिके ।। ३६।।</p>
+<p>शास्मिली तूलिनी । कूब्माण्डत्रपुसे मध्ये मध्यावस्थे नामे व वा जरठे, कूष्माण्डं कुष्माण्डीफलं त्रपुसं वालकम् । शाल्याद्याव्यं ज- छजं शाल्यादिधान्यं, नदानूपाम्भसी नदानूपोदके, दुग्धं गृतं हिमं कथितशीतं क्षीरं, एतत्सर्व पित्तजित केप्पकरं च ॥३९॥ १६॥</p>
+<p>आलुकानि च केल्टं शृङ्गाटककसरेके ॥ ३७॥</p>
+<p>अलाबुनालिका यूथी काष्ठेश्वः स्थलकन्दकः ॥</p>
+<p>ढण्ढणः पद्मकन्दादिभेछातकुसुमं तथा ॥</p>
+<p>बालं त्रपुसकालिङ्गककर्कावेंवारुजं फलम् ॥ ३८</p>
+<p>नीवाराः करकातोयं तैलमेकेषिकोद्भवम् ॥</p>
+<p>फल्य वातकफं बिम्बी त्वकफा पित्तजिद्वयम् ॥२९ विशेषः। नाहिका तस्यैव नाडी, अलाबुनाडिका अलावोस्तुल्या नाडिका नाज्याकारोऽवयवः। यूथी नीटपुष्पी। काष्टेसुरतिकठिण इक्षोमेंदः। स्थलकन्दो ग्राम्यकन्दः, ओलंक इत्येके । आलुकानि पिण्डालुकमध्वालुकहस्त्यालुककाष्ठालुकरकालुकादीनि । “केलूढं स्वस्पाविटपं कन्दे तत्स्वादुशतिलम्। कोविदेन तुलोकेन केलूठ इति भण्यते इत्युक्तं केलूठं,जलोदुंबरिकेत्येके।ग्रंगाटकस्त्रिकोणजलकन्द कसेरुकं कृष्णः सूक्ष्मो वर्तुलो लोमराः कन्दः। ढण्ढणो टकधूमकः। पद्मकन्दादिकं कमलस्य कन्द्मूलनालपत्रादिकम्। भछातकुसुमं मङातफलस्याास्थिवज्यों भागः । वालमिति त्रपुसादिनां चतुर्णा विशेषणं; त्रपुसं वाछुकं, कलिङ्गकं कालिन्दं, कर्का रु लघुकूष्माण्डं, छघकालिंगमित्येके, दीर्घालायुकं फलविशेष इत्यन्ये, एर्वारु कर्कटीफल्म्। नीवाराः वनवाँइयः। करकातोयं वर्षोपछोत्थ- मदकम । एकेषिकोद्रवं तैलं एकेषिका पाउा, त्रिवृदिति जेज्जटादिः, एवरसमें पित्तमं वातळेष्मकरं च । फरगु काकोदुंवरीकाफलं, तद्वातश्ठष्मोदासीमम् । विम्विस्तुण्डिकेरी, सा वातकफोदासीना, एतद्वयं पित्तमं च ॥ ३६ ॥ ३९ ॥</p>
+<p>पित्तध्नं श्लेष्मलावातकृत्पालंक्या तु कुन्तली ।।</p>
+<p>पालङ्कचा वास्तुकसदृशी चीरितपत्रा शाकविशेषः, उपोदका- भेद इत्येके। कुन्तली चुञ्चु सहशी दीर्घपत्रः शाकविशेषः, चिरपोटी इत्येके, सूक्ष्मातिल्जातिरित्यपरे, एतद्वयं पित्तघं श्ठेष्मोदासीनं वातछं च ।---</p>
+<p>इति श्रीवोपदेवीये सिद्धमन्त्रमकाशे पित्तमवर्गः ॥ २ ॥</p>
+<p>कफन्नं शालरोहीतच्छागकर्णांश्वकर्णकाः ॥ १०॥</p>
+<p>शमीकदम्बबद्रीशिशिपाकर्णिकारिकाः ।।</p>
+<p>हरिद्रकोऽरिमेदश्च तिलकः कटभीङ्गदः ॥ ४१ ॥</p>
+<p>मदनस्तुवरश्चेव धत्तुरः केतकी तथा ॥</p>
+<p>कोशातकी देवदाली काकतुंखाखकणिंका ४२</p>
+<p>नन्दिकामुकमञ्जिष्ठास्वरसीपर्वपुष्विकाः ॥</p>
+<p>विष्णुकान्ता धनहरी लताकस्तूरिका त्रुटी ॥४३</p>
+<p>कर्पूरो जातिपत्री च छलत्थी काकछष्ठकम् ॥</p>
+<p>शिलापुष्पं तुत्थकं च शिलाजतु मनःशिला ४४</p>
+<p>शाल्यादि दग्धभुम्युत्थमोद्नो अष्टतण्डुलैः ॥</p>
+<p>वारों धाना यवापूपा उछकक उछम्बुकः ॥</p>
+<p>यूषो गजाश्वोष्ट्रघृतं मन्थो द्राक्षामधुप्छतः ॥ ४५</p>
+<p>शालो राजवृक्षः । रोहीतो रोहितकः । छागकर्णः कुश्वरीरः । अश्वकर्णः सस्यसंवरः ' एन ' इति प्रसिद्धः । शमीः सकुफला, कुस्सिताम्बः कदम्बः, बद्री कोली, बिंबिपा कृष्णसारः। कर्णि- कारिका काणिकाद्रुमः । इरिद्रकः प्रसिद्धः । अरिमेदो अहिमारः । तिलकः स्त्रीवीक्षणदोहदः । कटभी किणिही । इङ्गुदस्तापसतरुः । मदनः गालवृक्षः । तुवरः “ पत्रैस्तु बकुलाकारः कल्लायसदृशः फल्हेः । वृश्वस्तुवरको नाम पश्चिमार्णवतीरजः-” इत्युक्तः। धत्तूरः उग्मत्तः । केतकी मसिद्धा । कोशातकी धामागर्वः । देवदाली जीमूतकः । काकतुण्डी काकनासा । आखुपर्णी मूषकपर्णी । नन्दि- कामुकः माचीवलः। मझिष्ठा योजनवछी, स्वरसी कापित्थपणा, पर्वपुष्पिका नागदन्ती। विष्णुक्रान्ता प्रसिद्धा। धनहरी चण्डी।ल- तालस्तृरिका प्रसिद्धा। इटी सूक्ष्मेला। कर्पूरो धनसारः। जातिपत्री जातिकोशः । कुलत्था वृत्तकुल्राथः । काककुष्ठकं कङ्कष्ठम् । शिलामुष्पं</p>
+<p>IGNCA RARACC. No. बेलेयम् । बुस्थकं मयूरग्रीवम् । शिलाजतु गिरिजम् । शाल्यादि द्रग्धभूम्युस्थं दग्धायां भुवि जातं शाल्यादि धान्यम् । ओद्नो अष्टितण्डुलेः सिद्धः । वादो दलितगोधूमादिकृत ओदनः, भ्रष्टय- बोदन इत्येके ।धाना अष्टयवाः। यवापूषा यवक्रतमण्डकाः । उलु कको अष्टहरितधान्यशिम्बः । उत्रम्बकः अष्टभूकधान्यजः । यूषो व्याख्यातः।गजाश्वाष्ट्रघृतं गजाश्वाष्ट्रसंभवं घृतम्। मन्थो द्राक्षामधु- इतः द्राक्षारसमाक्षिकाभ्यामालोडितो मन्थः । एतरसवें कफन्नम् 11 80-84 11</p>
+<p>श्ठेष्मन्नं स्याद्वातलं रक्तशियोः पुष्पाङ्करी दध्य-</p>
+<p>पि स्याद्धर्यीनाम् ॥</p>
+<p>रक्तविग्रोः पुष्पं, तस्वैवाङ्करः, अश्वीनां दधि चेति त्रयं कफर्र वातकरं च ॥</p>
+<p>स्याच्छ्लेष्मग्नं पित्तलं ब्रह्मसोमा क्षाराः सीरी</p>
+<p>वज्रकन्दः कुसुम्भः ॥४६</p>
+<p>बह्मसोमा देवाग्रिका । क्षाराः क्षारविधिकृतान्यौषधभरमानि, सीरी ळाङ्गली, वजकन्दः सुरेन्दकन्दः, कुसुभ्भः कुसुम्भशार्क, एतत्पञ्चकं कफमं पित्तकरं च ॥</p>
+<p>कफ्रं पित्तकुद्रोणपुष्पी चापि कुरुण्टिका ॥४६॥<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">53</a></sup> मधु "यत् कृष्णा मञ्चत्रोपमा लघुतराः प्रायो महापिण्डिकां चिन्वानास्तरुकोटरान्तरगताः पुण्पासवं कुर्वते । तास्तज्ज्ञैरिइ पूर्तिका निगदिनास्ताभिः कृतं पौतिकं, मध्वाज्याभमुशन्ति पौतिकमिति ख्यांत नराश्चापरे" इति । आसवो द्रव्याण्यासुन्य कृतं मद्यम् । पकापकभेदाचरवारः सीधवः ॥ ४७ ॥ ४८ ॥</p>
+<p>कफकुद्वातलापित्तं वेणुपत्री गवेधुका॥</p>
+<p>लोहित्यः शिंबिरोदालो जूर्णाव्हो घुणपाद्यणुः ४९</p>
+<p>कुरुविन्दो ब्रह्ममुर्तिर्विरुको वरकोत्कटौ ॥</p>
+<p>इस्तिश्यामाकपानीयस्यामाकशरनाडिकाः॥ ५०</p>
+<p>झिंटीमुकुन्दगर्मोटीकुम्भीकाः सप्रशान्तिकाः॥</p>
+<p>तोदपर्णी शिम्बिरादि कुधान्यानीक्षुजासवः ५१</p>
+<p>वेणुपत्र्यादीनि जिम्बिराद्यन्तानि कुधान्यानि । कुधान्यं तृणधान्यं; तत्र वेणुपत्री वेणुपत्रसदृशपत्रा । गवेधुका वार्षिकी । लोहित्यो लोहितको रक्तनालः कषायोत्करः । शिम्बिरस्तीरभुकौ मसिद्धः, स एव मगधे सिल्हकः । उदाली वनकोद्रवः । जूणां- ब्हो जवनालः । घुणपादी नर्तनकः । अणुरणुकः । कुछविन्दो बीहिगुरुः । ब्रह्ममूर्तिः प्रसिद्धा । विरुकः शरवीजम् । वरको वर- हाटकः, उत्कटो लोहितषगलवींजम् । हास्त्रधामाकः स्यामिका। पानीयश्यामाको जलस्यामाकः । शरः शरकाणिका । नाडिका नाड्याकारा । झिंटि पाण्डुकर्कशा । मुकुन्दो मूलकन्दः । गर्मोटी गर्मोटिका । कुम्भिकाः कुरुम्बकाकाराः । प्रशांतिका एकशूको- वज्ञुण्डिका । तोद्पर्णी तोयपर्णी । शिम्बिरो बहुशिम्बः । आदि- बब्दादन्याम्यप्येवंविधानि । इक्षुजासवः इक्षुसरजासवः । एत- त्सब कफ्झं वातकरं पित्तोदासीनं च ॥ ४९-५१ ॥</p>
+<p>मार्डीकमदिरासवाविति द्राक्षासुराद्राक्षासवा, श्रेष्मघ्नी किंचिद्वातपित्तकरौ ॥ ५२ ॥</p>
+<p>कफन्नाल्पमरुत्पित्तौ मार्द्वीकमदिरासवौ ॥ ५२॥</p>
+<p>औदालं मध्विशेषः “ शायो वल्मीकमध्यस्थाः स्वल्पाः कपिलकीटकाः । कषायतिक्तं चिन्त्रन्ति स्वरुपमौदालकं मधु-” इति। माधवो मध्या सवः। एतद्वयं कफ्झं पित्तकरं वातोदासीनं च॥- ल खर्ज्रसमद्यं कफजिद्वातकुन्नातिपित्तलम् ॥</p>
+<p>खर्जुरफल्डकृतं मद्यं कफद्यं वातकरं किंचित्पित्तकरं च।</p>
+<p>अरिष्टस्त्वमरुत्पित्तो मेषीघृतमपित्तजित् ॥५३॥</p>
+<p>द्रव्याणि निःकाथ्य कृतं मद्यमरिष्टः, स पित्तवातोदासीनः । मेषीघृतं पित्तोदासीनम् ॥ ५३ ॥ आजमत्रं त्वल्पचलं पित्तकृत्. श्लेष्महत्रयम् ४४</p>
+<p>आजं मूत्रं किंचिद्रातछं पित्तछं च । एतत् त्रयं श्ठेष्मन्नम् इति बोपदेवीये सिद्धमन्त्रम कारो कफन्न गराः ॥ ५४ ॥</p>
+<p>वातपित्तहरं शाकरको यष्टी शतावरी ॥</p>
+<p>कपिकच्छुर्राश्चिकाली प्रियङ्गः पर्वणी मुरा॥५५</p>
+<p>नेपाली कुकुटी हंसपादी लामजमछिका ॥ मझिष्ठानागदन्त्योस्तु शाकं पुस्त काशिम्बिका॥ ५६ मुझातं कोलमाधके पके द्राक्षाकराम्लके ॥ शुष्के मज्जाः कोलचारकोशाम्रार्ग्वधलुङ्गजाः ॥५७</p>
+<p>तालधाः योश्व रक्तेश्च रजतं लाजसक्तवः ॥</p>
+<p>भक्ष्याः सवसवाराज्यसिद्धसामितफेनकाः ॥५८</p>
+<p>घोलसौरावखानिष्काः संतानी मांसजो रसः ॥</p>
+<p>नारिकेलेादुकं स्वादु वापीवायौँद्रिदं जलम्॥५९</p>
+<p>वर्तिकावर्तकेन्द्राभो गोर्नदी गिरिवार्तिका ॥ वरशूरः सारपदो वरकः कुकुभारटी ॥ ६० ॥ मयुरः शतपत्रश्च छक्ठुटश्चेति विष्किराः ॥ ा गाकरकाः खरपत्रः । यष्टी यष्टीमधुः । शतावरी प्रसिद्धा । कपिकच्छुरात्मगुप्ता । दृश्चिकाली अग्निकः । वियङ्गः गन्धद्रव्यम् । पर्वणी माकविश्रेषः। मुरा गन्धकुटी । नेपाछी नषपछिका । इकुटी कुकुटाण्डनिभेः कन्दैः किंचित् कटुकपिब्छिलैः । सि- ग्वेमेरकतच्छायैः सर्जूरीसदृशच्छदैः '-इत्यष्टाङ्गसंग्रहोका । रसपादी त्रिपादी । लागज्जमलिके प्रसिद्धे। मझिष्ठाशाकं नागद- म्तीमार्कं च। पुस्तकशिम्बिका पुस्तकाकारा शिम्बी। मुआतं कन्द- विरेापः । कोलमाधूके पक्क कोलं बदरीफलं, माधूकं मधुक- फलम् । द्राक्षाकराम्ळके अुष्के' द्राक्षा गोस्तनी, कराम्लं करम- र्दुकम् । कोलादीनां धात्र्यन्तानां मज्जा; तत्र कोलं वदरं, चार पियालं, कोशाम्रं लाक्षाहक्षफलं, आर्ग्वधः शम्याकफलं, छङ्गं मातुलुङ्गं, तालं तालकफलय, धात्री आमलकम् । रक्तेक्षुः लोहितेक्षुः । रजतं रूप्यम् । लाजसक्तवो लाजा- नां सक्तवः । वेसवारादयश्वत्वारो भक्ष्याः । तत्र वेसवारो वेसवारगर्भः, वेसवारो व्याख्यातः, 'स्त्रित्रापिष्टो मुद्रादिकल्को वेसवार ' इत्येके, ' पिप्पळीगुठीमरीचधान्यकाजाजिदाडिमम् । पिप्पछीमूळसंयुक्तं वेसवार इति समृतः'-इत्यन्ये, ' पिप्पली- मेरिचं विश्वं सर्पिग्रेडसमन्वितम् । एकत्र योजितं सर्वे वेसवार इति स्मृतः'-इत्यपरे । आज्यसिद्धो घृतपकः । सामितः समिताकृतो मण्डकादिः । समिता गोधूमचूर्णम् । फेनकोऽपूपवि- शेषः । तल्लक्षणं ‘ विम्रद्य समितां शुष्कां विमलां नातिशर्क- राम् ॥ संबंधनाय गर्भार्थ खरपाके घृते पचेत् । घृतपूरसमाकार यथाभिषेतविस्तृतम् ॥ फेनकं फेनसंकाक्षं कुर्यात्सूपविधानवित्'- इत्युक्तः । घोलो दधिविकारः । उक्तंच,-‘ ससारासारपादार्ध- समाम्बुमथितं द्धि ॥ क्रमेण घोलमथिततकोद्स्वित्सितोद्कं '- हाते । सौरावः स्वौरकः । तळक्षणम,- ‘ मांसं निरस्थि सु- स्वित्रं वेसवारेस्युसाधितम् ॥ सारितं शीतळं स्वच्छं ध्विः रवोरकः स्मृतः'-इति । खानिष्कः परिञ्चष्कामिषभेदः, वेस- बारामिषभेद इत्येके। अन्येत्वाहुः, ‘ सौरावस्तु स विज्ञेयो रसो योऽलवणस्तजुः ॥ स एव वेसवारेण मिश्रः खानिष्क उच्यते'- इति । संतानी क्षीरस्योपरितनो भागः । मांसजो रसः मांस. जो मिःकाथः । नारिकेलोदकं द्रवावस्थं नारीकेलं, तत्स्थं वा बदकम् । स्वादु वापीवारि मधुरदीधिकातायेम् । ओझिदं जछं भूमिं बझिद्योर्ध्वं निर्गच्छद्वारि । बर्तिकादयः कुक्कुटाम्ता विष्कि- राः । तत्र वर्तिका वर्तकसद्दवी ततोऽप्यल्पा । वर्तको वार्तागद्द- ल्पस्तद्भेदों महान् । इन्द्राभः कङ्कभेदो विचित्रवर्णः । गोनदौँ गोनदः । गिरिवर्तिका वर्तिकामेदः पर्वतचारी । वरशूरोऽ- त्यन्तशौर्यवान् । सारपद्ः कङ्कभेदः चारुगातिः । वरकः प्रसिद्धः । कुक्कुभः कुक्कुग्रद्धोचारी । आरटो वोरटी । मयूरः नीइकण्ठः । श्वतपत्रो दार्वाघाटः । तछक्षणं, ‘ दारूणामाहननादार्वाघाट- स्तु दीर्घचंञ्चुीग्रिराः । कर्बुरवर्णों लोके पथितोऽसौ काष्ठकुट्रकः पक्षी'-इति । कुक्कुटस्ताम्रचूडः। एतत् सर्वं वातपित्तमम् ॥५५।६०</p>
+<p>श्लेष्मलं वातपित्तन्नं तालदूनरपुष्पकः ॥६१॥ मेदे विदायों काकौल्यों वृध्दार्द्धी जीवकर्षभौ ॥ कलम्बुकाकञ्चुटको तथा क्षीरपलाण्डुकः ॥६२॥ लक्ष्मणोपोदका सूर्यपण्यौं पुष्पं मधूकजम् ॥ ळुङ्गमांसं व्यक्षतालखर्जूरादेः फलाप्रजौ ॥ ६३ फलं रम्भाकोलचारसौवीरं चाथ पाकिमम् ॥ तूदद्राक्षाम्रातशेछपनसं करमर्दकम् ॥६४॥ बालं कुष्माण्डकं खण्डमत्स्यण्डी गुडसटकाः ॥ क्षीरक्षीद्रसिताशाकेक्षुभक्ष्या घृतपूरकाः ॥ ६६॥ नवनीतं घृतं क्षीरं श्रृतक्षीरजमाहिषे ॥ द्धिनी दाधि सश्वेतं तकं स्वाद्रिश्जो रसः ॥६६ तैलं भूनिम्बशेल्वक्षकोलाक्षोटातिमुक्तजम् ॥ चारार्कवल्ठीजीवन्तीनारिकेलमधूकजम् ॥६७॥ कर्कार्वेवॉरुकूष्माण्डकालिङ्गत्रपुसादिजम् ॥ कुलिङ्गकुकुटौँ प्राम्यौँ गोधा च गवयो रुरुः॥६८ वन्यो गौश्चमरो रोही सुमराद्या महाम्रगाः ॥ हंससारसकादुम्बबककारण्डव प्रवाः ॥ ६९ ॥ गृगालकण्ठचकाह्बबलाकारकशीर्षकाः ॥ नन्दीमुखः काकतुण्डः सुमुखो मणितुण्डकः ७० शराटिका घनारावः कोशकाल्यम्बुकुकुटी ।। उत्कोश आरा भारुण्ड आटिः पुष्करशायिका ७१ पुण्डरीकाक्षकाचाक्षमछिकाक्षाश्वकेशरी ॥</p>
+<p>चुछकीकूर्मकुम्भीरशिशुमारोद्रकर्कटाः ॥</p>
+<p>नकादयः पादिनोऽथ शङ्खशम्बूकशुक्तयः ॥७३</p>
+<p>कपर्दकः शङ्खनको भल्खकाद्याश्च कोशिनः ॥</p>
+<p>ताळदुस्ताळहक्षः । नरपुष्पको नरफुङः । मेदे महामेदा मेदा व। विदायौँ विदारी क्षीरविदारी च । काकोल्यौ काकोली सीरकाकोळी च । वृष्यर्द्धा वृद्धिः ऋद्धिश्र । जीवकर्षमौ बीवको ऋषभश्च । कङम्बुकाकञ्चुटको जल्रवाकविद्येषौ । सीरपलाण्डुः सक्षीरो मधुरः पलाण्डुभेदः । लक्ष्मणा रक्तविन्दु- च्छदा । उपोद्का उपोद्की । सूर्यपर्ण्यौ मुद्रपर्णी माषपर्णी च । पुष्पं मधूकजं मधूककुसुमं फलवज्रश्यम् । लुङ्गमांसं मातुलुङ्गस्य त्वकेशरवर्जितो मध्यभागः । त्र्यक्षादिनां फल्मग्रजश्च । तत्र इयुक्षो नारिकेळः, तालो दीर्घतरुः, खर्जूरी स्वादुमस्तकः । आदिशब्दादन्येभ्येवंविधाः । अग्रजो मस्तकमज्जा । रम्भादीनां त्रयाणां फलं; तत्र रम्भा कदली, अङ्गोलोऽङ्कोटः, चारः पि- याछः, सौवीरं मखदेशजं मधुरं महद्रदरम् । पाकिमामिति नूदादेः फल्पदुस्य विशेषणम् । तूद्मुत्तरापथजं, द्राक्षा गोस्तनी, आम्रातमाम्रवाटं, बेलु श्ठेष्मातकं, पनसः कण्टकि- कलः, करमर्दकं कराम्छकम् । पाकिमं पकम् । बार्छ कोमछं कू- ब्माण्डम् । खण्डमत्स्यण्डीगुडा इसुविकाराः उक्तंच,-‘इक्षो र- सस्य सलमत्र्यंशार्थाङ्विमलामलाः । विकाराः फाणितगुड- मत्स्यण्डीखण्डशर्कराः-'इति । सट्कः ''खवङ्गव्योषखण्डेसु द्धि निर्मर्थ्यं गाळितम्। दाडिमबीजसंयुक्तं चन्द्रचूणीवचूणितम्। सट्टकं तु ममोदाल्यं नलादिभिषदाहतं-' इत्युक्तः । क्षीरादिभिः इता भक्ष्याः । तत्र क्षीरं दुग्धं, होद्रं मधु, सिता शर्करा । शार्क पिण्डः पयसालोडच साधितः। घृतावगाहितः पकः स्यादेष घृत- पूरकः " इत्युक्तः । नवनीतघृतक्षीराणि प्रसिद्धानि । घृतक्षीर- जमाहिषे द्धिनी, श्रृतक्षीरजं कथितक्षीरजं, माहिषं महिषी- झीरजम् । द्धि सम्वेतं शर्करामिश्रितं दाधि । तकं स्वादु मधुरं तकम् । इक्षुजो रसः इक्षुरसः । भूनिम्बादीनां त्रपुसान्तानां तैलं, तत्र भूनिम्बः किरातातेक्तः, रोलुः श्ठेष्पान्तका, अस्रो बिभी- तकः कोलं बदरं, अक्षोटः कर्पराजः, अतिमुक्तो माधवी, चारः पियालः, अर्कवल्ली आदित्यभक्ता, जीवन्ती स्वर्णजीवन्ती, नारिकेलह्म्यक्षः, मधुको मधुकडुमः, ककोरुः व्याख्यातः, एवाँरुः कर्कटी, कृष्माण्डं पुष्पफलं, कालिङ्गं कालिन्दं, त्रपुशं वालुकं: आदिशब्दादन्यान्यप्येवंविधानि । एषां फल्रमज्जातः मा यस्तैव्रमुत्पादयन्ति । कुलिङ्कुकुटौ प्राम्यौ कुलिङ्गश्रटकः, कुकुरस्ताम्रचूडः, ग्राम्यौ ग्रामचारिणौ । गोधा षण्डः । गवयादयः स्टमराद्यन्ताः महामृगाः आरण्याः पत्रावः । तत्र गवयो गवाकारः सास्नाककुदरहितः । रौताति रुहः, गङ्क्षणं, - 'विकटबहुविषाणः शम्बराकारदेहः सछिछतटच- स्त्वाच्छम्बरेम्यो विभिन्नः ॥ त्यजति शरीद रगूङ्गं रौत्यतोड- सौ रुरुः स्यात् प्रचुरमृगविशेषः मायशश्वेदिदेशेः” । वन्यो गौ- र्रण्यचरो गोभेदः । चपरः केशपृत्युः गोसदृशः । रोही रोइतिकः । मृमरो मरस्याकारश्चमरसदृशः वेगवान्, महाशूकर इत्येके । आदिशब्दादम्येऽप्येवंविधाः । इंसाधाः क्रौआधन्ताः जलपक्षिणः । इसो मानसौकाः, सारसो लक्ष्मणः, कादम्बः कलहँसो धूसरपक्षः, वकः पाण्डुरः क्षुद्रमत्स्यादः, कारण्डवः काकवको दीर्घाङ्गिः कृष्णवर्णः, फ्रुवो महाममाणमसेवगलः, গুगান্তরতঃ কাতৰতাকঃ, বঙ্গান্তপ্রসবাকঃ, বন্তাকা বিয়- कण्ठिका, रक्तशीर्षको रक्तशिराः सारसभेदः। ‘ नन्दीमुखः स्यास्पत्राटी कूलचारी विहज्जमः । आडीमेदो लघुश्चित्रवर्ण- वायसतुण्डः, सुमुखः शोभनमुखो भारूण्डभेदः, मणितुण्डः तरन्तः, वाराटिका गर्गराटी खादिरवर्णा, घनारावश्चातकः, कोशकाली पद्मकोशनलिनी, अम्बुकुकुटी जलकुकुटी कृष्णवर्णा, चक्तोशः कुररमेदः, आरा आरामुखी, भारूण्डः संघातचारी, आ- टिः आहिः, पुष्करशायिका पद्मशायिनी शैवाळादा, पुण्डरीका- क्षः पद्मनेत्रः पद्मकन्दादः, काचाध्रमछिकाक्षौ ‘ स्थित्वा चिरं नभासे वीक्ष्य जलाशयान्तर्मस्तयं ततः पतति लोष्ठवदम्बुमध्ये। काचाक्ष एष कथितथ कपर्दकाक्षः शुक्राक्षशुक्रशवलुः स तु मछिकाक्षः-'इत्युक्तौ, केसरी सटावान्, कोनीलः झ्यामपृष्ठः अतोदरः पानीयवर्तिकाख्यः, रोहिणी लोहितवर्णा, महुर्ज- बकाकः, क्रोञ्चः क्रोञ्चसंज्ञः । आदिशब्दादन्येऽप्येवंविधाः। चुछकीत्रभृतयो नकाद्यन्ताः पादिनो जलेत्रयाः, पादिनश्वरण- वन्तः । तत्र चुल्लकी ग्रिभुमारमेदः स्वल्पः, कूर्मः कच्छपः, कुम्भीरो महानक्रसदृश्चः, त्रिशुमारो द्रत्याकारोन्तर्वरुको बहि- र्मिश्वासमुक्, उद्रो जलविडालः, कर्कटः कुलीरः, नको रज्वाकारः, आदिराब्दादन्येऽप्येवंविधाः । शङ्कादयो भल्लूकाद्यन्ताअ कोशिनो जलेशयाः, कोशिनोऽस्थिमध्यस्थाः । तत्र ज्ञक्वः कम्बुः, शम्बूकशुक्तिके मसिद्धे, कपर्दको वराटकः, शङ्घनकः भुद्रशङ्खा, भल्लूको महान् कपर्दंकः, आदिशब्दादन्येप्यवं विधाः । एतत्सर्वे वात्पित्तमं कफकरं च ॥ ६१-७३ ॥- वातपित्तन्नमकफं चञ्चहि। सफज्जमोथिकाः ॥७४॥</p>
+<p>पकं परूषकाश्मर्यपाटलासिञ्चतीफलम् ॥ गोधमधान्यं च गुडें। जीर्णधौतौ सितोपला॥७४ पुष्पाम्भोऽथ कुरङ्गर्शश्वदंष्ट्रारामशम्बराः ॥ करालः क्वतमालश्च चारुष्कप्रषतोरणाः ॥७६॥ वरपोतः कालपुच्छरङ्कगोकर्णगोमृगाः ॥ मण्डमूलः कोट्टकारो राजीवशरभादयः॥ ७७ ॥ म्रगाश्च कोरवर्तीककुरुवाहुयथालकाः ॥ सारङ्गनसुकारक्तवत्मवार्तिरिकुकुभाः ॥ ७८ ॥</p>
+<p>कुतित्तिरिश्चोपचक्रककराद्यास्तु विष्किराः ॥</p>
+<p>चञ्चुर्नाडिकाकारपत्रः । हिस्फिज्जो बृहत्पत्रो मेथिकाभेद- स्तुरुष्कत्रसिद्धोऽश्वभक्ष्यः । मेथिका मेथी । पक्रमिति परुषादि- फलचतुष्कविषयम् । तत्र परूषको मृदुफलः, काइमर्यः श्रीपर्णी, पाटला वसन्तदूती, सिञ्चती उत्तरापथजा मुष्टिप्रमाणार्थतम- धुरफळा बदरी । गोधूमाख्यं शूकधान्यम् । गुडौ जीर्णधौतौ जीर्णः पुराणः, घौतः शोधितः । सितोपला शर्करा । पुष्पाम्भः सुरमिकुसु- माथिवासितं तोयम् । कुरङ्गादयः शरभाद्यन्ताः मृगाः । तत्र कुरङ्ग अतुरङ्गः । ऋक्षो नीलाण्डो राजाख्यः । खदंष्ट्रा ‘चतुर्दष्ट्रीऽ- तिदुष्टकर्फट ' इति कार्तिकेयपुरे भसिद्धः । रामेा महान पुरुषवर्णो हिमवाते । शम्बरो विकटबहुविषाणः । करालोऽधोनिष्कान्त- दन्तः कस्तूरीमृगः । क्रुतमालः संघातचारी । चारुष्कः चारुस्वल्पः। ष्टपतो बिन्दुभिश्चित्रितः । उरणो रूपकः । वरपोतः श्रेष्ठगावः । काल्रपुच्छः सीत्कारकः । रङ्कोईाण्डेपारः । गोकर्णो बहुविन्दुः बहुश्रृङ्गः । गोमृगो गोसदृशः । मण्डमूलो मलिनाङ्गः । कोदृकारो घटकारः । राजीवो महापर्णः । तुर्भिश्वरणैरघः । चतुर्भिश्वरणैरूघ्वे काइमीरे बरभो मुग ' इत्युक्तः । आदिशब्दादन्येप्येवंविधा ज्ञेयाः । चकोरादयः ऋकराद्या विष्किराः पशिणः । तत्र चकोरो रक्ताक्षो विषसूचकः । वर्ति- को वनचटकः स्वल्पसंघातचारी, कुरुवाहु कुरुकुरुकः । स प्व वाधौंणसः । तङ्क्षणं,-‘ नीलग्रीवो रक्तशिराः शुऋपक्षो विहङ्गमः । स वै वार्धाणसः मोक्त इत्येषा नैगमीश्चतिः'-इति । यथाछकः “यथालकोसौ यवगांडिरेति लोके मसिद्धापरनाम- धेयः । रूष्णोदरः कर्बुरकृष्णवणेशीर्षो भवेद्रूसरवर्णदेहः'-इत्युक्तः । सारङः कृष्णशवल्धातकाकारः । नप्तृका ‘नप्तृका चटका- ल्याता लोके गडूचिकाभिधा । गुजारकारिणी स्वल्पा पाण्डुरा पाण्डुरोदरा'-इत्युक्ता । रक्तवर्मा रक्तचरणो छावभेदः, स्थलचरकुकुभ इत्यपरे । वातिरिः स्वल्पकपिअलसदशः । कुकुभः नोलच्छाविः रूप्णगलः स्याद्रामचटकारुतिः । कुकुभः कुक्तरारावः स्थळजो रक्तवर्त्भकः'-इत्युक्तः । कुतित्तिरिः पाण्डुकापिअलतिचिरिभेदः । उपचकश्रकदलः कृशचञ्चुमदो- विलः, स्थलचकवाक इत्यन्ये।ककरः कितिराब्दकरणाद ककरः स्यात्पीतकृष्णगललोहितपृष्टः । कृष्णपादयुगचश्चविभाग- ह्याइलेषु विहगः प्रथितोऽसौ ” इत्युक्तः । आदि्धाव्दादन्येष्येवं- विधाः । एतत्सवें वातपित्तघं श्ठेष्मोदासीनं च ॥ ७४-७८ ॥</p>
+<p>इति बो 3देवीये सिद्धमन्त्रत्रकारो वातपित्त घवर्गाः॥ कफानिलवं देवाहं हिंसाकट्फलमुष्ककाः ॥७९॥</p>
+<p>धर्मिणोश्मन्तसरलमधुदुपारिभद्रकाः ॥</p>
+<p>स्तुही करीरबकुलौ करमर्दोम्लवेतसः ॥ ८० ॥</p>
+<p>श्रीवेष्टको गुग्गुलुश्च करञ्जच्छदनाङ्क्रों ॥</p>
+<p>पत्रफं सैर्यको रास्ना निर्गुण्ड्येरण्डमार्कवाः॥८१॥</p>
+<p>वर्षाभू वपुषा मुण्डी तेजोवत्यश्वकन्दकः ॥ तर्कार्याघाटबृहतीरामठीदेवसर्षपाः ॥ ८२ ॥ कङ्कोलकुष्ठं कर्चूरतालीसं कोचपुष्करे ॥ ८२ ॥</p>
+<p>जीरकं बाष्पिका बस्तमोदा मातङ्गविष्पली ॥</p>
+<p>तुम्बरुः शतपुष्पा च भार्गी कालाञ्जनी वचा ८४</p>
+<p>वत्सादनी कङ्गणिका शेफाली बद्धदारुकः</p>
+<p>शिरीषिका कर्कटाव्हा फलमश्मन्तधन्वनात् ॥८५</p>
+<p>पलाशवेल्लेभबलामिश्रेयाजातिमलकात्॥</p>
+<p>पकं वृक्षाम्लकोशाम्रत्रपुशं शुष्कमाम्रकम् ॥ ८६</p>
+<p>मजाऽक्षादस्थिभछाताल्छङ्गात्त्वग्बीजकेसरम् ॥</p>
+<p>कुन्दुरुर्विडकासीसं गोरुचिर्मगजा नखम् ॥८७</p>
+<p>पक इक्षो रसो वाप्यम्बूष्णाम्भः शैशिरं जलम् ॥</p>
+<p>दुग्वं शृतोष्णं करभीक्षीरं कारेणवं दाधि ॥ ८८ ॥</p>
+<p>तकं च कूर्चिका मस्तु तैले एरण्डनिम्बजे ॥ कुछत्येस्तत्कोलय वैर्युवः काम्बलिकः खलुः ॥८९॥</p>
+<p>देवाहो देगदारुः । हिंसा कन्थारी । कट्फलः सोमवरकलः । मुब्कको मोक्षः । धर्मिणो धन्वनः । अञ्मन्तोऽम्लोटजः । सरल- श्रीडा । मयुको मयुद्रनः । पारिभद्रः कण्टकर्किशुकः । स्नुही समन्तदुग्वा । करीरो गूहपत्रः । वकुलो मद्यदोहदः । करम- र्दी क्षीरफ छ। । अम्छवेत सो वेतसाम्छः । श्रीवेष्टकः श्रीवासः । गुग्गुलुर्महिषाख्यः । करअच्छद्रनाङ्कुरौ कग्ओ नक्तमालस्तस्य छद्नं पत्रं, तस्यै शङ्करोऽभिनवोद्धेदः । पत्रकं गन्धपत्रकम् । सैर्यकः कुरण्टकः । रास्ना एछापर्णी । निर्नुण्डी सिन्दुवारकः। विषा । मुण्डी कुलहलः । तेजावती तजोहा । अश्वछन्दा अश्व- गन्धा । तर्कारी आग्निमन्थः । आघाटो अपामार्गेः । बृहती सिंही । रामठी काण्डीरमेदः । यदाह वाष्यचन्द्रः ,-“ इरितो द्विविधः मो क्तो काण्डीरस्तत्वदार्श्वामिः । कटुकं कटद्देशादौ भक्षयन्त्याम- मेव छ ॥ द्वितीयस्त दवोद्धदो रामठेति च गीयते ” इति । देवस- र्षपो गौरसर्षपः । काल्र्याकः काळिकाश्चाकः । अम्ल्लिकन्दः “ अभ्छिका स्वरपाविदेपा सुकुमारारपनाडिका । प्रायेण का- मरूपादौ तत्कन्दश्रार्शसे हितः " इति वाष्पचन्द्रोक्तः ? स्निग्ध सिद च मूलकं स्नेहपकं मूलकं हरित्पर्णम् । कङ्कोलं कटुकफ, छम् । कुष्ठं पाकलम् । कर्चूरः शठी । तालीसं ताली- सपत्रम् । चारश्चारकः । पुष्करं पुष्करम्लम् । जीरकमजाजी ।</p>
+<p>हिङ्खपत्री । अजमोदा बस्तमोदा । बाष्पिका मातङ्गपिप्पद्धी गजपिष्पत्ती । तुम्बुरुः तीक्ष्णत्वक् । ज्ञतपुष्पा मिसी । भागीं द्विजयाष्टिः । कालाअनी नीली । वचा उग्र- गन्धा। वत्सादनी सुदर्शनी। कङ्गणि हा ज्योतिष्मती । शेफाली पुष्पवार्षणी। दृद्धदारुको वेछरी । तछक्षणमष्टाङ्गसंग्रहे,--- "त्रिकोणकाण्डा सुवहुप्रताना फलेषु पीता कुसुमेषु रक्ता। पत्रैः सुदुग्घैर्मृदुरोमवाझिस्ताम्बूऌतुल्यैर्घनमूलकन्दैः”-इति। शिराषिका ढण्डणिका । कर्क्तटाहा कर्कटयृङ्गी । अद्रमन्तादीनां मूलकान्तानां फल्रम् । तत्राइमन्तोऽम्लोटजः । धन्वनो धर्मणः । पत्नाशः किं- शुकः । वेछं विडङ्गम् । इभवरुा नागवळा । मिश्रेया मधुरिका। जाती माङती । मूलकं इरित्पर्णम् । पकामीति वृक्षाम्लादि- फल्त्रयविशेषणम् । तत्र वृक्षाम्लं तिन्तिडीकं, कोशाम्लं छा- क्षाटक्षफलं, त्रपुसं वाछकम् । गुष्कामाम्नं शुष्कचूतफलम् । म जाक्षाद्विभीतकमञ्जा । आस्थि भछाताइछातकास्थि । लुङ्गा- शहनीखपुरः । विडं विडलघणं, नासीसं थातुकाशीसम् । गोरा चिः मोरोचनः । मृगजा वस्तूरी । नखं गम्धनखम् । पक इक्षा रसः । वाप्यम्बु दीर्घिकाजलम् । उष्णाम्भः कार्यो- ष्णमुद्कम् । शौशिरं जलं शिशिरर्तुसंबन्धादुत्पन्नातिशय- बीत्यं भौमं तोयं, दिव्यस्यानार्तवत्वदोषात् । दुग्धं शृतोष्णं कथितं कोष्णं क्षीरम् । करभीक्षीरं उष्ट्रीदुग्धम् । कारेणवं दाधि इस्तिनीदघि। तकं कालसेयम्। कूर्चिका कूर्चीमण्डः। मस्तु द्यि- मण्डः । तैले प्रण्डानेम्बजे एरण्डफलनिम्बफलतेले । कुलत्येः कृतो यूषः, तत् कोछयवैर्यूषः कुलत्थवद्रयवजो यूषः । काम्ब- लिको व्याख्यातः, खलअ । एतत्सर्व श्लेष्मवातइ- रम् ॥ ७९-८९ ॥ पित्तलं कफवातघं वरुणः करुणोऽगुरुः ॥ शिग्वर्कालर्ककण्टालीभूस्तृणं मरिचः क्षवः ॥९०॥ काण्डिरस्तुलसी स्वास्यं ताम्ब्लीशृङ्गवेरिका ॥ फणिजकश्च चाङ्गेरी पिप्पलीमूलाचेत्रकम् ॥ ९१ ॥ चव्यं त्वचा च वाराहीकन्दो लशुनगृझनौ ॥ पुन्नाडवाक्ठचीवीजं लुङ्गीजम्बीरजं फलम् ॥ ९२ ॥ चिश्चावार्ताककालिङ्गकर्कावेंवारुपाकिमम्॥ पीछपणं बालबिल्वं तोदनं शीर्णवृन्तकम् ॥ ९३ ॥ मरिचेला दीप्यगन्धाऽऽसुरीसर्षपरामठाः ॥ ग्रलिकालवणं स्वर्जियवे।षक्षारगन्धकाः ॥ ९४ ॥ कु सुम्भश्च कुलत्थाश्च क्षारकूपाम्बुशुक्तकम् ॥ मद्यं मुत्रं काझिकं च सोवीरकतुषादेके ॥ ९५ ॥ खलः काम्बलिकश्चेव गोरसेन विपाचितौ ॥ तेलं मुलकजीमृतकुटजार्ककरञ्जम् ॥ ९६ ॥ विड क्रक्षेडकोशाम्रतुम्वीसर्षपशिग्रुजम् ॥ ज्योतिष्मतींग्रदापांथपृथ्वाकाहस्तकर्णजम् ॥ ९७॥ आरुष्करं तोवरकं दवन्तीसप्तलोझवम् ॥ नीलिकाशङ्खिनीश्यामादन्तीकाम्पिलपीछजम्॥९८॥ देवाह्वचीडागम्भीरशिंशिपागरुसारजम् ॥</p>
+<p>वरुणः सेनुवृक्षः । करुणः छगळाल्यः । अगरुः जोङ्गकः । शिग्रुः शोभाञ्जनकः । अर्को रूपिका । अलको मन्दारः । कण्टाली कण्टकारिका । भूस्तृणं माला तृणम् । मरिचो जम्बी- रशाकं तछक्षणं, "जम्बीरगांधे हरितं यदम्छकटुकं रसे । शाकं जम्बीरमित्युक्तं जम्भजं चोत्तरापथे-" इति । क्षवः छिक्तिका । काण्डीरो व्याख्यातः । तुलसी देवदुन्दुभिः । स्वास्यं सुमुखः ताम्बूली नागवल्ली। शृङ्गवेरिका गोजिह्याभेदः । 'शृङ्गवेरवदा इत्य भृङ्गवेरी विभाविता । कुस्तुम्बुरुवद्द्रहत्य तुम्बुरुणि वृहान च''इत्येके । फणिज्जको मरुवकः । चार्क्नेयम्लपत्री । पिष्प- लीमूलं ग्रन्थिकम् । चित्रको वहिः । चव्यं चविका । त्वचा गन्धत्वक् । वाराहीकन्दः “ क्षीरान्विता मूलकतुल्यकन्दा सप्ता- ष्ट्रगता सितरक्त काण्डा । विभांत या पछवमष्टश्रव्दात्स- कञ्चुकी श्वेतवपुर्वरेण्या-" इत्यष्टाङ्गसंग्रहे। " शाककर्कशवाराह- टपणा सारकन्दका । ताम्बूळवळीच्छद्वद्वाराही गृष्टिकोच्यते-” इत्यन्यत्रोक्ता वा वाराही,तस्याः कन्दः । छ शुनो रसोनः । गुझनः पछाण्डु भेदः । तथाच वाष्पचन्द्रः-“गन्धाकृतिरसैम्तुल्यो गृअनस्तु पढाण्डुना । सूक्ष्मनालाग्रपत्रत्वादिद्यते- सौ पलाण्डुतः-” इति । पुन्नाडबाकुचीबीजं पुन्नाड एड- गजः, बाकुची सोमराजी, तयोर्बीजम् । लुङ्गीजम्बीरजं फलं लुङ्गी मातुलुङ्गी, जम्बीरो दन्तग्नठः, ताभ्यां जातं फ उम्। पाकिम- मिति चिश्वादिपश्च कविशेषणन् । तत्र चिश्वा चुक्रिका । वार्ताकं द्वन्ताकम् । कलिन्दः कालिङ्गम् । कर्काष्ठ व्याख्यातम् । प्र्वाहः कर्कटी । पीलूषणं कटुरसं पीलूफलम् । बालविखं कोमछबिल्वफलम् । तोदनं राजमियं शीतफलम्, रावणाम्झिके- त्येके । शार्णहन्तकं मुखवासकफलं, कर्वरकमित्येके, क्षरपत्रक- मित्यन्ये। मरीचं तीक्ष्णम् । एछा स्थूलैछा। दीप्यो यवानी । गन्त्रा पशुगन्धा । आसुरी राजिका । सर्षपः सिद्धार्थः । रामठो हिङ्गु । गुलिकालवणं पाकातिघृतत्वाहुटिकाभूतलवणम् । स्वार्जे स्वजिक्षारः । यवश्वारो यावशूकः । ऊषरा ऊषकः, 'ऊषरमृत्तिकापाक' इत्येके। गन्धको लेलीनकः । कुसुम्भकुङत्यौ धान्यविशेषो । शारकूपाम्बु शाररसं कूपोदकम् । शुक्तं चुकं तछक्षणम्,-" यन्मद्यादि शुचौ भाण्डे सक्षौद्रगुडकाञ्चिक म्; धान्यराशौ त्रिरात्रस्थं शुक्तं चुक्रं तदुच्यते-” इति । आदिशब्देन मधूकपुष्पजादिग्रहणम् । उक्तं च-‘मधूकपुष्पे- क्षुरसगुडपीलुफ आदिभिः । साधितं जातमत्यम्लं गुक्तं च तन्मतं-" इति । " फलादीन्यभिषूयन्ते सस्नेइलवणानि यत् । तदाहुः शुक्तमपरे सन्धानाभिषुता- भिदः॥ मद्ये दत्ते जङस्थाने मद्यसुक्तं तदेव तु। मधुशुक्तं तु माध्वीके गुडगुक्तं गुडोदके ॥ इक्षुगुकं चेक्षुरसे इत्थनन्या नि कल्पयेत्'' इत्येके । “ सर्वे पश्चरसं मर्द्य का जान्तरवशा- बदा । त्यक्तान्यरलमम्छत्वं याति शुक्तं तदोच्यते-” इत्यन्ये । मर्य द्राक्षादिसन्धानं; उक्तं चाष्टाङ्गस रहे “ द्राझेक्षु पाक्षिकं शालिरुतमत्रीहिवअमाः । मदाकरं यदेभ्योन्यत्तन्मधमतिरूप- कं "-इति । मूत्रं गोमूत्रम् । काजिकं धान्याम्छम् । सौवीरं गोधूमकाजिकम, निस्तुषयवकाजिकमित्येके । तुषोदकं यव- काझिकम् । खुछः काम्बलिकथ गोरसेन विपाचितः गोरसः तकम् । मूलकादीनामगरुसारान्तानां तैलम् । तत्र मूलकं हरित्पर्ण, जीमतो देवदाली, कुटनो क्त्सकः, अर्को रूपिका, करओ नक्तवालः, विडङ्गं वेलं, क्ष्वेडः कोशातकी, कोशाम्रं लाक्षावृक्षफलं, तुम्बी अलाबुः, सर्षपः सिद्धार्थः, शिग्रुः सौभा- अनकः, ज्योतिष्मती ऋडुंणिका, इङ्गुदी तापसतरुः, पार्था आदित्यमक्ता, पृथ्वीका बाध्यिका, कृष्णजीरकमित्येके, हस्ति- कणें। रक्तेरण्डकः महापर्णो भूशाल इत्यन्ये, अरुष्करो भछातः, नुवरको व्याख्यातः, द्रवन्ती शम्बरी, सप्तछा चर्मसाहा, नीलिका कालाजनी, राह्विनी यवतिका, व्यामा व्याममूला त्रिवृत, वृद्धदारुक इत्येके, दन्ती निकुम्भः, कम्पिछे। एक- वर्णः, पीलुस्तीक्ष्णतरुः, देवाहं देवदारु, चीडा सरलः, गम्भीरः सारतरुविशेषः, केचिन्मण्डीरं पठित्वा शिरीषं व्याचक्षते, शिंशिपा रूष्णसारः, अगरुः जोङ्गतः; एषु मूलकादीनां बीजानि, देवाहानादीनां सारः । एतत्सर्वे केष्मानिलघं पित्तकरं च ॥ ९०-९८॥- अपित्तं कफवातव्रं बिल्वः पत्तूरकोर्जकः ॥ ९९ ॥ आईकं रेणुका मध्यवातींकं चाम्लदाडिमम् ॥ शुष्के कोलकणे वङ्गकासीसे सीधुराक्षिकः ॥ १००॥</p>
+<p>बिल्वो मालूरः । पत्तूरो लेहमारः । अर्जकः प्रसिद्धः । आ- ईकं शृंगवेरम् । रेणु हा कौन्ती । मध्यवातीकं मध्यं नातिकोमलं नातिजरठम्। अम्लहाडिमं अम्लरसंदाडिमीफलम्। जुष्के कोल- कणे कोलं बदर, कणा पिप्पछी । वङ्ग हासीसे कामीसत्रपुणी । सीधुगासकः आसिको विभात तत्वक् कृतः, आसिक्या सरया कत इति जेज्जटः । एतत्सर्वे क्वेप्पानिवमं पित्तोदासीनं च 11 99-200 11</p>
+<p>तद्वच्छिग्रुफलं चौतो रसः स्नेहोल्पापेत्तलः ॥</p>
+<p>विामूफलं खेतमरीचम् । चौतो रसः सहकारफळवृन्तनि- र्थासः । चौतरनेहः सहकारफलमज्जतैलम् । एतत्त्रयं तद्वत्कफवा- तमं, अल्पपित्तलं किंचित् पित्तलम् ॥-</p>
+<p>कफपित्तहरं जम्बूः खादेरस्तिनिशोऽशनः १०१</p>
+<p>पिप्पलोदुम्बरवटपिप्पलीगर्दभाण्डकाः ॥</p>
+<p>कोविदारामकोशाम्राप्रियालाङ्कोलसलकी ॥१०२</p>
+<p>करञ्जशेलकम्पिछकिङ्किरातविकङ्कताः ॥</p>
+<p>रोध्रार्ज्जनबलामोटाभूर्जपिण्डीतकार्गटाः ॥ १०३</p>
+<p>श्वेतचन्दनपत्तङ्गे देकाऽविवृक्षवत्सकाः ॥</p>
+<p>काकोदुम्बरिका पूगः कतकष्टिण्डुको धवः १०४</p>
+<p>पटोलीकारवछीन्द्रवारुणीक्षीरमोरटाः॥</p>
+<p>गुआमेदोगलालजाकूर्चपर्णीदुरालभाः॥ १०५ काकजङ्घा निशा मुस्ता त्रायन्ती पुण्डरीयकः वालकं कटतूणं दूर्वा दुर्भों मरुवको नलः ॥१०६ ॥ वंशो बर्हिशिखा देवगन्धा ब्रह्मसुवर्चला ॥ हिलमोची चर्मरङ्गा विषमुष्टयेलवालुकम् ॥ १०७ शणपुष्पी हेमदुग्धा तिरिगिच्छि च माचिका ॥ लाक्षा जतुकरी पुष्पं धूकपुन्नागचम्पकात् ॥१०८</p>
+<p>पाटलार्काब्जिनीनिम्बलवङ्गबकुलाशनात् ॥</p>
+<p>निर्गुण्ड्या मूलकान्मोक्षात्केशरं पद्म नागयोः १०९</p>
+<p>अरण्यत्रपुसं बालवातींकं तालजो ऽङ्करः ॥</p>
+<p>ताम्रं रीतिर्वतेलोहं कांस्यगेरिकाहेङ्गुजाः ॥११०</p>
+<p>शङ्खाञ्जनाब्धिकेनालं सौराष्ट्री यासशर्कराः ॥</p>
+<p>शाल्यादि छिन्नजं लाजा माथितं धान्ववैकरे १११</p>
+<p>जले पलाशकाश्मर्यं तैलं यूबस्तु सुद्रजः ॥</p>
+<p>पटोलजो मूलकजो निम्बामलकजावपि ॥ ११२</p>
+<p>इति बोपदेवीये सिद्धपन्त्रप्रकाशे कफवातघवर्गः ।</p>
+<p>जम्बुः महास्कन्धा । खादेरो गायत्री । तिनिश स्यन्दनः । अज्ञनो बीजकः । पिप्पलेाऽश्वत्यः उदुम्बरः कृषिफलः । वटो न्ययोधः । पिष्पली प्रक्षः । गई- भाण्डकः छायाद्यक्षः । कोविदारः काञ्चनारः । आम्रं चूतः । कोशाम्रो ळाक्षावृक्षः । पियालुः चारः । अङ्कोलोंऽकोठः । सल्लकी गजभक्ष्या। करओ नक्तपालः। रोलुः श्ठेष्मातकः । कम्पिल्लो रक्तवर्णः । किङ्किरातः किङ्किराङ्गः । विकङ्कतः ग्रावतरुः। रोवः तिल्वकः । अर्जुनः ककुत्रः । वला नागवला । मोटा जयन्ती । मूर्जो लेख्यपत्रः । पिण्डीत कः पिण्डारकः । अर्गटः आर्तगलः । श्वेतचन्द्नं शुक्र श्री वण्डम् । पत्तङ्गं पटरङ्गम् । द्रेका महानिम्बः । अविवृक्षो मेषअङ्गी । वन्सकः कुटनः । काकोदुम्बरिका फल्गुः । पूगः ऋमुकः । कनकोऽम्बुन गइनफ इः। टिण्टुकोऽरलुः । धतः शकग्रक्षः । परोत्री राजीफडा । कारवछी सुपवी। इन्द्रवाहणी वि ताछा। क्षीरमोरटो कोरटगुवः। गुआ काक्रणन्ती । मेदोगला मृगदन्ती । रुज्जांनमस्कारी । कूर्चपर्णी मिटवछी । दुरालभा यवासिका । काकजङ्घा ध्वांक्ष- जङ्घा । निशा हरिद्रा । मुस्ता गाङ्गेरी । त्रायन्ती त्रायमाणा । पुण्डरीयकः प्रयोण्डरीकः । वाल्ठकं इविरम् । कत्तृणं ध्यामम् । दूर्वा शाहुलम् । दर्भः कु्वाः । मरुबकः स्वरबकः । नल्जो देवनलः । वंशो वेणुः । बर्हिशिखा मयूरशिखा । देवगन्धा आरामश्वीतला । ब्रह्मसुवचेला मण्डूकपणीं । हिलमोची जल- बाह्मी । चर्मरङ्गा आवर्तकी । विषमुष्टिः केशमुष्टी । एलवाकुक- मेलेयम् । शणपुष्पी घण्टारवः । हेमदुग्धा स्वर्णक्षीरी । तिरि- गिन्छि कण्टकरक्षः । माचिका माचिकम् । लाक्षा जतु । जनुकरा चक्रवार्तिनी । घूकादीनां मोक्षान्तानां पुष्पं; तत्र धूकः ईश्वरमछिका, पुनागः पाटलपुष्पं, चम्पकश्चाम्पेयः । पाटला वसन्तद्ती । अर्को रूपिका । आञ्जिनी पद्मिनी । निम्बः पिचुमन्दः । लवङ्गः चन्दनपुष्पः । बकुलो मद्यदोह्दः । अशनो बीजकः । निर्गुण्डी सिन्दुवारः । मूलकं इरित्पर्णम् । मोश्लो मुष्ककः । केशरं पद्मनागयोः पद्मं कमलं, नागं नागपुष्पं, तयोः केसरं किअल्कम् । अरण्यत्रपुसं वनवालुकम् । बालवा- तार्कं कोमल्टवन्ताकम् । तालजोडरस्तालस्याभिनवोझेदः । ताम्रं शुल्बम् । रीतिः ब्रह्मरातिः । वर्तछोइमारकृटम् । कास्यं घोषं, गौरिकं रक्तपाषाणः । हिङ्गुलो दरदः । शृह्यः कम्बुः । अअनं स्रोताअनादि। अञ्घिफेनः समुद्रफेनः। आलं हारितालम् । सौगष्टी तुवरी । यासशर्करा दुरालभोद्धवा शर्करा । शाल्यादि छिन्नजं छिन्नमरूढं शाल्यादिधाम्यम् । लाजा अष्टधान्यानि । मधितं दधिविकारः । धान्ववैकरे जले धान्वं जाङ्गलदेवास्थं, वैकरं विकरस्थं, विकरो वालुकां वीकीर्य कृतो जलाशयस्त- दुरथे जले । पलाशः किंशुकः, काइमर्यं श्रीपर्णी, तयोस्तेंडं म्बिधान्यमुख्यः, पटोलं राजफिलं, मूलकं हरित्पर्ण, निम्बः पिचुमन्दः, आमलकं धात्रीफलं, पटोलादीनां मुद्रादिसहितानां यूषाः कार्याः, तैर्विना यूषत्वाभावात् । एतत्सर्वे छेष्मपि- त्तनम् ॥ १०१ - ११२ ॥ वातकत्कप्रपित्तघं करञ्जीनिम्बपद्मकाः ॥ राजदुमागरत्यरुष्काः इतिन्दुः कटुका त्रिवृत् ११३ द्रवन्ती सप्तला दन्ती वासाभूनिम्बपर्पटाः ॥ नदीभछातगोजिह्वाकुचैलावृषगान्धिकाः ॥ ११४ । कठिलको गण्डदूर्वा क्षीरावी कल्पकस्तथा ॥ शाकं कछम्बुनाडीयमूर्वाकम्पिछकेबुकात् ॥ ११५॥ लाङ्गलीसुरणेरण्डाब्जिनीबिम्बीकलायतः ॥ पुष्पं करीरकाश्मर्यं पलाशार्ग्वधवत्सकात् ॥ ११६॥ शाल्मलीकाञ्चनागस्तिक्षणरोघ्राटरूषकात् ॥ फलपत्रे वटाश्वत्थवढयुदुम्बखेतसात् ॥ ११७॥ शिरीषाद्गर्दभाण्डाच फलं पर्पटकीधवात ॥ वनतिकाक्षकीजम्बुबिम्बीतिन्दुकटंकतः ॥ ११८॥ बलाप्रियंग्वश्वकर्णदीनकीबकुलादपि ॥ राजालाबोः कोशवत्या लवल्याः शुष्कपूगकम्। ११९ श्वेष्मातचीर्भिटे बाले नेपालो दीर्घपत्रकः ॥ मूचीपत्रो नीलपेरो लोहं लोहमलस्तृण ॥</p>
+<p>32011 शाल्यादि स्थलसंभूतं सक्तुर्भक्ष्याश्च सुपजाः माङ्गल्यको राजमाषो मुकुष्ठकुकुलायको ॥ १२१ ॥ सतीनस्त्रिप्रटाढक्यों मसुरश्चणकस्तथा ॥ हरेणुश्चेत्यादिशमीधान्यं नन्दीमुखी तथा ॥ १२२॥ श्यामाकः शान्तनुः कर्ङ्गमंधूली कोदवो यवः ॥ सरितुषारकूपाम्बु मधुनी क्षौद्रदालिके ॥ १२३ ॥ शतपत्रो भृङ्गराजः कोयष्टिर्जीवजीवकः ॥ बभ्रु खझनहारीतौ दुर्नासा गिरिशा जटी ।। १२४॥ लट्टा लद्दूषो गोक्ष्वेडः सारङ्गो वटहा पिकः ॥ कुलिङ्गः सुगृहा लोहपृष्ठः फाकारदुन्दुभि ॥ १२५॥ कतुयष्टिर्डिण्डिमाणचिरणीशुकसारिकाः ॥ मञ्जलीयंकदात्यहगोपापुत्रप्रियात्मकाः ॥ १२६ ॥ क्रम्भरुकृतः पाणविकः कोशकैरातकर्पराः ॥ वल्यलीकलविङ्गामिन्नडाद्याः प्रतुदाः खगाः॥१२७॥</p>
+<p>करआ उत्तन्डकी । निम्बः पिचुमन्दः । पद्मकः पद्मकाष्ठम् । गजहुमो छताश्वत्थः। अगस्तिः अगस्तिद्रुमः। अरुष्को भङ्घातः। कुतिन्दुः काकतिन्दुः । कटुका कटुरोहिणी । त्रिष्टत् कुम्भः । द्रवन्ती शम्बरी । सप्तछा चर्मसाढा । दन्ती निकुम्भः । वासा अटरुषः। भूनिम्बः किराततिक्तकः । पर्पटः पर्पटकः । नदी- भछातो जलमछातः । गोजिहा दार्विपत्रिका । कुचैका पाठाभेदः । रूपगम्धिका वस्तगम्धा । कठिछकः पुनर्नवाभेदः । गण्डदूर्वा गण्डाली । क्षीरावी दुग्धिका । कल्पको गन्धकर्चूरः । कुलम्बादीनां कलायान्तानां शाकम् । तत्र कलम्बुनोलकः नाडी बहुतीयजः । तद्भेदो नालिका श्वक्षणा ज्ञेया सान्या कल्रम्बुका”- इति । मूर्वा मधुरसा। कम्पिछो रक्तवर्णः । केवुकं पेचुका। छाङ्गली कलिहारी । सूरणश्चित्रदण्डः । एरण्डः पञ्चाङ्गलः । अब्जिनी पादीनी । बिम्बी तुण्डिकेरी । कलायो वर्तुछं शिम्बिधान्यम् । करीरादीनामाटरूषकान्तानां पुष्पम् । तत्र करोरो गृढ्पत्रकः । काष्मर्यः श्रीपर्णी । पछाराः किंशुकः । आर्ग्वधः शम्याकः । वत्सकः कुटजः । शाल्मली तूझिनी । काञ्चनः कोविदारः । अगस्ति अगस्तिष्ठक्षः । क्षणो मातुलानी । रोधकः तिल्वकः । आटरूपको वासकः । वटादीनां गर्दभाण्डा- न्तानां फलपत्रे । वटा न्यग्रोधः । अश्वत्थः पिष्पलः। वढी पिष्पल्छी । उदुम्बरः कृमिफलः । वेतसो वंजुलः। शिरीष भुकतरुः । गर्दभाण्डः छायावृक्षः । पर्पटक्यादीनां फलम् । तत्र पर्पटि पासिद्धा । घवः शकटाख्यः । वनतिका तिक्तपटोली । अक्षिकी शसिदा। जम्बूर्महास्कन्धा। बिम्बी तुण्डिकेरी। तिन्दुको विरछी । टङ्को मन्मथद्रावणः । बला वाटचालकः । मियङ्गः गन्धाप्रेयङ्गुः । अश्वकर्णः सस्यसंबरः । दीनकी आशीतकः। बकुछो मद्यदोहदः । राजालावुः मधुरालावुः । कोश्ववती कोशा. तको । लवली "धनस्निग्धहरित्मान्तप्रपुन्नाटसहक्च्छदा । सुग- न्धिमूला लवस्री पाण्डु कोमङवरकला-" इत्युक्ता । जुब्कपूर्ग शुष्ककमुकफलम् । क्षेष्मातं रोलुफ उम् । चिर्मिटं डङ्गरम् । नेपाळादयश्वत्वार इक्षवः । नेपालो नेपालदेशजः । दीर्घपत्रे । आयतपर्णः । सूचीपत्रस्तक्ष्णाग्रपर्णः । नलिपेरोऽसितपर्वा । लोहमली मण्डूरम् । शाल्यादि स्थलनं शाख्यादि धान्यम् 🖠 सकतः अष्ठयवादिचूर्गः । भक्ष्याश्च सूरजाः मुद्रादिकता मक्ष्यान मङ्गल्यादिहरेण्वन्तं शिम्बीधान्यम्। तत्र मङ्गल्यः पाण्डुरो मस्रभेदः । राजमापश्चत्र । मकुष्टको मपुष्टकः । कलायो वतुँलः । सतीनो महाकलायभेदः । त्रिपुटो लांकः । आहकी तुर्रो । मसूरी मसूरः । चण हो हयपियः । हरेणुः स्वल्पकलायभेदः । आ- दिशब्दादन्येप्येवंविधाः । नन्दीमुख्यादीनि यवान्तानि धा- न्यानि । तत्र नन्दीमुखी नोदुहिका नन्दीक्त्त्रेति जेज्जटा, निःश्वकयवक इति बाष्पचन्द्रः । दयामाकस्तृणवीजः । शाः न्तनुः शान्ति करः । कंगुः पियंगुः । माध्ली मर्कटतृण इति जेज्जटः, स्वरपो गोधूम इति बाध्यचन्द्रः । कोद्रवा कोरदूषः । यवस्ती- भगशूकः । सरित्त्वारकूपाम्बु सरिन्नदी, तुवारोऽवदयायः, कूपः प्रसिद्धः, तेषामम्बूद्रकम् । मधुनी क्षोद्रदालिके वयोर्लंक्षणम्, ‘‘मक्षिकाः पिङ्गलाः सूक्ष्माः क्षुत्राः स्यात्तत्कृतं मधु। कपित्रं दातिलं रेखि क्षौद्रमित्युच्यते बुधैः ॥ मधुराम्छकषायं तु दारु पत्रोपरि स्थितं" इति । वातपत्राद्योऽमिचूडाधन्ताः मतुदाः खगाः, मतुब भक्षयन्तीनि प्रतुदाः । तत्र शतात्रो राजशुकः । भृङ्गराजः "स्पाखुङ्गरा जो भ्रमराजनामो वनप्रियः काळवटाभिधानः । गो-, वेरकोऽसौ बहुधाविरावी सचूडशीर्थः प्रतुदः पतत्री ” इत्युक्तः । कोयष्टिः टिहिमः । जीवजीवको विषवर्श्वनग्रानिः । बच्चः कपिलवर्णः । हारितो हरितपीतवर्णः । दुर्नासा । गिरिशा पर्वतशायिनी । जयी जटावान् । छट्ठा पेचको ऽतिः रक्तपुच्छाधोभागः , भरबाजो भेदीछताच्य इत्येके । कट्व कोलहल्ष्टव केति लोके स्मृतः खादिवरवर्णपक्षः। सञ्चानचञ्चाकः, तिचंचुलाङ्गः सुदीर्घगुच्छः प्रतुदो विहङ्गः”- इत्यु तः । गोक्तेडो गोनद्भेदः । सारङ्थातकः । वटहा षठवाती । पिकः कोकिलः कुलिङ्गश्रटकः। सुगृहा पीतमस्तकः। छोइपृष्ठः कङ्कभेदः। फाकारः फाट्राव्दानुकारी। दुन्दुभिर्दुन्दुभिनादः। क्रतुर्याष्टः यक्रहा । दिण्डिन पाणो डिण्डिमवदुत्कटभ्वानिः। चिरण्टो चिरण्टका । युकः कीरः। ट्टिभवर्णः। काळकण्ठः अन्धकाक इत्येके । गोपीपुत्रो गोपाळकः। मियात्मकः त्रगुरञ्जकः । कुम्भस्कृतो द्रतिविरावः । पाणविकः पणवध्द्वनिः । कोशः पत्रचरकः । कैरातः किरातप्रियः । कर्परः कपालाभः । वरगुली वऋविष्ठाविनिर्गमा । कलविकः चटकभेदः । आम्रेचूडोऽमिवर्णशिखः । आदिशञ्दादन्येप्येवंविधाः। एतत्सवें मारुतकरं श्ठेष्मपित्तहरं च ।। ११३-१२७ ॥.</p>
+<p>अवातं कफपित्तन्नं तिलपण्युष्णसुन्दरः ॥</p>
+<p>भव्यं करीरं कर्कोंटं कारवेछं बिभीतकम् ॥१२८ कदलीकन्द्वेत्रायमधुमण्डसिते मधु ॥ 🤹 झराम्बुशशभस्माङ्गपारावतकपिञ्चलाः ॥१२९॥</p>
+<p>तदत्तण्डलीयो भार्गीशाको मुद्रोल्पवातलः ॥</p>
+<p>तिलपर्णी वर्षरकः । उष्णसुन्दरो ग्रीष्मसुन्दरः। भव्यादीनि पञ्च फलानि । तत्र भव्धं कर्मरङ्गं, करीरं गूढपत्रकं, कर्कोटं कर्कोंशीफलं, कारवेल्लं कारेलं, विभीतमक्षम् । कदलीकन्दो रम्भा- कन्दः । वेत्राग्नं वेत्रस्याग्रजोद्धेदः । मधुमण्डो मधुनोच्छो भागः । मधुसिता मधुरार्करा, अयं तु विशेषः मधुपाकात्त्यक्तद्रवत्वं मधु शर्करावद्भवाते । मधु माक्षिकम् । झराम्बु निर्झरोदकम् । शशो म्रगविशोषः। भरमाङ्गादयः पक्षिणः। तत्र भरमाङ्गः कपोतः। पारा- वुतो नरप्रियः । कापिअलो गौरतित्तिरिः । एतत्सवै कफपित्तवं वातोदासीनम्। तण्डुळीयः तण्डुळीयशाकः। भार्गीशाको द्विजय- ष्टिशाकः । मुद्रः मसिद्धः । एते त्रयस्तद्वत् कफपित्तवाः अल्पवा- तलाः किंचिद्वातलाः ॥ १२८ १२९ ॥- इति श्रीवोपदेवीये सिद्धमन्त्रप्रकारो कफपित्तघवर्गाः ॥ दोषन्नं काश्मरीबन्दाशिरीषार्ग्वधवंज्रलाः ॥ तून्यशोको सप्तपर्णपलाशाश्मध्नपाटलाः॥ १३० किणीही सारिवा पाठा मुर्वा सोमा प्रसारिणी। तुंब्यद्रिकर्णा वासन्ती जीवन्ती शङ्खिनी विषा १३१ ग्रहूच्यम्लानोऽतिमुक्ता मुझस्तामलकी बला। सहदेवाम्बुकृष्णेभवलाकासन्नकङ्कताः । कामाता बाकुची बाह्यी चिछी जीवन्तवास्तुके १३३ सतीनमर्मरीस्रषाशाकं राजक्षवः शठी ॥ सुनिषणोंकुरो वर्याः शुष्कं बालं च मूलकम् ॥ १३४ ॥ स्पृकास्थोणेयतगरदमनोशिरकुङ्कमम् ॥ जातीमांसीशङ्खपुष्पीतरुणीकुन्दधान्यकम्॥ १३५॥ शालिपर्णी पृष्ठिपर्णी गोक्षुरो वृषसारकः ॥ फलं धात्र्यभयाक्षीरीशताक्षकविकङ्कतात् ॥ १३६ ॥ पटोलीनिम्बकुटजकेतकीसरहेंगुदात् ॥ पकं कपित्थक्रष्माण्डप्राचीनामलनीपतः ॥ १३७ ॥ स्विन्नपूर्गं स्वादुतिक्तं पीछ स्वादु च दाडिमम् ॥ बोलो राला सिलसिंधुसूतस्वर्णाभ्रमाक्षिकाः ॥१३८॥ रक्तज्ञालिर्महाशालिः कलमः शकुनाहृतः ॥ दीर्घश्यको रोध्रशुकस्तूर्णकः शङ्खमौक्तिकौ ॥१३९॥ लाङ्गलः कर्दमो लोहवालो महिषमस्तकः ॥ पुंड्रःपाण्डुः पुण्डरीकः प्रमोदो गौरसारिवौ ॥ १४० ॥ सारामुखः शीतभीरुस्तपनीयः सुगन्धिकः ॥ पुष्पाण्डको दीर्घनालो महादूषकदूषको ॥१४१॥ पत्तकः काञ्चनको हायनाद्यास्तु शालयः ॥ गौरो महान्कुरुवकः प्रमोदोऽशनपुष्पकः ॥१४२॥ मुकुन्दः कालकः पीतः केदारश्चर्णकाङ्गकौ ॥ इत्याद्याः षष्ठिका, बाहिर्महा कृष्णो जतून्मुखः॥१४३॥ सारामुखस्त्वरितको लावाक्षश्रीनशृकरौ। पारावतःकुकुद्यण्डोज लिशार दृद्रदुराः ॥१४४॥ करविन्दो नन्दिमुखोदालो वरकगन्धनौ॥ वार्यान्तरिक्षं यद्गाङ्गं सामुद्रमापि चाश्विने ॥१४४॥ भौमं देशे सिते इब्णे नीले साधारणे शुचौं॥ प्रथो चेन्द्रर्कपवनैः स्पृष्टं यद्रसं तु यत्॥ १४६॥ यदूर्ध्वं शारदं यच पारिया त्रनदीभवम् ॥ यत्स्वादु कौपं यत्पादशेषं यच्छृतशीतलम् ॥१४७॥ यत्तम् जतुस्वर्णह्तप्याश्मा कृत्मतापितम् ॥ धारोष्णदुग्धं दधि तु धात्रीयुवपाकिमं मधु॥१४८॥ अजाक्षीरादि जीर्णाज्यं घृतमण्डः वृतो रसः ॥ शूल्यामिषं भक्तमण्डस्तैलं यद्यावातिक्तकम् ॥१४९॥ मन्थः स्नहमधुदाक्षेक्षुरसाम् लसितागुढेः ॥ युक्तो युषस्त्वामलकेर्दाडिमें लीवतित्तिरी ॥ १५०॥ इरिणेणन्यङ्कखड्ग शल्यका मृगमात्काः ॥</p>
+<p>कावमरी श्रीपणीं। बन्दा काम हक्षः। जिरीषः बुकतकः । आ- र्गयः शम्याकः । वञ्चुलो वेतसः । तूनी नन्दीवृक्षः । अश्वोकस्ता- पाषाणमेदः । पाटला वसन्तदूती । किणिही शिरीषपत्रा । सारिवा गोपणीं। पाउा हकतिका । मूर्वा मधुरसा । सोमा सोमपणीं । मसा- रिणी सुप्रसरा । तुम्बी अलावृः । अद्रिकर्णी सूर्पिका । वासन्ती मसन्ती। जीवन्ती जीवनी । शक्षिनी यवतिका।विषा अतिविषा । गुहूची छिन्नरुहा । अम्झानो अम्छानकः । अतिमुक्ता माधवी । मुझः शरः । तामलकी भूम्यामलकी । बल्ला बाठ्यालकः । सहदेवा दृण्डोत्पला । अम्बुकृष्णा जल्लपिष्पली । इभवला नागवला । कासघः कासमर्दुः । कङ्कताऽतिवला । कामाता काकमाची । वाकुची सोमवछी । बास्नी ब्रह्ममाण्डु. की । चिछी मसिद्धा । जीवन्तो नक्तमालः । वास्तुकं वास्तुकम्। सतीनादीनां त्रयाणां शाकम् । तत्र सतीनो महान् कलायभेदः विष्णुकान्तेत्येके। मर्मरी प्रसिद्धा। सूपा वृहत्पत्रा कासमर्दभेदोय केदारे पूर्यते, शिम्रस इत्यके । राजक्षवो राजसर्षपः, दुग्धिके- त्येके । शठी कर्चूरः । सुनिषण्णश्चतुर्दछः ‘‘शाको जलान्विते देशे चतुःपत्री तु कीत्यते”-इत्युक्तः । अङ्करो वर्याः शतावर्यङ्गुरः । शुष्कं बालं च मूलकं शुष्कं मूलं बालं मूलकं च । स्प्रका स्प्रक् । स्थोणेयं शीणरोमकम्। तगरं वकम्। द्मनः पाण्डुराङ्गः। उशीरं बीर- णकम् । उड्ड्रमं बाहिकं । जाती मालती । मांसी जटिला । ग्र- ङ्खपुर्ण्पी कम्बुमालिनी । तरणी रामउरणी । कुन्दो माध्यः । धा- न्यकं कुस्तुम्बरी। शालिपर्णी स्थिरा। पृष्ठिपर्णी एथक्पर्णी। गोक्षु- रः श्वदछ्रा । हक्सारकः कौण्डिन्याकः। धात्र्यादीनामिङ्गदान्ता - नां फल्प्। तत्र धात्री आमलकी । अभया हरीतकी । क्षीरी रा- जादनः । श्रताक्षकं वारंद्यां सदावस्थमिति ख्यातम् । विकङ्गतः धुवतरुः। पटोली राजीफलः। निम्बः पिचुमर्दः। कुटजो वत्सकः। के- तकी तृणभून्यम्। सरहा राजजम्बूः। इङ्गुद्स्तापसनृक्षः। कापितमा- दीनां नीपान्तानां प्रकं फलम् । तत्र कपित्थो दधित्थः । कुप्पान ण्डं पुष्पुफल्म् । याचीनामङकी पानीयामङकम् । नीपो राजह- दम्बः। स्विमपुगे स्वित्रमधुकफलम्।स्वादुातिक्तं पीछ मनुरातिक्तरसं बीछुपालम्। स्वादु दाहिमं मधुरदाहिमफडम्। बोलो गन्वरसः । राला सर्जरसः सिङ्कः तुरुष्कः । सिन्धु सैन्यवम्। सूतः पारदः। स्वणे सुवर्णम्। अभ्रं अभ्रकम्। माक्षिकस्ताप्यधातुः।रक्तबाल्याद्यो हायनाचन्ताः शालयः “शीतोष्णवर्षजाः शात्तिपष्टिकत्रीहयोऽथवा। अकण्डितश्वेतगर्भा पाककण्डितपाण्डुराः”इतिशाल्यादिनां भेदः । तत्ररक्तशाढिः लोहितशूकः । महाशालिः महातण्डुलः। कलमो Sन्तर्वेद्यां कल्लम्बिरिति व्याख्यातः। शकुनाहृतः “द्वीपान्तरा- समानीतो गरुडेन महात्मना । गकुनाह आछिः स्याद्ररुडापर. नामकः" इत्युक्तः; उत्तरकुरोः इंसैरानीतः सावस्त्यां चक्र इति, मग्घे माशकख्यात इत्येके । दीर्घगूकः आयतगूकः । लोधगू. को छोध्रपुष्पाकारगूकः । तूर्णः भीध्रपाकी आक्ष्ययुज इति का- क्मीरे । शङ्खयौक्तिकः शङ्खाकारशुको मुक्ताकारतण्डुलः; द्वावेतौ इत्येके । लाङ्गलः सीरकृष्णभूमिजः । कर्दमः पङ्किलभूमिजः । लोहवान्नः कठिणतण्डुलः । महिषमस्तकः कौलिकलेलासीति मध्यदेशे । पुण्ड्ः पौण्डरीकाभः । पाण्डुः पाण्डुरूपः पाण्डुरूकश्च । पुण्डरीकः श्वेतोत्पलाभः । प्रमोदः प्रहादकः । गौरो हरिद्राभः । सारिवः सारिवासदृशः । सारामुखः कृष्णमुक्ताकारतण्डुलः । भीतभीरुः यो बहुशतिन निष्पाधते । तपनीयो अल्पभीतेन निष्पाद्यते । सुगन्धिको गन्धशाहिः । पुष्पाण्डः पुष्पवत्सुराभिः सुकुमारतण्डुलः । दीर्घनालः आयतनालः । महादूषको महामद्- कारी। दूषको मद्कारी। पत्तङ्गकः कुंकुमकः। काञ्चनः सुवर्णशास्तिः। हायनः शङ्कनाकः, घोटकपुच्छ इति जेज्जटः। आदिशब्दादन्येप्ये- वंविधाः । गौराद्याः काङ्गुकान्ताः षष्टिकाः । तत्राद्यो गौरः मह- त्त्रमोदः, पीताश्चूर्णकाङ्गुकगौरकाङ्गुकाः, द्येषाः रूष्णाः । तत्र गौरो गौरष्टिकः । महान्महापष्टिकः । कुरुवकः कुरुवककुसुमा- बारभूवः । प्रमोदः महादकः । अवानपुष्पकोऽसनपुष्पाकारभूकः । मुकुन्दी जुकुन्दप्रियः । कालकः कालवर्णः। पीतः किंचित्कृष्णोति- बोरः । कदारः प्रचुरोदकेन जातः । चूर्णः सूक्ष्मतण्डु तः । कां- गुकः इंगुसदृग्नः । इत्वाद्या अन्येप्येवंविधाः। महादयो गन्धनान्ता बीहयः । तत्र महान्महातण्डुलः । रुष्णः कुष्गतृष्तण्डुत्रः । जतून्धु- स्रो छाक्षाभमुखः । सारामुखः सारिकाचंच्धाभतण्डुछः । त्वरितः शीघ पाकी । लावाक्षो लावनेत्राभतण्डुलः । चीनः चीनफड- बीजाभतण्डुलः । सूकरः सूकरवर्णपुष्पतण्डुलः । कुकुटाण्डः कुकुटाण्डाभतण्डलः । उज्जालो य ऊर्ध्व जालेरिव शूकैश्रीयते । भारदो यः शरदि पच्यते । दर्दुरो दर्दुरवट्टछिजीवी । कुरुवि- न्दो यः मायः कुरुषु लभ्यते । नन्दीमुख आटिचंच्वाभतण्डुलः । वरको वराटिकाकारतण्डुलः । उदालो वनकोद्रवाकारतण्डुलः । गन्धनः सुगान्धिः । वार्यन्तरिक्षं यद्राङ्गं यदान्तरिक्षं गाङ्गं वारि नतु भौमं नतु सामुद्रम् । सामुद्रमापि चाश्विाने आश्वयुजि गृहीतं सामुद्रमपि । तत्रान्तरिक्षलक्षणम् , "पुनर्वस्व।दिनवके वारि मु- अति यद्रविः। क्ष्मामनाप्तं गृहीतं तदान्तरिक्षमुदाह्रतं”इति । गाङ्ग- सामुद्रलक्षणं “येनाभिवृष्टममलं शाल्यत्रं राजते स्थितं ॥ आक्रि- नमविवर्णं च तत्तोयं गाङ्गभन्यथा। सामुद्रं तन्न पातव्यं मासादा- अयुजादृते”-इति । भौमं देशे सित इत्यादि । सितादिदेशस्य इन्द्रादिस्पृष्टं यद्भौममपि । सिते श्वेतमृत्तिके भूभागे । कृष्णे कृष्णमृत्तिके। नीले नीलमृत्तिके। साधारणे जाङ्घलानुपसाधारणे। उक्तं च, ‘देशोल्पवारीदुनगो जाङ्गलः स्वल्परोगदः । अनूपो विपरीतोऽस्मात् समः साधारणः स्मृतः-” इति । शुचौ निर्मले ।<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">54</a></sup> चतुर्थाशं, यच्छृतशीतलं कथितशीतलम् । यत्तप्तं मृदादिने। व्णीकतं; तत्र मृत् मृत्तिका, जतु छाक्षा, स्वर्णे सुवर्गे, रूप्यं रजतं, अइम पाषाणः, अर्काइमानः सूर्याश्मानः । धारोष्णदुग्धं धारोष्णक्षीरम् । द्धि तु धात्रीयुगामळकयुक्तं द्धि । पाकिमं मधु- पकं मधु ५ाकश्वामिसंयोगात्, चिरकाळावस्थानाादत्येके । अजा- भीसादि दुग्धादि घृतान्तम् । जीर्णाञ्यं पुराणघृतं; तछक्षणं, “ उप्रगन्धं पुराणं स्यादशवर्षस्थितं घृतम् । ठाक्षारसनिभं भीतं मपुराणमतः परं” इति । घृतमण्डः सर्विष ऊर्ध्वभागः । इतो रसः कटूनम्लस्नेहादिसंस्कृतो मांसरसः। शूल्यामिषं शूलमा- तपाचितम्। भक्तमण्डः शालितण्डुलनिकाथः। तैहं यद्यावतिक्तकं यवक्षेत्रजा तिका सप्ताष्टपत्रा तस्यास्तैलम्। स्नेहादिभिर्मिलितैः संस्कृतो मन्यः सक्तवः । तत्र स्नेहो वृतादिः, मधु माक्षिकं, द्राक्षा गोस्तनी, इक्षुरस इञ्चनिर्यासः, अम्लः सारादिः, सिता शर्करा, गुड इक्षोविकारः । यूषस्त्वामलकदाडिमैः धात्रीफलैः दाडिमफलैश्च मिलितैः यूषों मुद्रकृत इति शेषः । लावतित्तिरी विष्किरविशेषो । इरिणस्ताम्रमृगः । एणः कृष्णमृगः।न्यंकुर्महामू - गः । खड्गो गण्डकाल्यः । श्रत्यको वज्जशत्यको बृहत् गोत्रा- उकी विळेशयः। मृगमातृकोऽल्पः पृथूद्रो मृगवि शेषः, ‘‘स्वर ाः पृथ्- द्रो ज्ञेयः वाशाभो मृगमानृकः” इत्युक्तः । एतत्सर्व दोषत्रयहरं 120-290 11- अदोषं दुधि सक्षीद्रं हिमाम्भा रागखाण्डवः ॥१५१॥</p>
+<p>द्धि सझौद्रं मधुमिश्रं दधि। हिमान्भो हिमोदकं। हिमं यद- न्तरिक्षात्पत्रादौ स्फाटेकोपलामं पतति । रागखाढतः सुश्रुतोक्तः । "स उ दाडिममृद्वीकायुक्तः स्याद्रागखाडवः-" इति । एनत् अयं दोषत्रयोदासीतम् ॥१५१॥</p>
+<p>इति अग्निपिदेश्वयि सिद्मतत्रप्रकातो दोषस्वर्थः । वातलं तिलजं शाकं मोचकं काष्ठपाटला ॥ इल्माषी मन्द्रजं तकं रूक्षं द्ध्यरसं पलम् ॥ १५२ ॥</p>
+<p>तिलजं शाकं तिल्पुष्पशाकम् । मोचे कदलीफल्म ।</p>
+<p>पुष्पद्दीना पाटला ।</p>
+<p>कुल्माषा काष्ठपारला अर्धास्वनयवादिधान्यं, यवीपष्टमुण्णोदकसिक्तमीषत्स्वित्रं मृदितं मृगडादिप्रकारमित्येके । मन्दजं तक्रं मन्द- दीधजातं तक्रम् । रूक्षं दाधि उद्धृतस्नेहं दाधि । अरसं पलमुद्धृत- रसं मांसम् । एतत् सप्तकं वातलं वातकरम् ॥ १५२ ॥ रुणेयकफलं लल्पकफापत्तं च वातलम् ॥</p>
+<p>रुणेयकलफलं कारन्थफलम्।वातकरं किंचित्पित्तकेष्मकरं च।- पित्तलं तु फलं शम्या मांसं तैलविपाचितम्।।१५३।। त्रीहिश्च महदाद्यन्यः</p>
+<p>फडं शम्याः शमीफलं, मासं तैल्विपाचितं तैल्सिद्धं मांसम् । त्र शिश्य महदाधन्यः महदादिगन्धनान्तेभ्यो त्रीहिभ्योऽन्यो बीहिः । एतत्त्रयं पित्तकरम् ॥१५३॥</p>
+<p>चौण्ड्यम्भः पित्तलाकृ ।। उण्डी स्वयंशीर्णशिलाश्वभ्रं,तद्रवमुद्दं, पित्तकरं केष्मोद्रासीनं च। श्ठेष्मलं शाल्मलविष्टवन्ध्रकाद्रकेणोषणम् ॥ १५४॥ कुलेवरः क्षोंद्रशीर्षः पेयाः संयावपायसाः ॥</p>
+<p>शाल्पलीवेष्टो मोचरसः । बन्धुको बन्धुजीवकः । आईकणोषणं आर्ह्रापेप्पली आर्द्रमरिचम् । कुछेवरः छत्राकभेदः खुडखुडका- ्ल्यश्च । शोद्रशीर्षी मधुमस्तको अक्ष्यः । तहाक्षणं,-“ वृतेन<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">55</a></sup> खण्डावसहितो मधुशीर्षकः-“इति। पेया ससिक्थः शालितण्डुल ार्नकाथः । संयावः “ समितामम्बुदुग्धेन मद्यित्वा सुग्राभेनम् । पचेत धृतोत्तरे खंडे क्षिपेद्धाण्डे नवेततः॥ संयावोऽसौ युतश्रणैश्व- पलामरिचार्डकैः” इत्युक्तः । पायसः क्षेरेयी । एतत्सवे कफकरम् ॥ १५४ ॥ क्रचिंकादिकृता भक्ष्याः श्ठेष्मला नातिापत्तलाः १५५</p>
+<p>कूर्चिकादिभिः श्रीरविकारैः कुता भक्ष्याः कफकराः किंचित पित्तकराश्च ॥ १५९ ॥ वातपित्तकरं बालमाम्रं भक्ष्या विरूढजाः ॥</p>
+<p>वालमाम्रं कोमछं चूतफलम् । भक्ष्या विरूढजाः विरूढेर- ङ्गरितधान्यैः कृता भक्ष्याः । एतत् द्वयं वातलं पित्तलं च ॥ तद्वत्त्वश्ठेष्मलं चामं कपित्थं वंशजोङ्कुरः ॥१५६॥</p>
+<p>आम कपित्थं कोमलं कपित्थफलम् । वंशजोङ्करः वेणोः क- रीरः । एतत्रद्वयं वातपित्तकरं श्ठेष्मोदासीनं च ॥ १५६ ॥</p>
+<p>प्रोक्ता यवसुरा किंचित् कफला वातपित्तला ॥</p>
+<p>यवपिष्टकृता सुरा वातपित्तकरी किंचित्छेष्मकरी च॥ वातश्चेष्मकरं शाकं यष्टिग्रग्खुसूप्यजम् ॥ १५७॥ नालिकं शालिकल्याणी चंचुपर्णी कुबेरजम् ॥ यवशाकं च कूष्मांडनाडीजं सगवेधुकम् ॥ १५८ ॥ फलं तिन्दिशचीनाकपुत्रजीवककुण्डजम् ॥</p>
+<p>यष्टचादिगवेधुकान्तं शाकं; तत्र यष्टी यष्टीमधु, गुग्गुलुर्म- हिषाक्षः, सूप्या मुद्राद्यः, नाळिकं नाळिकाकारं, शालि- कल्याणी शालिविका, चञ्चपर्णी चञ्चसट वपत्रा । कुवेरो मन्दि- वृक्षः । यवश्वाकं यवमध्यचिछीसदशमहामत्रम् । कूष्माण्डं क्रम- फलं तस्य नाडी, गवेधुका कपिला तिन्दिशादि चतुष्टयफलं; तत्र तिन्दिशं छाटकं, चीनाकं दीर्घमण्डपवछीफलं, पुत्रजीवः मसिद्धः, कुकुण्डजं एतत्सर्वे वातश्ठेष्मकरम् ॥ १९७॥ १५८॥ तद्वप्तित्तकरी किंचित् यातुकी ससुवर्चला ॥१५९॥</p>
+<p>यातुकी केशपर्णा । सुवर्चलादित्यभक्ता । एषा द्वयी वातळे- करी किंचित् पित्तछा च ॥ १५९ ॥ कफपित्तकरं त्वाम्रं बद्धास्थि नलिनीजलम् ॥ कालाम्लासुतशाण्डाकी शकुली रागखाडवौ।।१६०।। प्रदिग्धमांसं पिष्टोत्था भक्ष्या यवकहायनौ ॥ नेषधा पांशुवाप्याद्यः शालि-</p>
+<p>आम्रं बद्धास्थि मध्यावस्थं चूतफल्रम् । नलिनीजलं पुष्करि- णीतोयम् । कालाम्झासुतक्षांडाकी वालाम्झा चिरकालावस्था- नेनाम्लीभूता, आसुता शांडाकी । ‘‘ स्वित्रं क्षुण्णं मूलकादि सुगन्धिकटुकान्वितम्।वटकीकृत्य कुर्वन्ति शाण्डाकीं सुह्यवासिनः” इत्युक्ता । आदिशब्देन मुद्रादिग्रहणं, उक्तं ह्यन्यत्र ‘शाण्डाकी कन्दमूलादिमुद्रादिवटकैः कृता'' इति । शाकसिक्थमण्डासुतिः शाण्डाकीत्येके । “ मूळकन्दकसन्धानं शाण्डाकी स्याद्रहुद्रवा ” इति ताद्विशेषः। भष्कुली नलेनोक्ता “शालुकवीजसंयुक्तैः भालिकोद्रव- तण्डुकेः। स्पिष्टेस्तिलसंयुक्तेस्तैलभृष्टेस्तु शष्कुली”-इति । रागस्त- डवाँ व्यंजनविशेषों, तयोर्छक्षणं “ सितामध्वादिमधुरा रागा- स्तत्राच्छकान्तयः । ते साम्लाः खाडवा हेह्याः पेयाश्रांशुकगा- लिताः-”इति। आदिशब्दादन्येषां कपित्थादिनां ग्रहणम् । मधुरा मध्रमायाः । उक्तं बन्यत्र “स्वाद्रम्लखपणो राग ईषत्स्वादुरसेः फर्वेः । कापित्थादियुतो गन्धवर्णवैश्वाधसंयतः”-इति । हेधाः वेया योते रागाणां द्वैविध्यं; उक्तं हि,- “ कापित्थमध्यमृद्वीवागुड_ इक्षाम्छदाहिमैः । धर्करातितछचूर्णेश्च सुपिष्टैः सुप्रयोजितः॥ धान्य- सौवर्चछाजाजीराजिकामंरिचान्वितः । त्रिजातककृतामोदो छे- गकः परिकीर्तितः-'' इति। तथा "सित। रुचकासेन्यूत्यैः सवृक्षाम्छ- परूषकैः । जम्बूफलरसैर्युक्तो रागो राजिकयान्वितः-'' इति च। वेयरागोयम् । रागा एव सःम्लाः खाडवाः । ते च मधुरा- म्लयायाः । उक्तंदि, “ स्पष्टाम् अमधुरोऽस्पष्टकषायलवणोषणः । अतिक्तः खाडवः कोलकांपेत्यैरुपवृंहितः-" इति । तेपि लेखपेय- भेदाः । उक्तंच, “साधितं सगुडं पर्क सहकारफले मधु। तैलनागर- संयुक्त विह्रेयो घनखाडवः॥कपित्थतित्तिडीकाम्छबीजपूरकदाडिमं। प्तोष्णमिसुसारेण योजितः स्वच्छखाडवः ” इति। मदिग्धं मांसंसु- श्रुतोकं, "सिक्तं बहुघृते भृष्टं मुहुरुष्णांवुना मृदु। जीरकाचैर्युत मांसं परिशुष्कं तदुच्यते । तदेव गोरसादानं मदिग्धमिति वि. अतम् "-इति । पिष्ठोत्था भक्ष्याः शालिपिष्टकृता भक्ष्याः । यवकादयः शालयः । तत्र यवको यवाकारतण्डुलः । हायन- श्चिरपाकी । नैषधो निषधदेशजः। पांधुवाप्यो यो धूळौ वाप्यते। आदिशब्दादुन्येप्येवंविधाः । एतत्सर्वे श्ठेष्मपित्तकरम् ॥१६०॥</p>
+<p>स्तद्रत्कुसुभजम् ॥ १६१॥ कुसुम्भजं तैलं कफपित्तलं वातोदासनिं च ॥ १६१ ॥ तेलं न वातलं चोवींच्छत्राकं चाप्यवातलम् ॥</p>
+<p>उर्वोछत्राकं भूमिजं छत्राकं, भूमिजमिति करोषादिव्युदा- सार्थ। कफापत्तलं किंचिद्वातकरं च देषिलं शार्षपं शांक ज्योतिष्मत्याः कुठिझरः॥ १६२॥ छत्राकं झुंझ लोणीका बुद्धाईमं च मुलक्ष ॥ तिलपिण्याकविकृतिः शुष्कं ज्ञाकं विकटकम्।। १६३।। शांडाकीवटकान्यामं मधु मन्दाविकं दधि॥ फाणितं बिल्वलकु वे पके काणकपोतकः ॥ १६४ ॥ मेदासी चिलिचीमश्च वृद्धशुष्ककुशामिषम् ॥ पिण्याकः पाटलावीहिर्मदोमज्जवसाः पुनः ॥ १६५॥ कुम्भीरहस्तिमहिषवरटाकाकमद्रुजाः ॥ पिण्याकाम्लाशिनीबालवत्सावत्सापयो जलम् १६६ श्वतशीतोषितं नष्टं पल्वलोषाब्धिवप्रगम् ।। बकसः कोइली मद्यं शिष्टनष्टनवोत्थितम् ॥ १६७॥ सार्षपं शाकं सर्वपपत्रादिशाकं,ज्योतिष्मत्याःकङ्गणिकायाःशाकं, कुठिअर:कुझर:,छत्राकं कर्वरकं, मुंभुः मुंभूकः। लोणीका घोलि- का । ष्टदार्द्रामं च मूलकं वृद्धं जरठं, आई सरसं, आममनाप्रेपक्सं नतु बालं,तस्य दोषछत्वादिति। तिल्रपिण्याकविकृतिः तिल्रविक्ठ- तिमादकादिः,पिण्याकस्तिलपीडितयंत्रकिटः, तस्य विकृतिर्वटका- दिः, गुष्कञ्चार्क गुष्कवार्ताकादिः । विरूढकमङ्कारितधान्यं, विग- तरोइमसम्यग्रूढं जातमात्रामित्येके । शाण्डाकीवटकानि यैर्वटकेः शाण्डाकी निष्पाद्यते । आमं मधु अपकं मधु । मन्दाविकं दुधि मन्दमसम्यग्जातं दधि, आविकं मेषीक्षीरजं दधि, द्वन्द्रैक- वद्रावादेकवचनम् । फाणितं समछ इक्षुविकारः । विल्वछकु चे पके विस्वं मालूरं, छकुचं छकुचफछम् । काणकपोतो इस्वारुणः</p>
+<p>। भेदासी पत्रवासी लघुः शुक्तभेदः पत्र- कपोतभेदः शुकाख्यः । चिलिचीमो मत्स्यभेदः । तस्य लक्षणम्,-<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">56</a></sup> मेदोमज्जवसाः । तत्र कुम्मीरः पादि जलेवायभेदः, हस्ती गजः, महिषो अश्वारिः, वरटो विष्किरभेदः काको वायसः, मद्र- जलकाकः । पिण्याकाम्लाशिन्यादीनां पयः क्षीरं; तत्र पिण्या- काशिनी तैल्लिहभक्ष्या, अम्लाशिनी भाण्डलेपादिसन्धानभक्ष्या. बाळवत्सा पयोमात्रवृत्तिवत्सा, अवत्सा वरसेन विना दुह्यमाना, अथवा विशुध्या मियमाणवत्सा । शृतशतोषितादि वमगान्तं जलुं; तत्र गृतशीतोषितं कथितं सद्रात्रिमुषितं,नष्टं विकृतगन्धवर्णरसस्पर्श, पटबल्लगमल्पसरःस्यं, उपगं क्षारभूमिस्यं, अन्धिगं समुद्रगं, वपगं केदारस्थम्।बकसः शुप्कार्द्री मद्यावयवः, उक्तं च, “किण्वबकसमे- दकजगुलाः कादंबरीत्रसन्ने च । शुष्कसमाद्री सार्द्री समुद्रवाः क्रमेर्ध्वना मद्ये ” इति । समोत्र पूर्वोत्तरावस्थासाधारणः । को- इली यवसक्तुसुरा, भक्तसुरेत्येके । शिष्टनष्टनयोत्थितं मद्यं शिष्टं अवशिष्टं किचिच्छेषं, नष्टं किंचिद्विकृतरसादि, नवं अनतीत- बत्सरं, जातमात्रमित्येके, उाषतं सन्धानपात्रादुद्धृत्य पात्रा- न्तरस्थापितं । एतत्सर्वं दोषत्रयजनकम् ॥ १६७ ॥</p>
+<p>इतिश्रीबोपदेवींये पिद्धमन्त्रमकाशे दोषडवर्गः। न सिद्धः सिद्धमन्त्रेण यस्य द्रव्यस्य ।निर्णयः ॥ तस्य नान्यत्र कुत्रापीत्यत्र चित्रमधीमताम् ॥१६८॥</p>
+<p>एवं निर्णीतानिःशेषभेषजशक्तितत्त्वेऽप्यत्र प्रंथे संक्षिप्तत्वात 200 असंपूर्णत्वशंका माभूदिति साविष्कारमाइ-नेत्यादि । अस्मिन् मेथे यस्य द्रव्यस्य निर्णयः शक्तिनिर्धारो न सिद्धो न सम्यग् जातस्तस्य द्रव्यस्यान्यासिन् ग्रंथे कचिदापे न सेत्स्यति । यद्य- प्यानन्त्यात् द्रच्याणि कार्स्त्येन वक्तुं अशक्यानि तथापि यावान्ते माचीनेषु ग्रंथेषु छव्धानि तावान्ते निर्णीतानीत्यर्थः। अत्र विषये अधीमतां बुद्धिविद्यीनानां चित्रं कथमीदशेनाति- संक्षिप्तेन ताटग्विस्तीर्णचरकादिशास्त्रोक्तसमग्रद्रव्यनिर्णय इत्य- मुपपात्तगर्भो विस्मयः, नतु बुद्धिमतां; जानांति हामी यदास्ति कापि विदुषि कोप्यतिदाय इति। उक्तं च रुद्रभट्टेन, "सानंदं ममदा- कटाक्षविशिखैयेंषां न भिन्नं मनो यैः संसारसमुद्रपातविधरे- ष्वन्येषु पाताायतम् ॥ यौर्निर्वारस्यतविछसितं द्वित्रैः पदेः संहतं तेषामप्युपरि स्फुरान्ति मतयः कस्यापि पुण्यात्मनः " इति ॥ १६८ ॥ लेभे जन्म महादेवादायुर्वेदं च भास्करात् ॥ सन्मानं सिंहराजाच केशवः कारकोऽस्य सः।।१६९॥</p>
+<p>अथ ग्रंथकत् श्रोतृणामादरार्थमात्मानं क्यापयति-लेमे इत्यादि । अस्य सिद्धमन्त्रस्य केशवनामा भिषझारकः कर्ता । यो महादेवाज्जन्म छेमे लब्धवान्, महादेवसदृशवाक्यत्वाच महादे- मो वेदपदाभिधानमहाराष्टनिवासी विम इति रोषः, अथवानेक- जन्माराधनसंतुष्टान्महादेवाददिक् परोपकारकं जन्म छेम । यश्च भास्करात् आयुर्वेदं लेभे, भास्करशब्दवाच्यत्वात् भास्करशब्द- त्वाच भास्करो वेदपुराख्यश्रीमद्राजधानीनिवासी विप्र इति हो- षःः अथवानेकजन्माराधनसंतुष्टाद्धास्करदेवादीदृशं परोपकार- क्षममायवेंदं छेमे । यः सिंहराजात्तन्मानं सम्यक् पूजां लेभ ल- ब्धवान् ; सिंहराजशब्दवाच्यत्वाच सिंहाआं राजा यः सिंहस्त- स्सटबात्वाच रात्रणामिह सिंहराजो दंडकमहाराजाधिपो राज- विशेषः अथवानेकजन्माराधनसंतुष्टात् सिंहराजान्नरसिंहमू- तदेवात्सर्वतः सन्मानं छेमे ॥ १६९ ॥</p>
+<p>धनेशाध्यापितो वेदपदौकाः पितृकर्तृकम् ॥<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">57</a></sup></p>
+<p><em>Scan pages 13–76 of the <a href="https://www.indianculture.gov.in/rare-books/title=सिद्धमन्त्रः/nid=2499387">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>रवात्र गुणत्वम् । यत्तूक्तं-' किंचिद्रसेन कुरुते कर्म पाकेन चा-</p>
+<p>Centre for the Arts&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>वातन्नश्चेष्मलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>वातश्ठेष्मन्नापत्तोदासीनम्।&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>वातझपित्त श्रेष्मटम् ।&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-4">
+<p>पित्त श्ठेष्मझम् । अ वातन्नपित्तोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-5">
+<p>पित्तश्चेष्मझयातटम् ।&#160;<a class="footnote-backref" href="#fnref:p26-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-6">
+<p>वातन्नश्ठेष्मोदासीनम्।&#160;<a class="footnote-backref" href="#fnref:p26-6" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-7">
+<p>पित्तश्ळेष्मन्नवातादासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-7" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-8">
+<p>वातन्नवित्त छेष्मोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-8" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-9">
+<p>वातन्नपित्तलक्षेष्मोदासीमम् ।&#160;<a class="footnote-backref" href="#fnref:p26-9" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-10">
+<p>दोषत्रयझम् ।&#160;<a class="footnote-backref" href="#fnref:p26-10" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-11">
+<p>वातझ छेष्मलपत्तीदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-11" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-12">
+<p>दोषत्रयोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-12" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-13">
+<p>पित्तझम्।&#160;<a class="footnote-backref" href="#fnref:p26-13" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-14">
+<p>वातलम्।&#160;<a class="footnote-backref" href="#fnref:p26-14" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-15">
+<p>पित्तन्नवातलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-15" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-16">
+<p>वातलपित्तोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-16" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-17">
+<p>पित्तन्न श्रेष्मलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-17" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-18">
+<p>वातलइडेघ्मोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-18" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-19">
+<p>पित्ताव्रवातश्हेरमलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-19" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-20">
+<p>वातलापत्तरलेष्मोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-20" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-21">
+<p>पित्तन्नवातोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-21" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-22">
+<p>पित्तलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-22" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-23">
+<p>पित्तझश्रेष्मोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-23" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-24">
+<p>पित्तलवातोदासीनम्।&#160;<a class="footnote-backref" href="#fnref:p26-24" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-25">
+<p>पित्तन्नवात श्रेष्मोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-25" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-26">
+<p>पित्तलइसेव्मोदासनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-26" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-27">
+<p>पित्तझवातलक्लेष्मोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-27" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-28">
+<p>पित्तलवातरलेष्मोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-28" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-29">
+<p>पित्तन्न छेष्मलवातोदासीनम्।&#160;<a class="footnote-backref" href="#fnref:p26-29" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-30">
+<p>इलेष्मलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-30" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-31">
+<p>श्रेष्मनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-31" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-32">
+<p>इलेष्मलवातोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-32" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-33">
+<p>श्रेष्मव्रवातलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-33" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-34">
+<p>इलेष्मछपित्तोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-34" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-35">
+<p>श्रेष्मद्रापत्तलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-35" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-36">
+<p>रेळष्मलवातपित्तीदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-36" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-37">
+<p>क्रेष्मझवातपित्तलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-37" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-38">
+<p>वातवित्तलम्।&#160;<a class="footnote-backref" href="#fnref:p26-38" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-39">
+<p>श्रेष्मघ्रवातोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-39" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-40">
+<p>वातपित्तलः रलेष्मोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-40" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-41">
+<p>केजमझपित्तोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-41" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-42">
+<p>वातलरबेष्मलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-42" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-43">
+<p>श्रेष्मझवातपित्तोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-43" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-44">
+<p>वात।पत्तलरलेषमोदासांनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-44" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-45">
+<p>केष्मझवातलपत्तोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-45" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-46">
+<p>पित्तरलेष्मलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-46" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-47">
+<p>श्लेषाझापत्तलवातोदासीनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-47" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-48">
+<p>पित्तरलेखवातोदासानम् ।&#160;<a class="footnote-backref" href="#fnref:p26-48" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-49">
+<p>वातपित्तनम् ।&#160;<a class="footnote-backref" href="#fnref:p26-49" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-50">
+<p>त्रिदोषलम् ।&#160;<a class="footnote-backref" href="#fnref:p26-50" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-51">
+<p>वातापत्तमछेष्मलम् ।</p>
+<p>Indira Gandhi National</p>
+<p>Centre for the Arts&#160;<a class="footnote-backref" href="#fnref:p26-51" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>प्रपुन्नाटो वेणुयवा निष्पावाः पक्तविभिटिः॥४७</p>
+<p>शिम्ब्यो दावी च माधूकफाणितं पौतिकं मधु॥</p>
+<p>आसवाः सधिवः पक्तशीतमाधूकजाम्बवाः॥ ४८॥</p>
+<p>द्रोणपुष्पी कुम्भी। कुरु।ण्टेका शितिवारः। मपुनाट एडगजः। वे- णुयवा वंश्वजा यवाः। निष्पावाः वल्याः । पक्वचिर्भिटिः पकडङ्गरम् । शिम्ब्यः प्रसिद्धाः, यत्संबन्धान्मुद्रादीनां शिम्बिधान्यकत्वम् ।&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>पृयौ विस्तीणें । इन्द्रर्कपवनैः स्पृष्टं चं सूर्यवायुभिर्यथाकारुं स म्बद्धम् । यद्रसं यद्व्यक्तरसम् । यदूर्ध्तं यत् पर्वतोपरि स्थितम्। बच्छारदं भारदृतुसंबन्धादुत्पन्नातिभयं,यत्पारियात्रनदीम वं । य-</p>
+<p>Centre for the Arts&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>मार्दतं तोयेस्समितं मृदुमर्द्येत्। मातुलुङ्गत्वचा सण्डपकामार्द्रकप्- रितं। कृत्वा पुपूलिकं इत्तं गन्वाढ्यं केवरान्वितम्। पत्त्का सांपांष&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>शकछी रक्तनयनो रक्तराजिश्र सर्वतः । पायश्वरति यो भूमों स तु मत्स्य विलीचिमः" इति। वृड्युष्क क्रुशामिषं दृद्धं जरा- व्याप्तमृगादिजं,संशुब्कमनाई, कुबं क्षीणवातुमृगादिजम् । विण्याको व्याख्यातः । पाटला पाटलापुष्पाभो वीहिः । कुम्भीरादिजाता</p>
+<p>tre for the Arts&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>सिद्धमन्त्रं विवृतवान् वोपदेवः सतां मुदे ॥ १ ॥ इतिश्रीबोपदेवविरचितः सिद्धमंत्रमकाशः समाप्तः ॥</p>
+<p>Centre for the Arts&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: वातन्नत्वादिनिर्णयान्तर्गतविषयानुक्रमणिका">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+वातन्नत्वादिनिर्णयान्तर्गतविषयानुक्रमणिका
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. अथ नारायणभिषक्कृतो वातघ्रत्वादिनिर्णयः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. अथ नारायणभिषक्कृतो वातघ्रत्वादिनिर्णयः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

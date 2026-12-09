@@ -1,0 +1,744 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2653538-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. বর্ত্তমান আয়ুর্বেদ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. বর্ত্তমান আয়ুর্বেদ
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">আয়ুর্ব্বেদ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+বর্ষ-প্রশস্তিঃ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+আয়ুর্বেদ-আশ্বিন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. বায়ু পিত্ত, কফ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. বর্ত্তমান আয়ুর্বেদ
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. বর্ত্তমান আয়ুর্বেদ
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 বর্ত্তমান আয়ুর্বেদ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. বৈত্যের কথা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ম্যালেরিয়া
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. আয়ুৰ্বেদীয় চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. বাঙ্গালীর স্বাস্থ্যহীনতার মূলতত্ত্ব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সিদ্ধ-প্রদ মুষ্টিযোগ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. আয়ুৰ্বেদে শল্য চিকিৎসা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. জব্যগুণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. আয়ুৰ্বেদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. প্রসূতি চর্য্যা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. শিশুচধ্যা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. নিদানপরিশিষ্টং
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 বর্ত্তমান আয়ুর্বেদ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: বর্ত্তমান আয়ুর্বেদ<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 বর্ত্তমান আয়ুর্বেদ<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>বর্ত্তমান আয়ুর্কেদ। ৮ম বর্ষ, ১ম সংখ্যা ]</p>
+<p>বৰ্ত্তমান আয়ুৰ্বেদ।</p>
+<p>ি জ্রীজ্ঞানেন্দ্রনাথ কাব্যতীর্থ ] যদিও পাশ্চান্তা সভাতা প্রাচীন আর্য্য</p>
+<p>রোগ হইলে প্রথমেই আয়ুর্ব্বেদের অবমাননা সভাতার নিকট অভি শিশু বলিয়া পরিচিত</p>
+<p>করত: পাশ্চান্তা চিকিৎসার স্নরণ লইতে কিছ এবং সেই শিশু প্রস্থত জড় বিজ্ঞান অনাদি-</p>
+<p>মাত্র ইতন্ততঃ করি না ! ভারতের গৌরব কালের ভুলনায় দিনকয়েক মাত্র আমাদের</p>
+<p>ন্তত আয়ুৰ্বেদ আৰু ভারত বাসী কণ্ডক নম্বন পথের পথিক হইয়াছে, যদিও ঐতিহা-</p>
+<p>বিধ্বস্ত হইতে চলিয়াছে সেমিকে জক্ষেপও সিকগণ পাশ্চাত্য চিকিৎসা বিজ্ঞানকে আয়ু-</p>
+<p>করি না. ইহা দেশের চরদন্ত নহে তো কি। र्व्यामत लोज आशा मिश्र थारकन, यमिअ</p>
+<p>আমাদের দেশবাসী সনাতন আযুর্ব্বেদীয়</p>
+<p>চিকিৎসা তো ছাড়িয়াছে,কিন্তু কেহ কি বুকে</p>
+<p>থাতনামা ডাক্তার চালস, কলিকাতার</p>
+<p>হাত দিতে বলিতে পারেন যে. বিদেশীয়</p>
+<p>ইনম্পেক্টর জেনারেল ভারতের ভূত পূর্বা হুপ্রসিদ্ধ ডাক্তার সারজন লিকুইস, আমেরি-</p>
+<p>চিকিৎসা প্রাকাল অপেক্ষা বর্ত্তমানে স্বাস্থ্যের কার কালিফর্ণিয়া ফ্রান্সিকো সহরের জগৎ</p>
+<p>অধিকতর উন্নতি করিয়াছে ? এখন চিররোগীর বিখ্যাত ডাক্তার কার্পেগ্রারস এম ডি, বহুদশী</p>
+<p>সংখ্যাও যে বুদ্ধি হয় নাই---এ কথাও কি কেচ</p>
+<p>বলিতে পারেন ? কায়চিকিৎসায় আয়র্বেদ जाकांत जल कार्क अम, अ, अम, छि, अमिक জন্ন চিকিৎসক ডাঃ মেকলাউড, ডাঃ গাৰ্কি,</p>
+<p>অপেক্ষা এলোপ্যাথিতে স্থায়ী স্থফল পাওয়া ডাঃ জেক্ৰি, বাৰ্থ সেণ্টহেনিয়ার প্রভৃতি</p>
+<p>যায়। অথবা যন্ত দেশত যো অস্কস্থ জৈলে দেয়িবং আমেরিকা, জার্ম্মাণ, ফান্স মহডেন, ডেনমার্ক</p>
+<p>হিতং-- এই শান্ত্রীয় বচনটা অবৈজ্ঞানিক বা ও টংলজাদি দেশের বছ নিরপেক্ষ গুণগ্রাহি</p>
+<p>মিথ্যা,-- সেই জন্ত বুদ্ধ আয়ুর্বেদের গঙ্গাযাত্রার বিত্ত পণ্ডিতগণ আয়ুর্ব্বেদের বিশেষত্ব উপলব্ধি</p>
+<p>ব্যবস্থা হইতেছে। অথবা অন্ত কোন কারণ</p>
+<p>এই আত্ম বঞ্চনার খলে অন্তনিহিত রহিয়াছে। করিয়া নানাভাবে আয়র্ব্বেদের গুণগান कतिशास्त्रन, यमि अ त्वन आश्रोक्रयत देनववागी</p>
+<p>এ বিষয়ে বত জনের বত মত বিভামান। কেহ ৰলে ভারতীয় হিন্দু সমাজে ব্যাখ্যাত হইয়া</p>
+<p>কেহ বলেন বৰ্ত্তমান শিক্ষাই আমাদিগের ধাকে এবং আয়ুর্ব্বেদকে সেই বেদেরই অন্ত-</p>
+<p>আত্মবোধ ভলাইয়া পাশ্চাত্য প্রীতি করাই থা তম অথব্যবেদের একটা অংশ বিশেষ বলিয়া</p>
+<p>দিয়াছে, দেই জন্ম জাতীয় বিজ্ঞানের আদর আমরা জানি ও তাহার উপযোগিতা প্রত্যহ</p>
+<p>আমরা শিথি নাই,এমন কি দেশীয় চিকিৎসক শত শত হলে প্রত্যক করিতেছি, তথাপি যে</p>
+<p>ও না চইলে ভাল হয়, সাহেব ডাক্তার যদি বর্ত্তমান আয়ুর্বেদের প্রতি আমাদের তাদুশ</p>
+<p>অজ্ঞ ও হন, তথাপি তাঁহার পদার্পণে আমরা ভক্তির ভাব পরিলক্ষিত হয় না, তাহা আমা-</p>
+<p>নিজেকে ধন্ত ও কৃতার্থ বলিয়া মনে করি. দের ছন্ডাগাই বলিতে</p>
+<p>হুইবে। আমরা</p>
+<p>দেশের অবন্থা এইরপই না দাড়াইয়াছে।</p>
+<p>আয়ক্রেদ---আখিন। [৮ম বর্ষ, ১ম সংখ্যা</p>
+<p>'সতাং হি কেবলং বলং'-ভিন্ন আর কি বলা অপরে বলেন, অলসতাই আমাদিগকে বাসক পাতা থেঁতো করার হাজামা অপেক্ষা</p>
+<p>যাইতে পারে ? অনেকে বলেন, স্বন্ধেশিকতার</p>
+<p>অভাবই আমাদের অধংপতনের মল কারণ। ৸• বার আনা থরচ ক'রে একশিশি একষ্টাই অফ বাসক ক্রু করাটাকেই স্থবিধা ব'লে</p>
+<p>এ দেশে তাদশ একজনও স্থদেশ প্রেমিক নাই মনে করিয়ে দেয় এবং সেই স্থবিধার মোহেই</p>
+<p>-- যিনি সার্ডন উদ্ভ বর্ণ সাহেবের মত বলিতে আমরা আয়ুর্বেদের হাত থেকে নিষ্ণৃতি</p>
+<p>পারেন যে, আমি আমার সামার জীবনের জন্ত</p>
+<p>জাতীয় বিজ্ঞানের অবমাননা করিয়া বিদেশীয পেতে চাই ৷ অপর একদল বলেন, নৃতনের প্রতি মান্থবের স্বাভাবিক প্রীতিই পুরাতনের</p>
+<p>ঔষধ ব্যবহার করিতে চাই না। কেহ কেহ</p>
+<p>কাল প্রভাব, ধর্মহীনতা, চরদশিতার অভাব, প্রতি বিশ্বেষ জন্মাইয়া দেয়, বিদেশীয়ের নিত্য</p>
+<p>অন্থকরণ-প্রিয়তা প্রভৃতি নানা কারণ আয়ুর্ব্বেদ নতন আবিদ্রিয়া আমাদিগকে এমন এক নৃতন আলোক দান করিতেছে যে, এ চিরকেলে</p>
+<p>বিছেষের মূলে অবস্থিত বলিয়া স্বীকার করেন।</p>
+<p>হাইকোটের জর্জ বাঁষি বুলি আর ভাল লাগে না. বনো ঋষিদের</p>
+<p>মাননীয় উদ্ভফ সাহেব কাচকলাথেগো জ্ঞানে আর কলাইবে না,</p>
+<p>ভারতবাদীকে নির্ব্বোধ</p>
+<p>বলিয়া নিদেশ পাতা থেঁতোর কাল আর এখন নাই, এখন</p>
+<p>থাকেন। সারঞ্জন তাঁহার ভারতশক্তি নামক বিজ্ঞানের ক্রমোন্নতির কাল, এখন নিত্য</p>
+<p>পুস্তকে আয়র্ব্বেদ সম্বন্ধে যে মন্ত প্রকাশ নুতন একটা কিছু চাই--নতুবা চলিবে না।</p>
+<p>করিয়াছেন, তাহা প্রত্যেক ভারতবাসীর আর একদল আছেন-তাঁহার মনে করেন;</p>
+<p>প্রনিধান যোগ্য। তিনি বলেন, যে দেশে- রাজশক্তি</p>
+<p>পশ্চাতে না</p>
+<p>থাকাই দেশীয়</p>
+<p>ঘরে-বাহিরে, বনে বাগানে চারিদিকে শত শত বিজ্ঞানের অবনতির মূল কারণ। আয়ুর্বেদের</p>
+<p>প্রত্যক্ষ ফলপ্রদ ঔষধ ছড়ান, সে দেশের লোক</p>
+<p>ভগবানের অপার করুণাকে উপেক্ষা করিয়া উন্নতি করে যাহা কিছ প্রয়োজন-রাজশক্তির অভাবে তাহা হইতেছে না। অনেকে আছেন</p>
+<p>বিদেশের সুথের দিকে চাহিয়া বসিয়া থাকে। মাহারা আয়র্বেদীয় চিকিৎসার ইচ্ছা থাকা</p>
+<p>ভারতবাসী পরসাগুলি বোকার মত তাহাদের সম্বেও অর্ফিসে চুটী না পাওয়ার ভয়ে বাধ্য</p>
+<p>হাতে তুলিয়া দিয়া ভারতের প্রকৃতির অনুপ- হইয়া ডাক্তারের আশ্রয় লইয়া থাকেন রোজ</p>
+<p>যোগী উষ্ণ বীৰ্য্য ঔষধ ক্রয়ের সঙ্গে সঙ্গে শক্তিয় সহায়ে কোটা কোটা মন্দ্রা ব্যরে যে</p>
+<p>নিজেদের দরিদ্রতার বুদ্ধি ও জাতীয় অপ- বিজ্ঞান আমাদের জাতীয় বিজ্ঞানের সহিত</p>
+<p>মানকে স্বেচ্ছায় বরণ করিয়া লয়। ভারতবাসী প্রতিহন্দিতা করিতেছে—তাহার সহিত প্রতি</p>
+<p>উষ্ণবীৰ্য্য ঔষধ বাবহাবের ফল স্বরূপ নিজেরা যোগিতার অর্থহীন শিক্ষায়তন বিহীন পরাধীন</p>
+<p>ক্রমে হীনবীধ্য হইয়া পড়িতেছে। তিনি অতি কবিরাজগণ এখনও যে বড় বড় ডাক্তারের</p>
+<p>হঃথের সহিত লিথিয়াছেন যে, আমি নিজে সহিত সমান দর্শনী লইতেছেন, এখনও যে</p>
+<p>স্থায়ি ফলের লোভে আয়ুর্ব্বেলোক্ত চিকিৎসা কবিরাজগণ ডাক্তারির ফেরৎ রোগী লইয়াই</p>
+<p>করাই, কিন্তু আমার চাকর ভারতবাসী হইয়াও জাবিকার্জন করিতেছেন-ইহা</p>
+<p>ভাঁহালের</p>
+<p>কবিরাজী চিকিৎসা করাইতে রাজী নয়। भ्य १ई, )य मुरथा]</p>
+<p>বৰ্ত্তমান আয়ৰ্ক্ষেদ।</p>
+<p>বিচরণ, বিনা তারে স্থদুরের সংবাদ লওয়া ষদি কোন সদাশয় ইংরাজ এদেশের গাছ বিশাতে লইয়া সেখান হইতে ঔষধ প্রস্তুত</p>
+<p>কণ মাত্র ধ্যানস্থ হয়ে ভুত ভবিষ্যতের ঘটনা</p>
+<p>প্রকাশ করা, একবিন্দু কোশার জলে মৃত করতঃ ভাল লেবেল লাগাইয়া এথানে পাঠা-</p>
+<p>ব্যক্তির জীবন দান প্রভৃতি অত্যাশ্চর্যা দুখ इत्छ भारतन, जाहा इहेरनई अामर आयुर्व्सामत</p>
+<p>দেখাইয়া যোগ বলের মাছাত্মা প্রচার করার পুনরভ্যাদয়ের সন্তাবনা, নতবা ঘরের দরজার</p>
+<p>মত লোক বর্ত্তমানে বিরল। কাজেট বিজ্ঞানের মাস গরুতে খাইবে না। যার প্রাণে একটও</p>
+<p>উপযোগিতা ষথেষ্ট থাকিলেও সে যে প্রজ্ঞানের মদেশ প্রেম আছে আরব্বেদের মহিমা একটও</p>
+<p>নীচের ধাপের জিনিস, একথা অন্মতব করার অবগত হইতে পারিয়াচেন, ধ্বযিদের অলোকিক জ্ঞান ও শক্তিতে যাঁহার বিশ্বাস আছে. কোন</p>
+<p>স্তযোগ আমাদের ঘটে না।</p>
+<p>অতীত কালের শিক্ষা-প্রণালী ভারতবাসীকে বিলাতি ঔষধ কিনিতে দেখিলে</p>
+<p>স্থদর</p>
+<p>বৰ্ত্তমান শিক্ষা প্ৰণালীর সহিত খাপ খায় না, তাঁহার চক্ষতে জল না আসিয়া থাকতে পারে</p>
+<p>অধাত্ম বিজ্ঞানকে জড বিজ্ঞান দিয়ে বোঝা না। নিজের জিনিষের প্রতি মান্থযের যে একটা</p>
+<p>যায়না। প্রত্যক্ষের পথ দিয়া জড় বিজ্ঞান স্বাভাবিক প্রীতি, আয়র্কেদের বেলায় তাহার</p>
+<p>কে বোঝা যত সহজ, অধ্যাত্ম বিজ্ঞানকে বোঝা বিপরীত ভাব লক্ষিত হয় কেন ? এ বিষয়ে</p>
+<p>তত সহজ নয়। অধ্যাত্ম বিজ্ঞান সমাক বঝিতে আমাদের দেশের চিস্তাশীলগণের অভিমত্ত</p>
+<p>হইলে যোগ বল চাই. কিন্তু আমাদের সে ব্যক্ত করিলাম, কিন্তু আমার মনে</p>
+<p>হয়.</p>
+<p>সাধনা নাই। অথচ জড বিজ্ঞান আক্ষের মত আমাদের ব্রিবার ক্রটিই ইহার কারণ।</p>
+<p>শাস্ত্রের কথা শুনিতে দেয় না। আর আমাদের যতদিন আয়র্বেদের কোনো</p>
+<p>প্রতিদ্বন্দ্বি</p>
+<p>শান্ত্রকার কলিতেচেন--- ছিল না ততদিন আযুর্ব্বেদের উপর অবি-</p>
+<p>পুরাণং মানবো ধর্মঃ সাক্ষবেদ চিকিৎসিতং খাসের কোন কারণই উপস্থিত হয় নাই.</p>
+<p>আজ্ঞাসিদ্ধানি চন্দ্বারি ন হস্তব্যানি হেত্তি:॥ ন্দত এব ইহার উন্নতির কোন ব্যাঘাতও</p>
+<p>এই থানেই ঋষিদের সঙ্গে প্রত্যক্ষবাদীর ঘটে নাই। যথনই নুতন বিজ্ঞান আসিয়া</p>
+<p>প্রথম বিরোধ। এমন কোন যুক্তি প্রত্যক্ষবাদীরা তাহার সাফল্যের চিহুম্বরূপ রেল ষ্টিমার প্রভৃতি</p>
+<p>পান না-- যাহার দ্বারা যথোক্তামগমনকই শ্রেম কতকণ্ডলি চমকপ্রদ বাহিরের দুগু আমাদের সম্থুথে ধরিল, অমনি আমাদের</p>
+<p>বলিয়া মানিয়া লইতে পারে। অতএব ধবিদের</p>
+<p>হাদয়ে</p>
+<p>এইরপ উপদেশকে চিম্তার স্বাধীনতাপহারক আয়ুর্ব্বদের প্রতি অবিখাসের বীজ হৃদয়ে</p>
+<p>বলিয়া মনে করে ও তজ্জন্য গালিবর্যপেরও উপ্ত হইতে লাগিল। এই জড় বিজ্ঞানকেই একমাত্র সত্যের আবিষ্ঠ র্বলিয়া আমাদের</p>
+<p>ক্রটি করেন না। বিজ্ঞান-জ্ঞানকে ক্রম</p>
+<p>বিকাশশীল বলিয়া স্বীকার করেন। আয়র্কেদের সংস্কার জন্মিয়া গেল। বিজ্ঞানই যে জ্ঞানের চরম, প্রজ্ঞান বলিয়া যে আর একটা জিনিয আছে.</p>
+<p>ক্রমবিকাশ নাই। আমরা এ যুগেও যে সকল</p>
+<p>উন্নততর জ্ঞানের প্রকাশ হইতে দেখিতেছি সে কথা বিশ্বতির জ্ঞান গর্ভে ডুবিয়া গেল।</p>
+<p>তাহাও ক্রম বিকাশের ফলে হয় নাই, হঠাৎ প্রজ্ঞানের সফলতা যথা.--বিনা যানে শুত পথে</p>
+<p>আয়র্কেন-আখিন।</p>
+<p>্রিম বর্ষ, ১ম সংখ্যা হইয়াছে। বৃদ্ধ, চৈতন্ত, খষ্ট প্রভৃতি আবিভূতি</p>
+<p>কিরপে রূপ ধারণ করিয়া করযোডে মহাদেবে হইয়া যে সকল সত্য-জগতে প্রকাশ করিয়া-</p>
+<p>কাছে দাঁড়াইল ? "জরব্রিপাদ: ত্রিশিরা বৃড়- (इन, (म मकरनत होका हिझनी व्याथा मभा-</p>
+<p>ভুজো নবলোচন:, ভন্মপ্রহরণ: রৌদ্র: কালাস্তক লোচনা প্রভৃতি হইয়াছে মাত্র, আসল সত্য</p>
+<p>যমোপমঃ ॥” শাস্ত্রকারগণ এই যে রূপের গুলির কোনই উৎকর্ষ সাধিত হয় নাই। কেন</p>
+<p>বর্ণনা করিয়াছেন-উহা কাল্পনিক অথবা</p>
+<p>জরের যে জীবাণু বর্ত্তমানে বাহির হইয়াছে এ দেশের মনীযীগণ সতাকে ভগবৎ স্বরূপ বলিয়া নির্দেশ করিয়াছেন, কেনই বা বেদকে</p>
+<p>তাহার রপ এ প্রকার ; মহাদেবই বা কে ? অপৌরুষের ভগবদ বাণী বলেন এবং ভগবৎ</p>
+<p>ইনি কি প্রাচীন কোন ভীল, নাগা প্রভৃতি বাণী কিরপে আমাদের কাচ্চে উপস্থিত হয়—</p>
+<p>পার্বতীয় ভাতির পুরুষ, অথবা জগতের সংহার</p>
+<p>কন্তা দেবাদিদেব মহাদেব ? এই সকল এ সকল কথা আমাদের বন্ধিতে আসে না</p>
+<p>অলৌকিক ব্যাপার আমরা লৌকিক দৃষ্টিতে ৰলিয়া আমরা আয়র্কেদের ষথার্থ স্থরপ উপ- শব্ধি করিতে পারি না। চরক থুলিলে প্রথমেই</p>
+<p>বুঝিতে পারি না। আয়ুর্বেদের যাহা মৃল</p>
+<p>উপাদান---বাযুপিত্তকফ. কোন বৈজ্ঞানিক দেখিতে পাই যে. ভরদ্বাজমনি অমরনাথ ইন্দ্রের নিকট চিকিৎসা বিজ্ঞান শিক্ষা করিতে</p>
+<p>যন্ত্র এখনও তাকে ধর্ত্রে পারে নাই। অতএর গিয়াছিলেন। মান্থুয় স্থশরীরে দেবতার কাছে</p>
+<p>যদি প্রত্যক্ষর্টাদীর জডবিজ্ঞানকেই একমাত্র</p>
+<p>প্রমাণ বলিয়া স্বীকার কর্ত্তে হয়, তাহা হইলে ৰাইতে পারে, এমন কোন বৈজ্ঞানিক যত্ন অভাবনি স্ট হয় নাই। অতএব এ বিষয়ের</p>
+<p>আয়ুর্ব্বেদকে বিশ্বাস করা চলে না। যার</p>
+<p>আধুনিক ৰিজ্ঞানে যত বেশী প্রীতি জন্মাইবে, সভ্যতা সম্বন্ধে সন্দিহান</p>
+<p>হওয়া থবই</p>
+<p>আযুর্ব্বেদের প্রতি তার তত বেশী অবিশ্বাস শাভাবিক। হয়, অমর নাথ সম্বন্ধে আমাদের</p>
+<p>হওয়াই স্বাভাবিক, কেন না প্রাচ্য ও পাশ্চান্ত্য বে একটা রড় রকম ধারণা আছে- সেটাকে</p>
+<p>বিজ্ঞান উভয়ে পরস্পর বিভিন্ন পথ দিয়ে ছোট ক'রে আধুনিকের মতাত্র্যায়ী মঙ্গোলি-</p>
+<p>জ্ঞানের অবেষণে চলিয়াছে। য়াকেই স্বৰ্গ রাজ্য বলিয়া মানিয়া হইতে হইবে. নতুবা স্বীকার কর্ত্তে চবে-বিজ্ঞান শক্তি</p>
+<p>যা নিশা সক্ষৃত্তানাং তন্তাৎ জাগর্ত্তি সংযমী অপেক্ষা কোন ৰড শক্তি সেকালে ঋষিদের</p>
+<p>ৰস্থাং জাগ্ৰতি ভূতানি সা নিশা পগুতো মুনে: ॥ ছিল-যায় ছারা অসাধ্য সাধন হইতে পারিত।</p>
+<p>আয়ুর্বেদ বলেন, ব্রহ্মা, বিষ্ণু, মহেশ্বরই শাস্ত্রকার জরোৎপত্তি বিষয়ে বলিতেছেন.--</p>
+<p>আমাদের দেহে বায়ুপিত্ত কফরুপে স্থষ্ট স্থিতি</p>
+<p>"দক্ষাপমান সংক্রুদ্ধ রুদ্র নিখাস সন্তবং"</p>
+<p>সংহার কার্য্য সম্পাদন করিতেছেন। ধার্বিরা</p>
+<p>নিশ্বাস কৰ কন্দের</p>
+<p>থেকে</p>
+<p>জরের</p>
+<p>আমাদের চিত্ত বৃত্তিকে ভগবদভিমুথী করাইয়া উৎপত্তি হইয়াছিল;-ইহার মূলে কোন</p>
+<p>জড়ের মধ্যেও চেতনের</p>
+<p>অন্তিত্ব অন্যুভব</p>
+<p>করাইতেছেন। তাই তাঁহারা বলিতেছেন- বৈজ্ঞানিক সত্য আছে কিনা? শারীরিক কেশকর কতকগুলি লক্ষণ সময়িত অবস্থা<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">1</a></sup></p>
+<p>বৰ্ত্তমান আয়ুৰ্ব্বেদ। ৮ম বর্ষ, ১ম সংখ্যা ] বিধাতা মৃত্যুগমো নিয়স্তা প্রজাপতিরদিতি</p>
+<p>বিজ্ঞ লোকগণই পরবর্ত্তী যুগের লোকের কাছে</p>
+<p>ঋষিতে দাঁডায়। যাঁহারা একালের যোগী</p>
+<p>বিশ্বকর্ম্মা বিশ্বরূপ:</p>
+<p>देवनिक जांगीरक (मथिशाइन, जांत आलो किक সর্বগঃ সর্বতরানাং বিধাতা ভাবানামমুবিতু</p>
+<p>কাৰ্য্য কলাপ প্ৰত্যক্ষ করিয়াচেন, ভাঁচারাই বিষ্ণু: ক্রান্তা লোকানাং বায়রেব ভগবানিতি।</p>
+<p>যোগবল বিশ্বাস কর্ত্বে পারেন। আর যোগবল আর পাশ্চাতাবিজ্ঞ’ন জীবান্থ লইয়া</p>
+<p>বিশ্বাস করেছিলেন-কর্ণেন অলকট সাহেব। আমাদের চক্ষর সন্মথে ধরিতেছেন, এই</p>
+<p>তিনি বঝিয়াছিলেন যে একজন সামান্স সন্ন্যাসীর প্রত্যক্ষকে অবিশ্বাস করিয়া প্রাচীন অসভ্য</p>
+<p>মধ্যেও কি অন্তত ক্ষমতা থাকিতে পারে। বগের ঋষির কথামত অপ্রতাক্ষেকে সত্য</p>
+<p>"যদি হাস্তি তদন্যত্র যরেহান্তি নতৎ কচিৎ" বলিয়া বিশ্বাস করার মত ভব্তি আমাদের</p>
+<p>ধাযির এই কথা গুনিষ্মা যাঁরা অন্ধ ভক্ত, চরক</p>
+<p>জীবান্থ যে নীচের ধাপের জিনিগ, নাই। জীবাণুর দিকে দৃষ্টি করিলে খে নীচের</p>
+<p>থানা ভাল করে পডায় উৎসাহ তাঁদের দিকে দৃষ্টি রাথিতে হয়, ভগবানের দিকে</p>
+<p>বাড়তে পারে, কিন্তু যাঁদের বিবেক আছে,</p>
+<p>নবীন জ্ঞানালোক যাঁহাদের মধ্যে প্রবেশ দৃষ্টি যায় না. প্রকৃত স্বাস্থ্য যে আমাদের</p>
+<p>করিয়াছে তাঁদের এ দস্তোক্তি দেখে স্থপায় মতে কেবল শরীর সংরক্ষণ নয়; মৃত্তিই বে প্রকৃত স্বাস্থ্য এবং তাহার বিশ্ন স্বরূপ</p>
+<p>চরকের প্রতি বীতপ্রদ্ধ হয়ে যেতে হয়, চরক</p>
+<p>খুলবার প্রবৃত্তিও আর থাকে না। এই বলিয়া জরান্নির প্রতিকাব আবশ্রক.-সে কথা</p>
+<p>মিথ্যা প্রবঞ্চনার যুগে প্রত্যেক অণু পরমাণু আমরা ভলিয়া যাই। কেশবচন্দ্র সেন ইংলণ্ডে</p>
+<p>যাদের মিথ্যা দ্বারা কলন্ধিত, তারা কেমন বক্ত ভা কালে কেন বলিয়াছিলেন যে দি</p>
+<p>করে বিশ্ব'স কর্বে যে, ঋষিরা কোন স্বার্থের ইষ্টারন সারেন্স বিগিনস হিয়ার দি ওয়েষ্টারণ</p>
+<p>বশবর্ত্তী হইয়া বেশী বই বিক্রম্ব হওয়ার আশায় সারেন্স এগুস”, পাশ্চান্তা বিজ্ঞানের যেখানে</p>
+<p>এরপ অলীকের অবতারণ। করেন নাই। শেষ.প্রাচ্য বিজ্ঞান সেইথান থেকে আরস্ত, সে</p>
+<p>অতএব বেদ কি ? আপ্তঋষি কাহাকে বলে. কথা ভারতের প্রকৃতি ও বিশেষত্ব না জানলে</p>
+<p>বেদে ও বিজ্ঞানে বিরোধ স্তলে কার কথা বোঝা যায় না। ‘দ্যনয়ো হি তপোযোগদ্ধি ৰলাৎ ত্ৰৈকালিক নিখিল জ্ঞান শালিন:</p>
+<p>সঙ্য বলে মাথায় পাতিয়া লইব ? বায়পিত্ত পুরুষাতিশয়া উচ্যস্তে"-এই কথাটীকে অতি-</p>
+<p>কফ জিনিষটা কি ৫ কেনই বা ঋষিরা শয়োক্তি বলিয়া মনে করি। আমাদের শক্তি</p>
+<p>বায়পিত্ত কফের উপর আয়র্কেদের ভক্তি বর্ত্তমানে এত কম যে, অত বড় কথা আমাদের</p>
+<p>স্থাপন করেছেন গ যদি কোন বিজ্ঞ কবিরাজ</p>
+<p>এ সকল বিষয় বৈজ্ঞানিক প্রণালীতে বিশদ করনায়ও আসে না। আমরা</p>
+<p>বৰিতে</p>
+<p>ভাবে উপযুক্ত যুক্তি প্রমাণ দেখিয়ে আয়ুর্বেদে পারি না যে, তপস্থা ও যোগবলে মান্থয কি করিয়া ত্রিকালজ্ঞ হইয়া অলো কিকশক্তি লাভ</p>
+<p>বিশ্বাসের কারণ নির্দ্ধেশ করিয়ে দেন তাহা কর্ত্তে পারে। আমাদের ধারণা স্থরেশ</p>
+<p>হইলে আশা করি স্রোত ফিরলেও ফিরতে সর্বাধিকারী, বার্ড সাহেব প্রভৃতির মত</p>
+<p>পারে ৷</p>
+<p>আয়ক্রেল-আখিন। [৮য় বর্ষ ১ম দংখ্যা</p>
+<p>প্রয়োজন। মনে করুন, আপনি আহার 'জ্ঞান আমরা হুই ভাবে লাভ করি, -স্বভাব-</p>
+<p>করিতে বসিরাছেন, সে সময়ে যদি আপনার জাত জ্ঞান ও বাহিরের সংগৃহীত জ্ঞান।</p>
+<p>চিত্ত বিক্ষিপ্ত থাকে অথবা আহাৰ্য্য বস্তুর দেখে গুনে অভিজ্ঞতায় যে জ্ঞান জন্ম -তাহা</p>
+<p>প্রতি লোভ বেশী জন্মায়, তাহা হইলে এ রজো বাহিরের জ্ঞান, তাহাতে অনেক যুক্তিতর্ক</p>
+<p>ও তমো গুণের কার্য্য বিক্ষেপ ও লোভ প্রমাণের আবশ্রক হয় এবং দে জ্ঞানের কিছু</p>
+<p>হারা চিন্ত আচ্চর থাকায় আপনি আহারের স্থিৰতা নাই, যিনি যখন যত বেশী যুক্তি</p>
+<p>যথার্থ পরিমাণ উপলব্ধি করিতে পারিবেন না। দেখাইতে পারিবেন, তাঁহার কথাই তথন সত্য বলিয়া নির্দ্ধারিত হইবে। এইরপে ক্রম বিকা-</p>
+<p>ফলে অধিক আহার জন্ত ব্যাধি আপনাকে</p>
+<p>কষ্ট দিবেই. যেমন স্থল বিষয়ের জ্ঞানেও চিত্ত শের পথে এই বাহিরের জ্ঞান চলিতেছে, ইহা-</p>
+<p>শুদ্ধি আবশ্যক, সেইরপ সমস্ত জ্ঞানেরই সভ্যতা কেই বিজ্ঞান বলে।</p>
+<p>নির্ভর করে—রজ: ও তমোগুণ দারা অনাক্রান্ত ভিতরের যে জ্ঞান সে কেবল যুক্তি তর্কের</p>
+<p>চিত্তের উপর এবং সেই রজস্তমো গুণ থেকে অপেক্ষা করে না; যেমন মনে কর্মন, আপনার</p>
+<p>মুক্ত হতে হইলে চাই কঠোর সাধন। সেই ক্ষা পাইয়াছে কোন বাহিরের অভিজ্ঞতা এ</p>
+<p>সাধনায় সিদ্ধি লাভ কর্ত্তে পারলেই আপ্ত ক্ষুধাকে আনে নাই, যে মুহুর্ত্তে আপনার শরীরে</p>
+<p>পুরুষ হওয়া যায়, তিনিই সত্যের আবিষ্ণার আহার্য্যের প্রয়োজন হইয়াছে. সেই মৃহুর্তে</p>
+<p>করিতে সমর্থ, তাঁর সেই নির্ম্মল চিন্ত কোন ক্ষারপী ভগবান আপনাকে আহারের জন্ম</p>
+<p>বিচার বিতর্ক ব্যতিরেকে আপনা হইতে যে বলিতেছেন; ৰাহিরের শতযুক্তিএ ক্ষধাকে</p>
+<p>জ্ঞান উথিত হয়, তাকেই আপ্ত বাক্য বলিয়া মিথ্যা কর্ত্তে পারবে না।</p>
+<p>মাথা পাতিয়া লইতে হইবে, জাসল কথা জ্ঞানরপী ভগবান সর্বদা আমাদের অন্তরে</p>
+<p>ঋষিরা মিথ্যাবাদী ছিলেন না,</p>
+<p>তাঁদের থাকিয়া সদসৎ জ্ঞান দান করিতেছেন, সেই</p>
+<p>অবিশ্বাস ক’র না। অসত্য রক্তরমো গুণের ভগবৎদন্ত স্বয়মূদ্ভত জ্ঞানই বেদ। থার চিত্ত</p>
+<p>কার্যা, রজস্তমো শুক্ত স্থানে অস্ত্যের স্থান ষত স্থির, মলিনতা শুন্স, তিনি অন্তরাত্মার বাণী</p>
+<p>নাই। তত বেশী প্রষ্ঠরপে অন্থভব করিতে পারেন।</p>
+<p>রম্বন্তমোন্ডাং নিম্মু ক্রা স্তপো জ্ঞান বলেন যে,--- ৰথন আমরা একটা পাত্রে জল রাথিয়া চল্ল-</p>
+<p>"(ययां: देवकांगः जामनः क्वानमवांहरूः मना গ্রহণ দর্শন করি, তথন যদি সেই পাত্রের জল</p>
+<p>আপ্তা শিষ্টা বিবন্ধা স্তে তেষাং বাক্যমসংশয়ং মলিন অথবা চঞ্চল হয়, তাহা হইলে তাহাতে</p>
+<p>সতাং বক্ষান্তি তে কন্মাৎ অসতাং নীরজন্তম'॥ চন্দ্রের প্রতিবিশ্ব ঠিক ভাবে পড়ে না, সেইরপ</p>
+<p>এই দার্শনিক সত্যটীর উপর নির্ভর রজ: ও তমোগুণ দ্বারা আচ্চর চিত্তের উপর</p>
+<p>করিতেছে আমাদের আয়ুর্ব্বেদ প্রীতি এবং এই সত্যের শাখত মৃষ্টি প্রতিফলিত হয় না।</p>
+<p>প্রীতির উপর নির্ভর করিতেছে তাহার প্রতিষ্ঠা। সেই জন্ম নিজের বিবেকের দোহাই দিয়া</p>
+<p>ইংরাজীতেও একটা কথা আছে যে, “কন্দেন্স কোন ধ্ববির শাস্ত্রের উপর কলম চালাইবার</p>
+<p>ইজ্ দি ভয়েজ অফ্ ‘গড়” কিন্তু রজন্তমো প্রকে নিজের চিত্ততাজ সব চেবে বেশা bra र्य, &gt;म मःथा]</p>
+<p>বৰ্ত্তমান আয়ুৰ্বেদ</p>
+<p>অনেক রোগীর রোপ মুক্ত হইতে দেখিতে গুণের প্রভাব থেকে সম্পুর্ণ মুক্ত হতে না পারিলে যে ঈখরের বাণী সমাক উপলব্ধি</p>
+<p>পাই। পাশ্চাত্য বিজ্ঞান এখনও দৈব ব্যপাশ্রয করা যায় না-একথা আমাদের ঝবিরাই</p>
+<p>চিশিৎদার স্থষ্টি করিতে পারেন নাই। ‘পর্ব্ব</p>
+<p>রপ' বলিয়া আয়র্ব্বেদের বে একটা উণাদেয়</p>
+<p>পারিয়াছিলেন, তাই</p>
+<p>বঝিতে ভালরূপ</p>
+<p>রোগ জ্ঞানের উপায় আছে, যাহার দ্বারা রোগ আমাদের সাধারণ গোডার কথা হচ্ছে</p>
+<p>জন্মাইবার বছ পুর্ব থেকে ভাবি রোগের বিষয় সংখম 1 অনেকে মনে করেন বর্ত্তমান বিজ্ঞা- নের মত আয়ুর্ব্বেদও বাহু পরীক্ষা দ্বারা</p>
+<p>অবগত হওয়া যায় পাশ্চাতা বিজ্ঞান এক- স্থিরিক্লত হইয়াছে, কিন্তু আমাদের ঋষিরা যে</p>
+<p>কালের গবেষণায় তাহার অন্যসন্ধান পাইয়াচেন</p>
+<p>কি ? যে মেহ রোগের প্রবল অবস্থায় প্রস্রাবের স্বাস্থৃততি ও জগতের পরীক্ষায় ব্যাপৃত ছিলেন- একথা দার্শনিকগণ স্বীকার করিবেন।</p>
+<p>'স্থগার' দেখাইয়া তাঁহারা কুতিত্ব দেখাইতে আত্মান্থমেয় জ্ঞান যেমন বসস্তে ‘নিম্বভোজনং’</p>
+<p>ছেন, ঋষিরা মেহ জন্মাইবার বহু পর্বে মখে বসন্ত কালে নিম্ব ভোজন করিবে। কেন ?</p>
+<p>স্বগার পাইয়াছেন। তাই তাঁহারা বলিয়াছেন।</p>
+<p>যুক্তিপুর্ণ উত্তর</p>
+<p>দন্তাদীনাং মলাচ্যত্বং প্রাকরপং পানি পাদরো, এই প্রশ্নের বৈজ্ঞানিক আসার প্রবেই আমাদের দেশে ঘরে ঘরে</p>
+<p>দাহ শ্চিকণতা দেহে তুট স্বাদ্বাস্থাঞ্চ জায়তে ॥ নিমের ঝোল রাধিতে আরম্ভ করে। বসস্ত</p>
+<p>যে সকল চিকিৎসা-তত্ত অন্তাবধি পাশ্চাত্য কালের কচি কচি নিম পাতা যেন সন্দেশের</p>
+<p>বিজ্ঞান বাহির করিতে পারেন নাই, 🔬 গ্রাবিরা চেয়েও মুখরোচক হয়। কেন হয় ? আত্মা</p>
+<p>বহু সহস্র বৎসর পুর্ব্বে সে সকল বিষয় যোগ তার প্রকৃতিগত বৈষম্য নিবাগণের উপাদান</p>
+<p>বলে অবগত হইাছিলেন। স্থথের বিষয় পাশ্চাতা সংগ্ৰহের জন্স নিম্ব চায়, সেই জন্স বসস্তে তিক্ত</p>
+<p>বিজ্ঞান ক্রমোরতির কলে আয়র্কেদের নির্দ্ধা- নিমণ্ড মধুর হয়ে দীড়ায়। এই যে আত্ম</p>
+<p>রিত সত্যের দিকে অগ্রসর চইতেছে। এত প্রত্যন্ন সিদ্ধজ্ঞান, এই জ্ঞানই ত্রিকালে</p>
+<p>দিন পরে শোথে লবণ জল নিষেধ-এই সতাটী অব্যাহত আপ্ত গ্রির জ্ঞান, বিজ্ঞান এরপ</p>
+<p>পাশ্চাত্য বিজ্ঞান পাইয়াছেন। ছাগ মাংস যে জ্ঞানের আমল দেয় কিনা জানিনা।</p>
+<p>যক্ষার জীবান্থনাশক তাহা আবিষ্ণুত হইয়াছে,</p>
+<p>“জ্বরস্ত প্রজনৈর্বাপি সহসৈবোপশামামি</p>
+<p>গবিরা কি প্রকারে এই সকল সতা অবগত</p>
+<p>হইয়াছিলেন —তাহা ভাবিলে কাহার না মন্তক বিষ্ণু সহস্রস্কানং চরাচরপতিং বিভুং স্তবন</p>
+<p>আপনা থেকে ঋষিদের পায়ে নামিরে পডে। নাম সহস্রেন জ্বানু সর্ব্বান ব্যপোহতি।</p>
+<p>মহাদেবের পূজায় বা বিষ্ণুর সহজ নাম</p>
+<p>ঘরের ঝুল, বিড়ান বিষ্ঠা, নরসূত্র প্রভুতি কীর্ত্তনে জর বন্ধ হইতে পারে-এরপ বৈজ্ঞা-</p>
+<p>অনেক জিনিস আছে – যাদের নাম গুনিলে নিক যুক্তি এখনও পাওয়া যায় না বলিয়া কি</p>
+<p>দ্বণায় আমাদের চক্ষ কপালে উঠিয়া যায়, আমরা থায়ির এরপ উপদেশ গুনিব না ?</p>
+<p>ঋষিরা তাদের মধ্যেও জীবনী শক্তির সন্ধান আয়ুর্বেদে দৈব ব্যপাশ্রয় বলিয়া যে চিকিৎসা</p>
+<p>পাইরাছিলেন। অবস্থা বিশেষে ঐ সকল দ্রব্য আছে, ভাহার হার৷ আমরা অনেক সময়ে</p>
+<p>হারাও যে আমালের অশ্যে কল্যাণ সাধন</p>
+<p>আয়র্কেন-আশ্বিন।</p>
+<p>িদম বর্ষ, ১মা সংখ্যা</p>
+<p>এইরূপ ভাবের কারণ জিজাসা করায় তিনি হটতে পারে-তাহার উপায় নির্দ্ধারণ তাঁহারা</p>
+<p>আমাকে নিয়লিখিত শ্লোকটা গুনাইলেন.-- করিয়া গিয়াছেন।</p>
+<p>প্রবেশে পূর্ণ কুন্তান্বি মুদ্বীক্ত ফল দর্পিযাং গুরুজনের সন্মান রক্ষার মধ্যেও স্বাস্থ্যের</p>
+<p>বুষ ব্রাহ্মণ রত্নানাং দেবতানাং বিনির্গতিং গৰন্ধ আছে. তাই নিদান বলিতেছেন প্ৰধ্বৰ্ষনং</p>
+<p>অগ্নিপূৰ্ণানি পাতানি ভিন্নানি বিশিধানিচ দেব গুরু দ্বিজানাং" দেবগুরু বিপ্রের অবমান</p>
+<p>ভিষন্মযুষ্ তাং বেশ্ব প্রবিশল্লের পশ্রতি। নায় উন্মাদ রোগ জন্মে। একথা কেবল</p>
+<p>বাহা হউক রোগী দেথিয়া মৃত্যুলকণ কিছুই ঋষির মুখেই শোভা পায়, প্রত্যক্ষবাদীরা ইহা</p>
+<p>পাওয়া গেলনা। সামান্স অর হইয়াছে দেখিয়া বরিতে পারিবেন না।</p>
+<p>আখন্ত হওয়ায় সঙ্গে সঙ্গে চরকের প্রতি একট স্বপ্র যে ভাবি রোগের সন্ধান বলিয়া দিতে</p>
+<p>অশ্রদ্ধান্ত আসিল এবং ঔষধের বাবস্থা করিরা পারে, এ জ্ঞান একমাত্র ঋষিরাই লাভ</p>
+<p>কবিরাজ মহাশয় নিশ্চিস্ত মনে গছে ফিরিলেন। করিয়াছিলেন ।</p>
+<p>হঠাৎ রাত্রি ৮ টার সময় রোগীর বাড়ী হইতে স্বপ্নেম্ব কাক শুক শলকী নীলবণ্ঠা</p>
+<p>লোক আসিয়া বলিল, “কবিরাজ মহাশর গুধ্ৰান্তথৈৰ কপন্থ ক্লকলাসকাশ্চ</p>
+<p>শীঘ্র আস্থন রোগী কেমন করিতেছে।” তথন তং বাহয়ান্তি সনদী বিজলাশ্চ পশ্ৰেৎ</p>
+<p>গিয়া যাহা দেখা গেল ভাহাতে চরকের প্রতি তকাং স্তরুন পবন ধুম দবাদ্তিতাংশচ ॥</p>
+<p>অপরিসীম ভক্তি জন্মাইয়া দিল,--ব্রাহ্মণ ৰদি কেহ এইপ স্বপ্ন দেখে-যেন কাক শুৰু</p>
+<p>দেবতা প্রভৃতি বহির্গমনের সহিত রোগের. সক্লাক, ময়র, শকুনি, বানর ও কাঁকলাস</p>
+<p>রোগীর ও মত্যর কি সম্বন্ধ আছে-কেনইবা ইচারা প্রাপ্ত হইডেচ্ছে অথবা বহন করিয়া</p>
+<p>তাহার অরিষ্ট লক্ষণ স্থচিত করে, এ সকল লইয়া যাইতেছে এবং নদী সকল যেন জল শুত</p>
+<p>কথা পাশ্চাত্য জড় বিজ্ঞান প্রত্যহের পথ দিয়া হটয়াছে, শুদ্দ বুক্ষগণ ঝড় বাতাস ধুম ও</p>
+<p>বঝাইতে পারুক আর</p>
+<p>না পাক্লক, এই দাবান্নি হারা যেন আকুলিত হইতেছে, তাহা</p>
+<p>ব্যাপারে ঋষির অলোকিক জ্ঞানের প্রতি</p>
+<p>আমাদের যে অটল বিশ্বাস জন্মিয়াছে, কোন হটলে বৰিতে হইবে-এ ব্যক্তি শীঘ্ৰই থকা ধারা আক্রান্ত হইবে। অায়র্বেদের অরিষ্ট</p>
+<p>যুক্তিই আমাদের যে বিশ্বাস ভালিয়া দিতে জ্ঞান কিরপ স্থন্দর</p>
+<p>1000</p>
+<p>দষ্টান্ত</p>
+<p>পারিবেনা। তাই বলি বাহ্যাডান্থরে মুগ্ধ হইয়া দেখিলেই সকলে</p>
+<p>বৰিতে</p>
+<p>পারিবেন।</p>
+<p>গৈতৃৰু সম্পত্তি ছাডিওনা, বিদেশী ওঁষধ কোন একজন কবিরাজ রোগী দেখিতে</p>
+<p>ব্যবহারের পুর্ব্বে ভারত তোমার জন্মভমি. যাইতেচেন, আমি শিক্ষার্থীরপে তাঁহার সহিত</p>
+<p>প্রাচীন আর্য্যগণ তোমারই পুর্বপুরুষ-</p>
+<p>একথাটা একবার স্মরণ করিও। আর ভাবিয়া ছিলাম। রোগীর বাড়ীতে প্রবেশ করিতে</p>
+<p>দেখিও যাঁহাকে অবজ্ঞা করিয়া তুমি চলিতেছ, গিয়া একজন পুরোহিতকে নারায়ণ হত্তে</p>
+<p>ঋষিৱা তোমারই কল্যাপের জন্ত কঠোর বাহির হইতে দেখিয়া কবিরাজ মহাশয় একট</p>
+<p>সাধনায় তাঁহাকে লাভ করিয়াছিলেন। ভীত ভাবে তথায় দাঁড়াইলেন, আমি তাঁহাকে</p>
+<p>উক্তিষ্ঠত জাগ্রত প্রাপ্য বরান তবোষত।</p>
+<p><em>Scan pages 10–17 of the <a href="https://www.indianculture.gov.in/rare-books/title=আয়ুর্ব্বেদ,_৮ম_বর্ষ,_সংখ্যা_১-_২/nid=2653538">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p13-1">
+<p>সহি ভগবান প্রভবশ্চাব্যয়ণ্চ ভূতানাং ভাবা- বিশেষকে আমরা জর বলিয়া জানি। সে</p>
+<p>ভাবাকর: স্থ্রখান্থখ:&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. বায়ু পিত্ত, কফ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. বায়ু পিত্ত, কফ
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. বৈত্যের কথা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. বৈত্যের কথা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

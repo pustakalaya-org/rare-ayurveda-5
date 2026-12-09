@@ -1,0 +1,634 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2676936-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. শিশু জীবন ও কিণ্ডারগার্টেন - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. শিশু জীবন ও কিণ্ডারগার্টেন
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">বামাবোধিনী পত্রিকা (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-doo.html" class="md-nav__link">
+<span class="md-ellipsis">
+RARE DOO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+নৰ বৰ্ষের চিন্তা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. শিশু জীবন ও কিণ্ডারগার্টেন
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. শিশু জীবন ও কিণ্ডারগার্টেন
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_1" class="md-nav__link">
+<span class="md-ellipsis">
+কবি মানকুমারী বহু
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 শিশু জীবন ও কিণ্ডারগার্টেন
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ভুল ভাঙ্গ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. শ্রীমতী কুমুদিনী মিত্র বি, এ, সরস্বতীর শুভ বিবাহে
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-of-welcome-to-her-highness-the-dowager-maha.html" class="md-nav__link">
+<span class="md-ellipsis">
+Address of welcome to Her Highness The Dowager Maha-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. স্থনীতি কলেজের বাৎসরিক বিবরণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ৬উমেশচন্দ্র দত্ত মহাশয়ের জীবনী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. বিশ্ব-বিদ্যালয়ের পরীক্ষার ফল
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. স্থবিখ্যাত কবি শ্রীমতী মানকুমারী বসু
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_1" class="md-nav__link">
+<span class="md-ellipsis">
+কবি মানকুমারী বহু
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 শিশু জীবন ও কিণ্ডারগার্টেন
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: শিশু জীবন ও কিণ্ডারগার্টেন<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="_1">কবি মানকুমারী বহু<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p>কবি মানকুমারী বহু।</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0032.jpg" alt="Page 32 of the scan: a picture, a plate or a page with little text." loading="lazy" width="782" height="1323">
+<figcaption><strong>Scan page 32.</strong> Page 32 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 32–32 of the <a href="https://www.indianculture.gov.in/rare-books/title=বামাবোধিনী_পত্রিকা,_৩য়_ভাগ,_সংখ্যা_৬০৯/nid=2676936">original scan</a>.</em></p>
+<h2 id="11">1.1 শিশু জীবন ও কিণ্ডারগার্টেন<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>বামাবোধিনী পত্রিকা।</p>
+<p>June, 1914. No. 610.</p>
+<p>" कचायेचे पालनीया ग्रिचयीयातियतत:।"</p>
+<p>ফন্তাকেও পালন করিবে ও বরের সহিত শিক্ষা দিবে।</p>
+<p>দ্বগাঁয় মহাত্মা উমেশচন্দ্র দত্ত, বি, এ, কর্তৃক প্রবর্ত্তিত।</p>
+<p>१२ नर्भ।</p>
+<p>&gt; जिक हि र</p>
+<p>ेलार्क, २७२२ । जून, २२२८ ।</p>
+<p>৩য় তাগ ७३० मःथा।</p>
+<p>ম্বর বাঁধ।।</p>
+<p>ৰত ভাবে ভাবি আমি</p>
+<p>जीवरमत खन्न यति</p>
+<p>বহু-মাঝে ধাই,</p>
+<p>একে বাঁধা হয়,</p>
+<p>বহুকে ধরিতে গিরা</p>
+<p>জানিও জীবন কভ</p>
+<p>গবারে হারাই।</p>
+<p>না হইবে কর।</p>
+<p>নাহি জানি একে মন</p>
+<p>শ্রীমতী হেমলভা দেবী</p>
+<p>হইলে অটল,</p>
+<p>বোলপুর।</p>
+<p>এক-মাব্যে বহু সাজে</p>
+<p>পাইব সকলা</p>
+<p>শিশু জীবন ও কিণ্ডারগার্টেন।</p>
+<p>ফ্রেবেলের ধারা মতে শিশুশিক্ষা।</p>
+<p>নার্শনিক হুসে। ও গেষ্টেলোজি ইউরোণীয় বিখাতে জন্মণ-পণ্ডিত মহাত্মা ত্রৈণবেল</p>
+<p>পুরাতন ধারামতে অসম্পূর্ণ ও অনিষ্ঠকারী শিশুস্বভাষ উত্তমরণে বুয়িয়া শিশুদিগকে</p>
+<p>শিশু-শিশার বিরুদ্ধে অনেক লিথিয়া সামাত বন্তর দারা শিক্ষা দিবার রীতি</p>
+<p>গিরছিলেন। কিন্তু ফ্রোবেলই প্রথম টা প্রাথম প্রচায় করেন ও উহা কার্নো পরিণত</p>
+<p>পুরাতন রীতি নীতি ভালিয়া উহিদের ও করেন। তাঁহার পূর্ব্বে ফরাসী ও অর্থণ নিজের আনের হার। জন্মনীতে গ্রহত</p>
+<p>वामारवाधिनी भजिका।</p>
+<p>T ১৯ম ক-৫য় তাপ।</p>
+<p>मिरकत के मकन चांडाविक मररक 5 वविश শিশু-শিক্ষার জন্ত এ নতন প্রথা প্রচার</p>
+<p>জীবনারন্ত হইতেই শিশুর শাহীরিক জ করেন ও বালকবালিকাদিগের নিমিত্ত</p>
+<p>মানসিক বুকি সহহের পুষ্টি সাধনে ষত্রবান নিক্ষেই স্থল হাপন করেন।</p>
+<p>হন। দর্শন প্রবণ ও ম্পর্শ-জির ভির শিশুর জন্মের মঞ্চে ডোছার উল্লিয় সকল</p>
+<p>বর্ণের জ্ঞান, ক্ষর্রাব) ও মধুর শব্দ-এ খলিয়া যায় ও সে বহির্জগতের সকল</p>
+<p>সমস্তই তাঁহার শিক্ষার ধারার মধ্যে উচ্চ- বিষয়ের আভাগ ও ধারণা প্রাপ্ত হয় ৷ জ</p>
+<p>द्वान गहियाहा। भिष्ठत द्वागाव जिल्हात নতন ভাবগুলির ক্রমে পুষ্টি যাধন করিয়া</p>
+<p>ভা'র মুখের উপর কোন উচ্ছল বর্ণের উহাদিগকে মানসিক জ্ঞানের অবস্থার</p>
+<p>अकडी द्वाला वा खुम्झुभि नांचित्रा बार्थिल আনা ফোবেলের প্রধান লক্ষা। এ</p>
+<p>ডা'র মনে বং ও আরুতির জান সকার কাগ্যে তিনিই এ জগতে প্রথম ও প্রধান</p>
+<p>হয় ৷ ক্রমে শিশুর ধরিডে পারিবার বয়স भिक्तक। मुर्ख्यहे विविधांछि (य. - क्रांस)</p>
+<p>হইলে, উহা হাতে, করিয়া সে ম্পর্শ-জ্ঞান পুরাতন শিশুশিক্ষার বিহুদ্ধে অনেক লিখিয়া গিয়াতেন। সাধারণ বালকবালিকা-</p>
+<p>অনুভব করিতে গারে।</p>
+<p>একটা নরম গোগা সমস্ত দিন বিশিশুর দের প্রতত শিক্ষার আমাদের দেশের ভ</p>
+<p>মাথার কাছে টালাইয়া রাখিলে তাহার মনে কথাই নাই, ইউরোপেরও থাব মর্গরেই অভান্ত অবহেলা দেখা যায়। এরণ</p>
+<p>একটা সম্পূর্ণ বস্তুর আফারের দাগ বলে। भिकाय (करन मछिएकत अन्नगीलन हत,</p>
+<p>करम जे शामाहा जकट्र जकट्र नाजिल কিন্তু শরীরের সামান্ত ইক্রিয়-সকল, মনো-</p>
+<p>ও তার সংগ মা তাবে তাবে নিই গান হুতি ও ধনয়-বৃত্তি ওলি একণ অপরিপুষ্ট</p>
+<p>গাছিলে শিশুর মনে গতি ও পক্ষ জ্ঞানের ও ভর্মণ থাকে যে, প্রাপ্ত বয়দেও</p>
+<p>সঞ্চার হয়। ক্রমে শিশু ভিন্ন ভিন্ন গোলার লোকে কোন অন্নকার বৃত্তে একা</p>
+<p>দ্বাবা পৃথক পৃথক বলে অভ্যস্ত হয়। থাকিলে বা গুপ্ত শব্দাদি শুনিলে ভয়ে</p>
+<p>ফোবেলের মতে একপে অজ্তেনারে উপস্থিত-বৃদ্ধি হারাইয়া অজ্ঞান শিশুর</p>
+<p>শিশু যে জান লাভ করে, তাহা তাহার মত একেবারে অন্হায় হইয়া পড়ে।</p>
+<p>পুষ্টি সাধন কালে চিরকাল মনে বসিয়া লাক, কান 9 জফাদি উপযুক্ত চালনা</p>
+<p>থাকো শিশুর বৃদ্ধি ও ধারণাশজি খারা যে কত পরিপুষ্ট হয় ও দর্শনেজিয়ের</p>
+<p>আন্ততির বুদ্দির সঙ্গে ঐ্পোলা থেগাও অভাবের কত ক্ষতিপুরণ করে, তাহা</p>
+<p>নানারপে বাধিত হয়। কার্যাকরা নব- আমগা অন্ধদিগের জানের ছারা জানিতে</p>
+<p>আরু শিশুর প্রথম বুন্তি। এ বুরির ঘারা পারি। থেলার বারা ই ক্রিয় সকল কিরাপে</p>
+<p>ফোবেল সকলের পূর্বো শিক্ষা কার্য্য ক্ষিত হইতে পারে, কুসো তাহা উত্তমকপে</p>
+<p>সাধন করিতে চেটা করেন। আরম্ভকালে দেখাইয়াছেন। মহায়া দেনবেল চারি-</p>
+<p>শিশুর সকল কাজ অবাধে চলিতে দেওরা</p>
+<p>বামাবোধিনী পত্রিকা। BOD RE I উচিত : পরে উহা সোজা দিকে চালিত</p>
+<p>ফোবেল শিশুর প্রথম করেক মাসের ও ক্ষিত হওয়া আগস্যক।</p>
+<p>জন্ম গোলা ও মাতার গানের হারা যেরপ ফোবেল অতি গভীররপে স্বতাবের</p>
+<p>শিক্ষা দিতে বলেন, তাহা আৰাদের भाषा शातम अ छेठाइ लिसम मकन सावि-</p>
+<p>দেশের ঝুমঝুমি ও মা'র খুম পাড়ান গানের ভার করেন। বীজের মধ্যে যেমন গাছের</p>
+<p>থাবা অনেকটা চইয়া থাকে। কিন্দু তার অন্তর ঢাকা থাকে, এবং ভাহা হইডে সময়ে</p>
+<p>গতে শিলের মন ও শলীর যত বাড়িতে ডাল, পালা, পাতা ও লিকড যক্ত থকাও</p>
+<p>थारक जननी जिश्रंत यहा रहम, यज्ञ ठा अ বুঞ্চ আবির্জ ত হয় ; ডিমের ভিতর যেমন</p>
+<p>অন্তিজ্ঞতা বশতঃ ভারতীয় সম্বাদেরা জীবন বীজ লকান থাকে, এবং বাহা হইতে मगरत भाषी ९ डेहात घठ जान्हगा जल-</p>
+<p>প্রকন্ত শিক্ষায় বঞ্চিত হয়। প্রভাজ ও গতি বিধির যন্তালি পরিপুষ্ট হয়</p>
+<p>মনে যাহা কিছু প্রবেশ করে দে সকল পাথর যেমন তার আরম্ভকালে যে প্রাতা-</p>
+<p>देखित्यत्र वात्रा, चात्र देखित्यत वाता याहा বিক আকার প্রাপ্ত হয়, ভাহা ভিন্ন</p>
+<p>পাওয়া যায় তাহা মনের উপর আধিপতা কথন আরু কোন আকার গ্রহণ করিতে</p>
+<p>করে। এ ধারণা অবলম্বন করিয়া কোবেল পারে না: প্রত্যেক জীব যেমন অনন্ত</p>
+<p>তাহার শিক্ষাপ্রথার মল স্থাপন করেন। বিধানারুসারে ক্রমে ক্রমে বর্দ্ধিত ও</p>
+<p>যেমন যুবকেরা বিজ্ঞানের সাহায়া বাতীত ভা বিফশিত হয় ও যে নিয়মের বিপরীত</p>
+<p>নিজেদের শারীরিক ও মানসিক বৃত্তি नित्क यहित्व अक महर्खन कम काहान न</p>
+<p>সমহের ঠিক ব্যবহার করিতে পারে: যাধা নাই-মানবস্বভাবও সেই নিয়সের</p>
+<p>শিশুগণ ও সেই রাণ অজ্ঞাত ভাবে ইন্দির অধীন। এখন ঐ বিধান কি তাহাই</p>
+<p>সকল ও অঙ্গ প্রতাঙ্গাদির ব্যবহার শিথে. আমালের শিক্ষা কথা উচিত। ফ্রোবেলের</p>
+<p>বিজ্ঞান আমাদিগকে কেবল পথিবীর র পুর্বাগী অনেক বিজ্ঞ লোক উহার নানা-</p>
+<p>সমূদর বিখের মধ্যে বুদ্ধি, স্টিতি ও হাসের রূপ ধারণা ও অন্বেষণ করিলেও ফ্রোবেল</p>
+<p>পাতাবিক নিয়ম সকল শিক্ষা দেয়। ভিন্ন আর কেহই উহা বুঝিতে সক্ষম হন</p>
+<p>য'ল কখনও আমরা সম্পুরিপে জগতের নাই। সেজন্ত এখন তাঁহার গরিশ্রম জ</p>
+<p>হুষ্টি কৌশল বুঝিতে না পারি, মন্তলি জ্ঞানের বলে আমর্রা এত নিনে প্রকৃত শিশু-</p>
+<p>উহা চিরকালের জন্তা আমাদের কাচে শিক্ষার যে মহা উপার পাইয়াছি, তাহা</p>
+<p>রহন্ত স্বরূপ থাকে, তথাপি চর্চ্চা ও অন্ত- रयन रकान जननी जवरहना कतिया भिखत</p>
+<p>শীলন হারা আফরা সাভাবিক শক্তির অন্ম হইতে চিরকাল ভাহার শানীরিক ও</p>
+<p>উপর মহা কমতা পরিচালন করিবার জ্ঞান মানসিক পুষ্টি গাধন করিতে বিমুখ না</p>
+<p>লাভ করি। সকলেই জানেন, এক हन, अरे आमारमन आर्थना ।</p>
+<p>সময়ে জল ও আওন এই হুইটি ভূতকে</p>
+<p>18 - 18 Mail</p>
+<p>বামাবোধনী পত্রিকা।</p>
+<p>১০ম ক-৩য় ভাগ। লোকে কত ভয় করিত, কিন্তু এখন বিজ্ঞান</p>
+<p>অনেক পরিশন ও যতের আবশ্রুক। বলে উহারা মান্মযের যে কিরপ বলীভত</p>
+<p>ফ্রেবেল নথন প্রথম তাঁহার গ্লিক্ষার ধারা ভতা বরণ হইয়াছে তাহা আমরা ধেঁায়া</p>
+<p>অর্শ্মনীতে থাচার করেন, তিনি তাঁহার কলের অন্তত ক্ষমতা দ্বারা নেথিতে পাই।</p>
+<p>কর্শ্বের গুরুত্ব বুঝিরা সকল ইউরোপীর অবশ্র বীজ ব্যতিরেকে বুক্ষ স্বজন করিতে</p>
+<p>জননীদিগকে তাঁহার সহায় হইবার জন্স মারুযের সাধ্য নাই, কিন্তু বুক জীবনের</p>
+<p>অন্তরোধ করিরাছিলেন, সেইরপ আমা- জ্ঞানের ধারা মাতৃষ প্রত্যেক গাছেরই</p>
+<p>দের ভারতবর্ষে এরণ উনত ও প্রকৃত উন্নতি সাধন করিতে পারে। আর এমন</p>
+<p>শিশুশিক্ষার ধারা প্রচলিত করিবার সময় কি. পশু জীবনও মাছুযের বৈজ্ঞানিক</p>
+<p>আমরা উক্তৈঃস্বরে ভারতীয় জননী দিগের যত্ন ও চর্চার থারা উন্নত হইয়া থাকে।</p>
+<p>সাহায্য প্রার্থনা করিতেছি।: মহাজার বক্ষ হোপণ বা উৎপাদন ও জমি গুদ্ধ</p>
+<p>শিক্ষিত লোফদিগকে ঐ মহা শিক্ষার করার অন্থ বাতাস ও মের আনেকটা</p>
+<p>কৰা ব্যাইলে যে উপকার না হইবে. মাসুবের বশীভুত হয়। যে শক্তির রারা</p>
+<p>একজন জননীকে অনায়াসে উহা ব্যাইয়া অন্তত বিয়াতের উৎপত্তি, এখন সেই</p>
+<p>অল্লদিনের মধ্যে তাহা হইতে অনেক শক্তি আমাদের দুত স্বরূপ হইয়া প্রতি</p>
+<p>অধিক ন্যুফল দেখাইতে গারা যাইবে। শিশু দেশে ও নগরে সমগ্র জগতে সংবাদ</p>
+<p>মাতার আপের ধন, সেই কোমল শিশুকে দিতেছে। তবে তথু কি মাত্রের মন</p>
+<p>শিখাইতে হইলে মা ব্যতীত আর কে মানবজাতির অবেষণের কাছে চর্গম</p>
+<p>উহাতে অধিক মনোযোগী ও অধিক থাকিবে? উহার নিয়ম সকল কি শারী-</p>
+<p>গফল হইবে ? রিক বিধানের উপর একান্স নির্ভর করে</p>
+<p>ইজিয়াদির বারা শিশু মাতপ্রেম ও না 🕈 আমিরা নিশ্চর বিশ্ব জগতের জান গু</p>
+<p>মতার গভাব অন্তব করে। এ থেম অন্হশীগন হারা ঐ উন্নত জীবকে আরও</p>
+<p>ধীরে ধীরে শিশুর আধ-যুমস্ত আত্মার অধিক স্থন্দর ও মহৎ করিতে পারি।</p>
+<p>প্রবেশ করে। মা বুকে করিয়া ছেলেকে কিন্তু মাজানিক নিয়ম সকলের অজ্ঞতা</p>
+<p>বুম পাড়ান, অতি যন্ত্রে তাহাকে দোলায় ও বিকৃতি বশতঃ ঐ প্রকৃত শিক্ষার বিজ্ঞান</p>
+<p>শোষাইয়া রাথেন, আবার জাগিবামাজ অন্তান্ত অনেক মহা উপকারী বিজ্ঞানের</p>
+<p>ভাহাকে বুকে করির। তুম দেন। এই তায় অবহেলার জতা নীচে পড়িয়া বহি-</p>
+<p>রাপে জননার ঐ আনন্দ, রুতজ্ঞতা ও যাছে। সেজন্ত আমাদের দেশের পিতা</p>
+<p>নেহ শিশুৰ আত্মায় প্ৰথেশ করিয়া পবিজ খাতাদিগকে ঐ মহৎ জ্ঞানের উপযোগিতা</p>
+<p>মহৎ ও উন্নত মানব চরিত্রের ভিত্তি বুরাইডে ও তাঁহাদিগের সস্তাদদিগকে জ</p>
+<p>স্থাপন করে। মাতার ঐ লেহময় গাঁন জানান্থনারে পালন করাইতে আমাদিগের</p>
+<p>সকল সভাত বেন শিশুর মজে বুরিয়া</p>
+<p>বামাবোধিনী পত্রিকা।</p>
+<p>100 502 R: ]</p>
+<p>দেই সময় উপযুক্ত ব্যায়াম ও শরীরের বেডায়। কানে দক্ষা ঐ মিষ্ট শক্ষ</p>
+<p>চালনাম্বারা প্রত্যেক ভাগের পৃষ্টিগাধন গুনিতে গুনিতে ও চক্ষে সতত জ প্রেমময়ী</p>
+<p>করা অতি আবগ্রস্থা মাভার প্রেমের দুশ্ত দেখিতে দেখিতে</p>
+<p>জীডাই শিশুর প্রথম ইচ্ছা ও কাল। শিশু কাধ- মুনস্ত আত্মা স্বগীয় ভাবে</p>
+<p>স্নতরাং থেলা হারা লিগুর শরীর প্রতকরা জাগিয়া উঠে।</p>
+<p>Contra A she is a she</p>
+<p>ও মন প্রাণন্ত করার মত ঔষধ আর নাই। শারীরিক পৃষ্টি সাধনের জন্তা ও কোবে-</p>
+<p>নিয়মিতকপে নানাপ্রকার ক্রীড়া ও লের ধারা উপকারী। ক্রমে মাতার</p>
+<p>ব্যায়ামালির দ্বারা শিঙর শরীর ও মন উভয়ই গান জনিতে গুনিতে শিল্প যত বন্ত চটতে</p>
+<p>এক ভাবে চালিত হয়, উহা শিশুকে সকল থাকে ও চলিতে শিথে, অমনি ঐ গানের</p>
+<p>বাহ্যিক দ্রব্যের আকার, প্রকার ও কাজের গন্ধে সন্ধে তাহারিগকে খেলিতে শিথানও</p>
+<p>শুব্দলা শিধায়, শিশুর শরীরকে দৃঢ় ও জাবশ্রক। কি প্রকার গান, ব্যায়াম ভ জীড়া শিশুর পক্ষে আনন্দর্গায়ক ও</p>
+<p>সবল করে, শিশুকে ভবিষ্যতের বিজ্ঞা উপকারী, তাহা আমরা (কিগুরিগার্টেনে)</p>
+<p>শিক্ষা ও জানোপার্জনের জতা উত্তমরাপে দেখাইব। এই কোমল বরদে অঞ্চ</p>
+<p>থান্নত করে। প্রত্যস্থাদি যথন অতি নমনীয় থাকে,</p>
+<p>ক্যানেডা প্রবাসীর পত্র</p>
+<p>থোণা ভাড়াইতে হয় না. ভিতরে একটা</p>
+<p>O. A. C.</p>
+<p>Guelph. Out.</p>
+<p>ত্রী করিয়া ক্ষুদ্র বিচি, মিষ্ট প্রায় লিচরই</p>
+<p>Canada.</p>
+<p>মন্ত। মেয়েরা একটা বড় কাচের পার্ত্তে</p>
+<p>করিয়া টেবিলের উপর দিয়া যায়।</p>
+<p>4th August, 1908. छीडब्रलयू-</p>
+<p>আমরা দশব্দনে মিলিয়া তাহা ভাগ করিয়া</p>
+<p>1. 2. 1. 1. মা৷ যদিও এবার আমার আম,</p>
+<p>থাই। আতোকে এক একটি ছোট কাঠাল, লিচু প্রভত্তি থাওরা ঘটিল না, dish भून कतिया के कन नहेया थाकि। জাহার পরিবর্দ্তে কত নৃতন নৃতন ফল</p>
+<p>ভাৰাতে একট ৬ম ও চিনি দিয়া চামচে এদেশে থাইতেছি। সেইগুলির বিষয়</p>
+<p>করিরা তুলিয়া থাই। অতি স্থলর লাগে। একটু লিখি :--</p>
+<p>২। Blue berry-- ফলসার মত বড়. &gt; 1 Raspberry-CHINCO MIR</p>
+<p>পাকিলে উহার রং নীল হয়, মধ্যে একটা লিচুর মত লাশ ও লিচুর চেয়ে ছোট,</p>
+<p>ক্ষুৱা বিচি থাকে। মেয়েরা বথন রস</p>
+<p>107 3-00 519</p>
+<p>রায়াবোধিনী পত্রিকা।</p>
+<p>দল বা তাহাৰ হুসে অৰ্দ্ধ ইক্সি পুৰু করিয়া सिः छारेया रमन्न जबन दम तरमत दे आदक-</p>
+<p>আবার ভাহার উপর আর এক পুরু মর্না বাবে নীগ। প্রত্যেককে এক এক মাস लन करिया लान कडिनाव कछ लिया गाय ।</p>
+<p>ক্ষরিরা লেপিয়া দেওয়া হয়। তৎপরে</p>
+<p>কলের উননে 6 জি দিয়া সেঁকিয়া লওয়া আবার কথন কথন পডোফকে চোট</p>
+<p>হয়। এ দেশেত বি পাওয়া বায় না--- कार्ट्य दाहि कतिया के कल निवा याय,</p>
+<p>কাজে কাজেই চকি দিতে হয়। এ mingi sietes and set e white</p>
+<p>গিষ্টক থাইতে অতি স্থন্দর লাগে। sugar মিশাইয়া খাই, কিন্তু কিছুতেই</p>
+<p>এদেশের মেয়েরা এ প্রকার পিষ্টক के नीव दरी यांच्य मा। अरकछ कवडी</p>
+<p>লেব, কলা, আপেল, খুন মিঠ, তাহাকে আরো "গুড গোলা"</p>
+<p>েথজন</p>
+<p>নারিকেল,</p>
+<p>আনারস</p>
+<p>কিসমিস, কবিয়া থাওয়া হয়। এফেশের চেলে</p>
+<p>প্রভৃতি ফলের করিয়া থাকে। আমি মেয়েরা আমাদের দেশের ডেলে মেয়েদের</p>
+<p>মিন হাডিকে (ই'নি আমাদের matron) ও বডোদের অপেক্ষা বেশী মিষ্টি ধার। সেজন্ম ২৫ বৎসৱ বয়স চইত্তে ৩. বৎসৱ</p>
+<p>বলিব যে ঐ সমন্ত পিষ্টক কি করে এ বয়ত্ব যুবক ও যুবতীদের মধ্যে দেখি যে</p>
+<p>দেশের মেয়েয়া প্রস্তুত করে তাহা একটা ছটা করিয়া false teeth মুখের</p>
+<p>আমাকে শিথাইতে। দেশে ফিরিলে মধ্যে বাধান আছে। আনেক জেলে</p>
+<p>আপনাদিগকে তৈহাবী</p>
+<p>कदिवा মেয়েরা আমার পাঁত দেখিয়া হিংদা করে</p>
+<p>থাওয়াইব। ও জিন্তাসা করে " সিংহ। তোমার দীত</p>
+<p>रजरन ताथिरवन अर्थाल गाहा किहू যে এখন সব গোটা " ৷ আমি তদ্রস্তরে</p>
+<p>ৱাৱা হয় তাহা পৰ machine.aco (অৰ্থাৎ হলিলাম—"আমি ত বাজালাদেশে</p>
+<p>কলের উননেত্তে)। এলেশের মেরেরা তোগাদের মত বেশী মিটি খেতাম না,</p>
+<p>গমস্ত বিষয়ে ক্রমণ: উন্নতি করিতেছে। ভাছাড়া আমি প্রত্যেক আহারের পর</p>
+<p>ভাহারা কি হাত দিয়া কাঠের বা করলার পত্ত ঘরে গিয়া মুখ ধুইয়া থাকি। তোমরা</p>
+<p>উননে রাহা করিতে পারে ? ভার উপর ত জলের অভাবে রমালে মুখ মুছিয়া</p>
+<p>একটা হটা লোক ত থাজ্যে না--থাতে 朝李 13</p>
+<p>অনেক লোক, কাজে কাজেই ma- আবার আর একদিন দেখি যে গাফ chine आत्र आर बा बा बा बा बा बा बा बा बा बा बा बा बा बाहत (माराजा के Blue berry के शिहेक</p>
+<p>ও। Cherry-ব্যলর মত এক করে এনে টেবিলেন্ডে রেখেছে। এক</p>
+<p>अकांत्र कन ; मांकिल इंहांत्र दः यांत्र থানি রেকাবে মরদা গুলিয়া ও ইহাকে</p>
+<p>লাল, আর অত্যস্ত মিটি। মেয়েরা আর একটি ভিন্ন রেকাবে একপুরু করিয়া</p>
+<p>ইহার রস নিংড়াইরা রাদে করিয়া দিয়া লেশিরা, ভাহার উপর ঐ স্থপক নীল</p>
+<p>যায়, আবার কথন কথন ইহারও পিষ্ঠক</p>
+<p>ৰামবোধিনী পত্ৰিকা ৷ Bod 7: 1</p>
+<p>লাগাইতে হয় না i ( ইহা অর্থপক হইলে আগেকার মন্ত প্রস্তুত করিয়া থাওয়ার। ভাছা অতি চমৎকার থাইতে লাগে।</p>
+<p>যেন অখৰ) লাগানর মত আস্বাদন 81 Currant-स्त्रका e क्रम्हाब</p>
+<p>পাওয়া যায়। এটা বহু আছত ফল। এতে গত ঠিক নছে। ফলসার মত ছোট ফল,</p>
+<p>স্টিকর্ত্তা স্বয়ং লবন লাগিরে রেথেছেন। ভিতরে একটি ছোট বিচি। ফল পাকিলে</p>
+<p>আমাদের কলেজের মাঠেতে একটা বড় ইহার রং হল্বে হয়, মিষ্ট নতে,</p>
+<p>পেরারা গাছের মত শসা গাছ আছে।</p>
+<p>ভাৱাৰ botanical নাৰ magnolia একট টক আগে। ইহারও রস নিংড়া- ইয়া থাওৱা হয়। আযার কথনও ডিস acominata, गारह त्यमन त्रवांता त्यात्न পূর্ণ করিরা দিয়া যায়। তাহাতে হয় ও</p>
+<p>এ গাছেও শদা ঠিক সে রকম ঝোলে।</p>
+<p><em>Scan pages 33–38 of the <a href="https://www.indianculture.gov.in/rare-books/title=বামাবোধিনী_পত্রিকা,_৩য়_ভাগ,_সংখ্যা_৬০৯/nid=2676936">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: নৰ বৰ্ষের চিন্তা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+নৰ বৰ্ষের চিন্তা
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. ভুল ভাঙ্গ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. ভুল ভাঙ্গ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
