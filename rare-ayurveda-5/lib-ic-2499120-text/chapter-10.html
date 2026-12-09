@@ -1,0 +1,681 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-5/rare-ayurveda-5/lib-ic-2499120-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="../lib-ic-2499375-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=3968723cb3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. अथ परिशिष्टम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. अथ परिशिष्टम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">कुचिमार तन्त्रम् (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+कुचिमारतन्त्रम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+कुंचिमार तन्त्रम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ वृद्धि करणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथ लेपनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ग्रन्थ वाजीकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अथ स्तम्भनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अथ कन्या करणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अथ वन्ध्या करणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अथ लोमशातनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. अथ परिशिष्टम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. अथ परिशिष्टम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_1" class="md-nav__link">
+<span class="md-ellipsis">
+अथ प्रसवः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 अथ परिशिष्टम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_1" class="md-nav__link">
+<span class="md-ellipsis">
+अथ प्रसवः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 अथ परिशिष्टम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8">Chapter 8: अथ परिशिष्टम्<a class="headerlink" href="#chapter-8" title="Permanent link">&para;</a></h1>
+<h2 id="_1">अथ प्रसवः<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p>merer and the
+<em>Scan pages 40–40 of the <a href="https://www.indianculture.gov.in/rare-books/title=कुचिमार_तन्त्रम्-_भाषा_टीका_सहित/nid=2499120">original scan</a>.</em></p>
+<h2 id="81">8.1 अथ परिशिष्टम्<a class="headerlink" href="#81" title="Permanent link">&para;</a></h2>
+<p>अश परिशिष्टम्</p>
+<p>१. लोम नाजनम्-</p>
+<p>हरिताल ताल बोज सिंधुर घननाव कदलीक्षारः</p>
+<p>इक्ष्वाकुबीज कुनटी, बचा स्नुही मूल मझिष्ठाः</p>
+<p>वरुण गिरिकणिंके च स्नुही क्षोरेण सप्तधासिको</p>
+<p>सिक्ते क्ष्वाकुरसंरथ सम्पिष्ट्वा कल्पयेत, कल्कम, २</p>
+<p>तत् कल्कार्डं तैलं कन्दलिकाबहुल गारिणा पक्तगा</p>
+<p>रोमोत्पाटन पूर्वं कुरु लेपं तेन तैलोन । ३</p>
+<p>हरिताल, ताल के बीज , मेंमड़ी, वायविडङ्ग, कमल गट्टा, यवक्षार, कड़वी तोंबी वे बीज, मन्शिल, बच, थहर की जड़, मजीठ, बरना, अपराजिता (कोयल) इन सबको कपड़ छानकर थुहर के दूध की ७ मावना दें, फिर कड़वी तोम्बो के रस में पीस कल्क (लूगदी) बनालें। उस कल्क से आधा तेल ले कमलगट्टा और सफेद मिल्ले के जलता के साथ पका कर रक्खें। इसके लगाने व बाल उड जाते हैं।</p>
+<p>गोरेकं वर्ण भाजः पयसावन्ध्यापि धारयेद्गर्भम् ।</p>
+<p>पीत्वा केकि जिखायाः पुत्रद्वीवस्य वा मूलम् ॥ ४</p>
+<p>मयूर शिखा की जड़ को तथा जीवक की जड़ को चूर्ण कर एक वर्ण वाली गौ के दूध के साथ पीने से बन्ध्या भी गर्भ को घारण करती है। ४</p>
+<p>पीत्नाऽमुनैन पयसा</p>
+<p>रजसि स्नाता च लक्ष्मणा मूलम्।</p>
+<p>सप्तक्षालित जाली</p>
+<p>भक्तं भुक्त्वा सुतं लभते ॥ ४</p>
+<p>9ताल बीज—ताड़ बृक्ष के फल के बोज</p>
+<p>-সকাগক</p>
+<p>रजः स्नान के बाद जो स्त्री लक्ष्मणा (सफेद कटेरी) की जड को एक रग वाली गो के दूध के साथ पीती है तथा सात प्रकार के जल ? से घोये हए साठी के मात को खाती है उसको पुत्र-प्राप्त होती है । प्र</p>
+<p>गी चंदन दण्डोत्पल विष्गुक्रांता कृताञ्चलीचूर्णम् ।</p>
+<p>रजसि स्नाता पोत्वा गर्भवहेत वन्ध्याऽपि ॥ ६</p>
+<p>गोपी चन्दन, नील कमल, कोयल, लज्जालू इनके चूर्ण को रजो धर्म स्नान के बाद दूध के साथ पीने से वन्ध्या भी गर्भा धारण करती है। ६</p>
+<p>इति श्री कूचिमार तन्त्रे पं॰ रामप्रसाद मिश्र</p>
+<p>ल्हौसरावासि कृते भाषाटीकायां परिशिष्ट भागः</p>
+<p>9. वेरियम सल्फाइट नामक अंग्रेजी औषधि १ तोला ले पावमर पानी को खुब गरम कर उसमें मिलाबें, शीशी में भर दें। ५ घण्टे बाद पीतवर्ण का जो जल है उसे नितार रख लें इसके लगाने से १ मिनट में बाल उड जाते हैं।</p>
+<p>-प्रकाशक</p>
+<p>2 सात प्रकार का जल- १. नदी का, २. झरने का, ३. कुकोरा, ४. तालाब का, ५. बावली का, ६. सर का, ७. औद्भिज ।</p>
+<p>प्रकाशक</p>
+<p>स्तम्भन-शक्ति बढ़ाने वाले और वाजीकर ए</p>
+<p>सफल प्रयोग</p>
+<p>कुचिमारतग्त्र के प्रथम संस्करण के सम्पर्ण छप जाने के पश्चात् इस पुस्तक को और अधिक उपयोगी बनाने के लिए हमको यह आवश्यक जान पड़ा कि इसके अन्त में वाजीकरण तथा नपूं सकता एवं वीर्य-विकार नाशक सफल प्रयोगों का एक छोटा संग्रह मी प्रकाशित कर दिया जाय। इसी मावना से यहां कुछ प्रयोग प्रकाशित किये जा रहे हैं। ये प्रयोग 'धन्वन्तरि' में यत्र-तत्र प्रकाशित हो चुके हैं। हमने कुछ रोगियों को सफलतापूर्वक सेवन कराये हैं। सरल तथा आशुफलप्रद प्रयोग हैं, आशा है पाठक इन प्रयोगों से अवश्य लाभ उठा सकेंगे । यह प्रयोग-संग्रह मात्र ही इस पुस्तक के मूल्य से कहीं अधिक उपयोगी प्रमाणित होगा, यह हमारा विश्वास है ।</p>
+<p>वाजीकरण प्रयोग</p>
+<p>Allow सस्ता व उत्तम</p>
+<p>आंवला चूर्ण</p>
+<p>६ तोला</p>
+<p>सत्व गिलोय</p>
+<p>गोखरू</p>
+<p>वंशलोचन</p>
+<p>श्वेत इलायची</p>
+<p>चारों १-१ तोला</p>
+<p>निर्माण-विधि - सबको कूट-पीस कर चूर्ण बनाकर रखें। इसमें ६ माशे चुर्ण मक्खन और मधु दोनों २ तोला में मिलाकर खा लिया करें, ऊगर से गुनगुना और मिश्री मिलाकर दूध पी लें। यह प्रयोग धन्वन्तरि उक्त विशेषांक में दिया है । हमने इसके निर्माण में आंवला चर्ण के स्थान पर आमलकी रसायन (जिसकी निर्माण-विधि नीचे दे रहे हैं) डाला । यह सस्ता और सफल प्रयोग है। स्वप्न-दोष के लिए अनूरम, शुक्रमेह के लिए रसायन तथा शीघ्र-पतन के विकार को शीघ्र नष्ट कर वीर्य को गाढा करने बाला अत्यूत्तम वाजीकरण प्रयोग है। अनेक रोगियों को हमने व्यवहार कराया है। अमलको रसायन</p>
+<p>सूखे आंवलों का कपड़छान चूर्ण करलें तथा उसमें हरे आंवलों के रस की ७ मावना लगादें। सुख जाने पर पीसकर चूर्ण रूप में प्रस्तुत करें। इसी चूणं को उपर्युक्त बाजीकरण प्रयोग के निर्माण में डालें । अपूर्व गुणप्रद योग तैयार होगा । यदि इस चूर्ण-मात्र को ही प्रातः-सायं ३-३ माशे की मात्रा में कुछ अधिक समय तक व्यवहार किया जाय तो वीर्य-विकार को नष्ट करता और प्रमेह-नाशक हैंगी Gandhi National धातु सञ्जीवनी रस--</p>
+<p>कस्तरी<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">1</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">2</a></sup><sup id="fnref:p44-3"><a class="footnote-ref" href="#fn:p44-3">3</a></sup><sup id="fnref:p44-4"><a class="footnote-ref" href="#fn:p44-4">4</a></sup><sup id="fnref:p44-5"><a class="footnote-ref" href="#fn:p44-5">5</a></sup><sup id="fnref:p44-6"><a class="footnote-ref" href="#fn:p44-6">6</a></sup> यह दूषित एवं सन्तान के अयोग्य वीर्य को सन्तानोपत्ति के योग्य बनाता है ।</p>
+<p>नोट-यह प्रयोग मी पुरुषरोगांक में श्री ठाकुरदत्त जी शर्मा ने दिया है । हमने अनेक रोगियों को निम्त प्रकार सेवन कराया तथा आश्चर्य- प्रद लाम देखा है।</p>
+<p>१ गोली</p>
+<p>धात सञ्जीवनी</p>
+<p>२ गोली</p>
+<p>मकरध्वज वटी</p>
+<p>स्वर्ण वंग</p>
+<p>911 रत्ती</p>
+<p>--तीनों को मिलाकर एक मात्रा । इस प्रकार कोई मी व्यक्ति १ माह तक औषधि-सेवन करले तथा सेवन-काल में संयम से रहे तो मुझे विश्वास है कि उसको निराशा का मुंह नहीं देखना होगा । वाजीकरण ग्लाबजाम्न</p>
+<p>कतिपय कोमन प्रकृति एवं शौकीनी मिजाज व्यक्ति आयूर्वेदिक अविवियों से जो स्वादिष्ट नहीं होतीं, घुणा करते हैं । ऐसे व्यक्तियों के लिए निम्न गूलावजामून व्यवहार कराना चाहिए। ये स्वादिष्ट हैं अत: आप दवा के इत्प में न देकर चटोरे प्रकृति वालों को उनकी इच्छा-पूर्ति के तौर पर दे सकते हैं। इसे वे बड़ी प्रसम्तता-पूर्वक ग्रहण करेंगे और अपनी खोई हुई बक्ति प्राप्त करेंगे । यह प्रयोग मी "पुरुषरोगाङ्ख" में महा महोपाध्याय श्री पं॰ मागीरथ जी स्वामी द्वारा प्रकाशित कराया गया है।</p>
+<p>शुद्ध कौंच-बीज का महीन आटा.</p>
+<p>खरैंटी श्वेत गुंजा</p>
+<p>तालमखाने का चूर्ण समुद्रशोख</p>
+<p>उडद का महीन आटा-समान माग</p>
+<p>निर्माण-विधि - इन सबके बराबर गाय के ताजे दुध का खोवा (मावा) सममाग मिलाकर २-२ तोले के गोल या चपटे बड़े घृत में सेंक कर मधू में डालते जावें और चम्मच से डुबोते जावें। यदि मधु उपलब्ध नहो</p>
+<p>मात्रा-प्रातः सायं १-१ बड़ा खाकर ऊपर से दूघ पी सकते हैं। नपुं सकत्वारि तिला-</p>
+<p>आजकल नवयुवक हस्तकिया जैसे घातक एवं अप्राकृतिक व्यमिचार के चक्कर में पड़कर अपना सबनाश स्वयं अपने हाथों करते हैं। सब कुछ खोने पर उनको चेत होता है और तब वे इघर-उघर मारे फिरते हैं। ऐसे युवकों के लिए निम्न प्रयोग सरल तथा उपयोगी प्रमाणित हुआ है।</p>
+<p>FIP PS</p>
+<p>बादाम की गिरी अखरोट की गिरी</p>
+<p>जमालगोटे को गिरी</p>
+<p>पिस्ता</p>
+<p>--समान भाग ले खरल में रगड़ कर घूप में रखें, जब गर्म हो जावे तब ऊपर से थोड़ी सी खांड डालकर पानी के छींटे दें। कुछ देर ऐसा करने पर तैल चमकने लगेगा । अब बादाम रोगन के समान मशीन से तैल निकाल लें।</p>
+<p>इस तैल को धुप में बैठ कर रुई की फुरहरी से सीवन तथा सुपारी छोड़ कर आध घन्टे मालिश करें। १ दिन बीच छोड़ते हुए ७ दिन लगावें । इसके लगाने से छोटी-छोटी फुन्सियां कमी-कमी निकल आती हैं। ऐसी दशा में उन्हें साफ कर मोंम और घी का मलहम एक सप्ताह तक लगावें। इसके प्रयोग करने से मी समी दोष दूर होकर खोई-हुई शक्ति पुनः प्राप्त होती है । कामिनी मदभंजन वटी-</p>
+<p>केशर</p>
+<p>लोंग</p>
+<p>अकरकरा</p>
+<p>जावित्री</p>
+<p>पीपर</p>
+<p>सोंठ</p>
+<p>३-३ माशे</p>
+<p>लाल चन्दन</p>
+<p>जायफल</p>
+<p>गु० हिगुल ६-६ रत्ती</p>
+<p>शु० गंधक</p>
+<p>१ तोला</p>
+<p>शू० अफीम</p>
+<p>निर्माण-विधि--पहले की लाल चन्दन तक आठों दवाओं को माशे अलग-अलग कूट-पीसकर कपड़छान करले । फिर ३-३ माशे तोल कर हिगूल डालते जावें। अन्त म शोधी हुई अफीम मी डाल कर घोटें। घोटते- घोटते थोड़ा-थोड़ा जल मी डालते जावें। जब गोली बनाने योग्य हो जाय तब ३-३ रत्ती की गोलियां बनाकर छाया में सुखालें।</p>
+<p>गूण---यदि वीर्यं जल्दी-जल्दी निकल जाता हो प्रसंग में रुकावट न होती हो तो आप सोने से पहले एक गोली खाकर ऊपर से मिश्री मिला दुध पीलें। २१ से ४० दिन तक सेवन करने से वीर्य गाढा होकर स्तम्भन- तथा मैथून-मक्ति बढ़ जाती है। यह सफल प्रयोग है। नामर्टी-नांशक तैल-</p>
+<p>मालकांगनी के बीज</p>
+<p>२॥ तोले</p>
+<p>अफीम म्युङ्गिक विष मांग</p>
+<p>लौंग जायफल जावित्रो</p>
+<p>अकरकरा</p>
+<p>दालचीनी</p>
+<p>कौडिया लोइवान</p>
+<p>प्याज के बीज</p>
+<p>अण्डी के बीजा (छिले हुए) tional हरेक १-१ तोला</p>
+<p>निर्माण विधि-कुटने पीसने योग्य चीजों को कुट पीस लें। अफीम को कृटने की आवश्यकता नहीं, योंही खरल में डाल दें। फिर आक के दूध में तमाम दवायें एक दिन घोटें और टिकियां बनाकर पाताल यंत्र से तैल निकालें</p>
+<p>सेवन-विधि-इस तैल को सीवन व सुपारी बचाकर शेष इन्द्रिय पर अंगुली से घीरे-घीरे मलना चाहिए । ऊपर से बंगला पान गरम करके सुहाता सुहाता लपेट देना चाहिए । पान पर इलका कपड़ा लपेट कर धागा लपेट दें जिससे तैल न छटे और रात मर लगा रहे।</p>
+<p>नोट 9-चिकित्सा-काल में लिंग पर पानी न पडवे दें। स्नान न करें, यदि करना ही हो तो गरम जल से करें।</p>
+<p>२-तैल लगाने से फफोले या फ़ुंसी हो जावें तो तैल लगागा बम्द कर सौ बार घोया हुआ मक्खन लगावें। फफोले ठीक होने पर पुनः व्यवद्वार करें।</p>
+<p>अपथ्य--लाल मिर्च, खटाई, कडुआ तैल तथा अधिक गर्म व शीतल पदार्थों के परहेज करें।</p>
+<p>गूण--यह तैल नसों में भरे दूषित पानी को निकाल कर उमरी नसों को दबाता तथा विकृति को दूर कर नामर्दी का नाश करने वाला है।</p>
+<p>यइ प्रयोग घन्वन्तरि -'पुरुष रोगांक' में प्रकाशित हुआ है । इमने कई रोगियों को सफलता के साथ व्यवहार कराया है। मधुमेह की सफल-चिकित्सा-</p>
+<p>नागपूर के माननीय श्री०पं० गोवड न शर्मा छांगाणी जी ने घम्वन्तरि में कतिपय मध्मेड-रोगियों की चिकित्सा का वर्णन देते हुए निम्न प्रयोग प्रकाशित कराये थे । उनसे प्रमावित होकर हमने मी २ रोगियों पर परीक्षा की है। ये प्रयोग सफल प्रमाणित हुए हैं पाठकों से निवेदन है कि वे अपनी चिकित्सा में आये मधूमेह रोगियों को इनका व्यवहार अवश्य करायें।</p>
+<p>Indira Gandhi National</p>
+<p>Centre for the Arts मधुमेह संहार रस---</p>
+<p>लवंग</p>
+<p>जावित्री</p>
+<p>जायफल</p>
+<p>काली मिर्च</p>
+<p>छोटी इलायची के दाने</p>
+<p>चन्दोदय</p>
+<p>अभ्रक मस्म</p>
+<p>कपूर देशी</p>
+<p>प्रत्येक १-१ तोला</p>
+<p>इवेत धतूरे के अशुद्ध बीज</p>
+<p>दालचीनी</p>
+<p>हिंगूलोय पारद</p>
+<p>लोह मस्म</p>
+<p>पांचों २॥-२॥ तोला</p>
+<p>शद गंधक</p>
+<p>१४ तोले</p>
+<p>अफीम</p>
+<p>४ तोले</p>
+<p>खसखस के बीज</p>
+<p>इमली के बीज (साफ घोकर निकाले हुए तथा सूखे) २ तोला</p>
+<p>पारद गंघक की कज्जली करलें । तत्पश्चात् चन्द्रोदय, तथा</p>
+<p>प्रथम लोहमस्म मिलावें। सब एक जीव हो जाने पर शेष बनौषधियों का कपड़ छान चूर्णं मिलाकर जाठ प्रहर मर्दन करें। इसके अनन्तर धतूरे के पत्तों का रस इतना मिलावें कि जिसमें घोटने पर गो री बन मकें । गोली उडद-प्रमाण बनालें। रात को एक गोली दी जाती है। सेवन-विधि--- रात्रि को सोते समय केवल एक गोली रोजाना १-२ घूंट गरम दूध के साथ सेवन करावें ।</p>
+<p>नोट १--रात्रि को भोजन के बाद दो गोली आरोग्यवद्धिनी वरी व जल के साथ देते रहना चाहिए। प्रयोग निम्न प्रकार है।</p>
+<p>३--प्रयोगारम्म के पहले हल्का विरेचन देकर १-२ साफ दस्त करा दिये जाने अत्यावश्यक हैं।</p>
+<p>३--उक्त प्रयोग के साथ हम मधुमेह-रोगी को गूलर-पत्र-स्वरस 9-१ तोला प्रातः रोजाना देते रहे हैं। यह स्वरस मी रोग को नष्ट करने में सहायता देता है। आरोग्यवद्धिनी वटी-</p>
+<p>मुद्ध पारद</p>
+<p>श्रद्ध गंघक</p>
+<p>लोइ मस्म</p>
+<p>ताम्र मस्म</p>
+<p>अभ्रक भरम</p>
+<p>-पांचों १-१तोला</p>
+<p>बड़ी हरड का छिलका</p>
+<p>४ तोला</p>
+<p>बहेड़े ३ तोला</p>
+<p>आंवले ३ तोला</p>
+<p>शिलाजीत १५ तोला</p>
+<p>कुटकी ७० तोला</p>
+<p>गगल २० तोला</p>
+<p>चित्रक-छाल २० तोला</p>
+<p>नीम के पत्तों को कुटकर जल के साथ वस्त्र से छानकर इसकी तीन मावना दें। गोली जंगली बेर के प्रमाण की बनावें। स्तरभन पर- same spin ift in the Fill &amp; Star and i main</p>
+<p>\: 一部下在</p>
+<p>योग नं० 9</p>
+<p>जायफल दखिनी १ नग, अजवाइन २ माशा, गु० घतूरे के बीज २ नग, सब वस्तुओ को बारीक पीसकर एक सेर दूध डालकर औटाबें। जब दूध औटाते-औटाते आधा शेष रह जाय तब उतार कर ठंडा करके मिश्री मिला- कर पीवें और दो घंटा बाद मैथुन करे तो इससे तिगुनी रुकावट (स्तम्मन) होती है।</p>
+<p>योग नं० २</p>
+<p>उत्तम ब्राण्डी १४ तोला उत्तम शिलाजीत १ तोला</p>
+<p>लोहवान कौड़िया १ तोला केशर काश्मीरी १ तोला</p>
+<p>अम्बर ३ माशा</p>
+<p>कस्तूरी १ तोला</p>
+<p>अफीम ६ माशा</p>
+<p>कपूर ३ माशा</p>
+<p>विधि-अफीम के दुकड़े करके बाण्डी में डाल दे और अन्य सब चीजों का चूर्ण करके ब्राण्डी में डालकर खूब हिलावे और सात दिन रखा रहने दें । प्रतिदिन तीन चार बार शीशी को खूब हिला दिया करे । सात दिन बाद नितार कर किसी काच की डाट वाली शीशी में रख लें। प्रयोग बनाते समय औषघि द्रव्य उत्तम से उत्तम व्यवहार करें । व्राण्डी, शिलाजीत, केशर, कस्तूरी ओर अफीम यदि उत्तम नहीं होगी तो ओषवि का उचित प्रभाव नहीं होगा।</p>
+<p>गुण-इस औषधि की १० बूंद औटे हुए ५ तोले दूध में मिलाकर मैथुन से १ घंटा पूर्व सेवन करें ऊपर से जितना दूध पी सकें पीवें। यह प्रयोग अवश्य स्तम्भन करता है। स्तम्भन के लिये अब तक सैकड़ों प्रयोगों की परीक्षा रागियों पर की है। किन्तु किसी से उत्तम फल नहीं मिला। यह प्रयोग भी आश्चर्यंप्रद स्तम्मन तो नहीं करता तथापि अन्य सब प्रयोगों से अधिक शक्तिशाली है। इसको व्यवहार करने वाले प्रायः प्रशंसा करते हैं। मंहुगा है, अतः यदि ये न डालें तो यों ही सादा बनावें पर गुणों में कमी डोगी । स्तम्भन वटी-</p>
+<p>योग न० ३</p>
+<p>जुन्दवेदस्तर ४ माशा केसर असली १ माशा</p>
+<p>लोडवान सत्व १ माशा</p>
+<p>चम्द्रोदय ४ रत्ती</p>
+<p>कस्तूरी ४ रत्ती</p>
+<p>विधि-सब को पान के रस या जल में पीस कर ३-३ रत्ती की गोलियां बनावें, सत्व लोइवान विलायती न लें लोहवान का उड़ाया हुआ जोहर लें, सत्व लोहवान सावधानी से बनता है तीव्र अग्नि होते ही पतला तेन सा हो जाता है।</p>
+<p>सत्व लोहवान बनाने की विधि-किसी मिट्टी की झांडी में १०-१२ तोला लोहवान का चूर्ण डालकार मुखपराकांसे का सीधा कटोरा रखकर कपड़मिट्टी करो और कटोरे में जल भर दो। और जब जल गरम हो जाय तब पानी बदल लें और मन्द-मन्द अग्नि लगावें। ६ घंटे पश्चात् अग्नि बन्द कर दें और शीतल होने पर कटोरे के पेंदे में लगा सत्व लोहवान खुरच लें। 9 बार में २-१॥ माशा सत्व निकलेगा ।</p>
+<p>व्यवहार विधि-वाजीकरण के लिये १ गोली रात को सोते समय गरम करके शीतल किये हुये और मिश्री मिले हुए गाय के दूध के साथ सेवन करावें। स्तम्मन के लिये जिस दिन चाहे---मैथुन से ४ घंटे पूर्व २ गोली दुध के साथ धेवन करें उसके बाद अर्थात् ४ घंट्रों में खटाई, नमक का सेवन न करें। यह प्रयोग श्री पं॰ ठाकुरदत्त जी शर्मा अमृतघारा वालों का धन्वन्तरि के अनूभूत योगांक में प्रकाशित हुआ था उस समय से हम बराबर रोगियों पर व्यवहार करते हैं। अहिफेन मिश्रित औषघियों से भी अधिक यह प्रयोग स्तम्भन करता है, सूस्ती, निर्बलता और शीघ्रपतन के लिये रामबाण है।</p>
+<p>केशर</p>
+<p>शुद्ध एलुआ</p>
+<p>अफीम</p>
+<p>शद विष</p>
+<p>शुद्ध कुचला</p>
+<p>शुद्ध धतुरा</p>
+<p>रस सिंदुर</p>
+<p>प्रत्येक १-१ माग</p>
+<p>जायफल</p>
+<p>शद मांग ( जल से घूली )</p>
+<p>5 माग</p>
+<p>विधि-- यथाविधि पीसकर ताड की जड़ के रस में घोटकर १-१ रत्ती की गोली बनावें। प्रातः-सायं पान के रस व शहद से यह स्तम्भक और अपूर्व इक्तिवर्धक है। उत्तम वाजीकरण औषधि है। वैद्य सुन्दरलाल जी दमोह के योगों से यह संग्रह किया है, इसके द्रव्यों से ही अनुमान कर लें योग कितना, कार्यकर हो सकता है। मदन वटी-</p>
+<p>स्वणं माक्षिक भस्म</p>
+<p>स्वणं वंग</p>
+<p>१-१ तोला</p>
+<p>त्रिवातु मस्म ( पीत )</p>
+<p>dira Gandhi National</p>
+<p>३ माशा</p>
+<p>श्रद्ध हिंग ल</p>
+<p>Centre for the Arts</p>
+<p>१ तोला</p>
+<p>सत शिलाजीत</p>
+<p>१॥ तोला</p>
+<p>सिद्ध मकरध्वज</p>
+<p>केशर</p>
+<p>अम्बर</p>
+<p>कस्त्री</p>
+<p>बहिफेन</p>
+<p>शुद्ध कुचला चूणं</p>
+<p>- प्रत्येक ६-६ माशा</p>
+<p>१ तोला</p>
+<p>अकरकरा चुर्ण</p>
+<p>विधि—सर्वप्रथम शिलाजीत सत्व को कुछ जल में डालकर अग्नि की सहायता से विलीन एवं गाढ़ा हो जाने पर प्रथम चार चीजें और सिद्ध मकरघ्वज, अकरकरा एवं कुचला ( चूर्ण करके ) प्रक्षेप रूप में मिलालें इस प्रक्रिया से सम्पूर्ण पिण्ड की घनता का ध्यान रखें कि गोलियां बनाने लायक स्थिति में आ जाय । ३-३ रत्ती की गोलियां बनाकर शीशी में भरकर उस ं इयकतानूसार १ से २ गोली तक प्रतिदिन रोगो को प्रयोग करावें।</p>
+<p>अनुपान-उष्ण द्रग्ध ( इलायची और पीपली से साधित यह नपुं- सकता व्वजभंग ( इन्द्रिय शैथिल्य ) एवं शीघ्रपतन में इससे बड़ा लाम मिलता है - यह योग आचार्य श्री ब्रह्मदत्त जी शर्मा बेगूसराय का है जो उन्होंने इमारे यहां धन्वन्तरि गुप्तसिद्ध प्रयोगांक में प्रकाशित कराया था। पाठक लाम उठावें। इस योग में भी बहमूल्य द्रव्यों का प्रश्न है जो बना सकें वे अवश्य बनावें। लिगवर्धक तेल-</p>
+<p>新世界18-18-18F</p>
+<p>路了120°多、深静飞，急下路幕</p>
+<p>२० तोले</p>
+<p>अञ्बगंधा</p>
+<p>४ तोले</p>
+<p>जतामांसी</p>
+<p>१० तोले</p>
+<p>जनाव री</p>
+<p>५ तोले</p>
+<p>कृष्ठ (कुठ)</p>
+<p>१० तोले</p>
+<p>दाड़िम पुष्प</p>
+<p>४ तोले</p>
+<p>कंटकारी फल</p>
+<p>Indira Gandhi National</p>
+<p>Centre for the Arts</p>
+<p>१। सेर</p>
+<p>तिलका तेल</p>
+<p>विधि-उपरोक्त द्रव्यों का कल्क कर दूध और तेल में पाक करें।</p>
+<p>उपयोग-इस तेल की मालिश से पुरुष के गृप्त माग ( शिश्न ) पूष्ट होता है। कर्ण पाली और स्त्री के स्तनों पर मालिश करने से वे कठिन और पष्ट होते हैं । धैयँ से प्रयोग करें, इस प्रयोग में प्रातः और रात्रि दोनों समय १ तोला तैल लेकर उसको अच्छी तरह अभ्यंग (मालिज्ञ) करें। स्थायी और निश्चित लाम होता है, यह प्रयोग श्री चन्द्रशेखर जी गोपाल जी ठक्कर बम्बई का अनुभूत है इमने भी इसको रोगियों पर अनुभूत किया-जो स्वयं सिद्ध है।</p>
+<p>।। समाप्त ।। source -</p>
+<p>IGNCA RAR और चिकित्सा कराते-कराते परेशान हो गये हैं तथा आपको आरोग्य लाम नहीं होता है तो अपने रोग का संक्षिप्त व्योरेवार हाल लिखकर हमारे चिकित्सा विभाग को भेजकर उचित सम्मति प्राप्त करें। यदि आप लिखेंगे तो आपके रोग के अनुरूप औषवि मी भेज देंगे। उत्तर के लिये लिफाफा रखना न भलें। हमारे चिकित्सा-विभाग से बनेक कृष्टसाध्य रोगी नित्य ही औपथियां मंगाते और व्यवहार कर शोघ आरोग्य लाम करते हैं। सम्मति वैवे का किसी प्रकार का ग्रुल्क नहीं लिया जाता है। रोगी फाइल बनाने का ग्रुल्क २) मनीआइंर रे भेजें। पत्र संक्षेप में तथा स्पष्ट लिखें।</p>
+<p>-पता-- धन्वन्तरि कार्यालय [ चिकित्सा-विभाग ]</p>
+<p>विजयगढ़ ( अलीगढ )</p>
+<p>एजेंसी लीजिए</p>
+<p>घन्वन्तरि कार्यालय विजयगढ़ की शास्त्रीय एवं पटेन्ट औषधियों की एजेंसी यदि आपके महर में न हो तो आप एजेंसी लेकर घन एवं परिश्रम द्वे प्रचुर लाम प्राप्त करें। नियमावली तथा सूचीपत्र कीन्न मंगाकर अवलोकन करें। नियम सरल व्यावहारिक एवं लाम- प्रद हैं।</p>
+<p>व्यवस्थापक [ एजेंसी-विभाग ]</p>
+<p>धन्वस्तरि कार्यालय, विजयमढ़ (अलीगढ़)</p>
+<p>धन्वन्तरि प्रेस, विजयगढ़ में मुद्रित ।</p>
+<p><em>Scan pages 41–55 of the <a href="https://www.indianculture.gov.in/rare-books/title=कुचिमार_तन्त्रम्-_भाषा_टीका_सहित/nid=2499120">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p44-1">
+<p>माशा</p>
+<p>स्वर्ण वर्क&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>माशा&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-3">
+<p>माशे</p>
+<p>रोप्य वर्क</p>
+<p>४-४ माशे</p>
+<p>केशर, जावित्री&#160;<a class="footnote-backref" href="#fnref:p44-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-4">
+<p>मान्ने</p>
+<p>छोटी इलायची के दाने&#160;<a class="footnote-backref" href="#fnref:p44-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-5">
+<p>माशे</p>
+<p>जायफल&#160;<a class="footnote-backref" href="#fnref:p44-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-6">
+<p>माशे</p>
+<p>वंशलोचन - इन सबको बकरी के दूध या पान के रस में खरल करके 9-8 रत्ती की गोली बनावें। गूण - मलाई या मक्खन अथवा दूध के साथ 9 या २ गोली प्रति-&#160;<a class="footnote-backref" href="#fnref:p44-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. अथ लोमशातनम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. अथ लोमशातनम्
+</div>
+</div>
+</a>
+<a href="../lib-ic-2499375-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
